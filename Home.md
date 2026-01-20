@@ -1,0 +1,1 @@
+Welcome to the term-project-winter2026-team1 wiki!
