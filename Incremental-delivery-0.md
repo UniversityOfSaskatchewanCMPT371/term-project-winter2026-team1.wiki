@@ -1,22 +1,25 @@
 Requirements and Accountable Roles:
 
-1. Chosen Project Description → PM
-2. Roles Within the Team → PM
-3. Project Documentation (Wiki Pages) → PM
-4. Issue Tracking → PM
-5. Software License → PM
-6. Plans for Software Evolvability and Modifiability → DL
-7. Start on Architecture & Design Elements → DL
-8. Tech Stack Choices → DL
-9. Repo Structure → DL & BM
-10. Spike Prototypes → DL & BM(?)
-11. Inspections → DL (dev-side) & TL (test-side)
-12. Process Structure (CI, Git Workflow, Reviews) → BM & DL(pull requests and reviews?)
-13. Plans for GitHub Actions & Build Pipeline → BM
-14. Build/Test Status Reporting → BM
-15. Plans for Testability → TL & BM (CI perspective)
-16. Plans for Investments in Testability → TL 
+| No. | Requirement | Owner |
+|---|---|---|
+| 1 | Chosen Project Descripton | Martin |
+| 2 | Roles Within the Team | Martin |
+| 3 | Project Documentation | Martin |
+| 4 | Issue Tracking | Martin |
+| 5 | Software License | Martin |
+| 6 | Plans for Software Evolvability and Modifiability |  |
+| 7 | Start on Architecture and Design Elements | Sayem (Front End), Mandeep (Back End) |
+| 8 | Tech Stack Choices | Huayi (Tech Stack), Himanshu (CI) |
+| 9 | Repository Structure | Himanshu, Theo, Matt |
+| 10 | Spike Prototypes | Himanshu, Theo, Matt |
+| 11 | Inspections | Himanshu, Theo, Matt |
+| 12 | Process Structure (CI, Git Workflow, Review) | Himanshu, Theo, Matt |
+| 13 | Plans for Github Actions and Build Pipeline(s) | Himanshu, Theo, Matt |
+| 14 | Build/Test Status Reporting | Himanshu, Theo, Matt |
+| 15 | Plans for Testability | Himanshu, Theo, Matt |
+| 16 | Plans for Investments in Testability | Himanshu, Theo, Matt |
 
+***
 
 # Deliverable Descriptions
 
