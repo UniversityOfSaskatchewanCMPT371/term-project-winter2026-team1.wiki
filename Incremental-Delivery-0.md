@@ -23,6 +23,23 @@ Requirements and Accountable Roles:
 ***
 
 # Deliverable Descriptions
+## 1. Project Brief
+A CMS/API that will allow Archaeologists to input data in a standardized way while maintaining shíshálh artifact data ownership.
+
+## 2. Roles Within Team
+![Graphical Representation of Team Roles](https://i.imgur.com/BhkeNPM.png)
+For this presentation the leadership group wanted to present. For the following deliverables we're excited to have more of the team speak about what they're working on.
+
+## 3. Project Documentation
+The team experimented with Confluence, and decided that the integration that GitHub's Wiki offered would be better for this project. For meeting notes which are often a collaborative effort we are using Google Docs, with important architectural decisions being put onto the wiki. The wiki will act as our single source of truth.
+
+There are some issues with GitHub's Wiki, for one it doesn't have support for sub-pages which means that a thoroughly large project can hat integrations with Jira become increasingly difficult to navigate. The team intends to address this by utilizing Section headers which can be navigated in a similar manner.
+
+Since there will be sufficient complexity to this project from user and administrator standpoints a well written manual for both cases is important. The team has yet to decide on a solution to write said manual.
+
+## 4. Issue Tracking
+
+When the team decided against using Confluence the advantages of Jira were subsided. Github's issue tracking and Kanban board are east to use, familiar to those of us with Gitlab experience and well integrated.
 
 ## 5. Software License (Martin)
 
