@@ -18,6 +18,7 @@ Requirements and Accountable Roles:
 | 14 | Build/Test Status Reporting | Himanshu, Theo, Matt |
 | 15 | Plans for Testability | Himanshu, Theo, Matt |
 | 16 | Plans for Investments in Testability | Himanshu, Theo, Matt |
+| 17 | Initial Thoughts on Top 10 Risks | Talha |
 
 ***
 
