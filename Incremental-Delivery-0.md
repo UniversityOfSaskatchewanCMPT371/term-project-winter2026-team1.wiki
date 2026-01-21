@@ -50,7 +50,8 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 ![the logo for GNU](https://www.gnu.org/graphics/gerwinski-gnu-head.png)
 
 ## 12. Process Structure (CI, Git Workflow, Review)
-![CI Architecture Digram](https://i.imgur.com/a/7CTvGR5.png)
+
+<img width="2832" height="869" alt="figma CI" src="https://github.com/user-attachments/assets/6d1635dd-9177-44ee-82bb-32ebbc157714" />
 
 ## 6. Architecture and Design Elements
 ![Backend Architecture Diagram](https://i.imgur.com/hp5gQlX.png)
