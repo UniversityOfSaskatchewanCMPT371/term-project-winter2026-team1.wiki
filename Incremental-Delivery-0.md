@@ -28,7 +28,7 @@ A CMS/API that will allow Archaeologists to input data in a standardized way whi
 
 ## 2. Roles Within Team
 ![Graphical Representation of Team Roles](https://i.imgur.com/BhkeNPM.png)
-For this presentation the leadership group wanted to present. For the following deliverables we're excited to have more of the team speak about what they're working on.
+For this presentation the leadership group wanted to present. For the following deliverables we're excited to have more of the team speak about what they're working on. We discussed making two teams that each consist of devs and testers which would remove some of the hurdles that may occur between test-dev communication. Instead we decided on having a 'buddy' or 'pair' system where scrum teams will be organized with their Role leader and each tester has a respective developer. For now we put Jonathan with
 
 ## 3. Project Documentation
 The team experimented with Confluence, and decided that the integration that GitHub's Wiki offered would be better for this project. For meeting notes which are often a collaborative effort we are using Google Docs, with important architectural decisions being put onto the wiki. The wiki will act as our single source of truth.
@@ -43,6 +43,8 @@ When the team decided against using Confluence the advantages of Jira were subsi
 
 ## 5. Software License (Martin)
 
-The software license chosen was GPLv3. The team feels its best that users have the right to view, modify and learn from the system we create.
+The software license chosen was GPLv3. The team feels its best that users have the right to view, modify and learn from the system we create. In the interest of providing researchers with better tools to collect and analyze data it's not in the interest of academic integrity for the tooling properties to be hidden.
+
+We chose against the AGPLv3 as the license would confer upon anyone using the API to get access to the back-end's source code could produce unnecessary burdens for the IT administration teams operating the tool.
 
 ![the logo for GNU](https://www.gnu.org/graphics/gerwinski-gnu-head.png)
