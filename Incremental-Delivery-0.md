@@ -51,4 +51,4 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 
 ## 6. Architecture and Design Elements (Sayem & Mandeep)
 
-![Backend Architecture Diagram](https://i.imgur.com/hp5gQlX_d.png?maxwidth=520&shape=thumb&fidelity=high)
+![Backend Architecture Diagram](<img width="356" height="1321" alt="sEARCH Architecture Diagram" src="https://github.com/user-attachments/assets/59f586be-6180-440e-9aee-eb74335b2dc8" />)
