@@ -39,7 +39,7 @@ Since there will be sufficient complexity to this project from user and administ
 
 ## 4. Issue Tracking
 
-When the team decided against using Confluence the advantages of Jira were subsided. Github's issue tracking and Kanban board are east to use, familiar to those of us with Gitlab experience and well integrated.
+When the team decided against using Confluence the advantages of Jira were subsided. GitHub's issue tracking and Kanban board are east to use, familiar to those of us with Gitlab experience and well integrated.
 
 ## 5. Software License (Martin)
 
@@ -48,3 +48,7 @@ The software license chosen was GPLv3. The team feels its best that users have t
 We chose against the AGPLv3 as the license would confer upon anyone using the API to get access to the back-end's source code could produce unnecessary burdens for the IT administration teams operating the tool.
 
 ![the logo for GNU](https://www.gnu.org/graphics/gerwinski-gnu-head.png)
+
+## 6. Architecture and Design Elements (Sayem & Mandeep)
+
+![Backend Architecture Diagram](https://imgur.com/a/xkNnvEw)
