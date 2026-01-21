@@ -13,7 +13,7 @@ Requirements and Accountable Roles:
 | 9 | Repository Structure | Talha, Himanshu |
 | 10 | Spike Prototypes | Himanshu, Theo, Matt |
 | 11 | Inspections | Himanshu, Theo, Matt |
-| 12 | Process Structure (CI, Git Workflow, Review) | Talha, Himanshu |
+| 12 | Process Structure (CI, Git Workflow, Review) | Talha, Himanshu, Theo |
 | 13 | Plans for GitHub Actions and Build Pipeline(s) | Himanshu, Theo, Matt |
 | 14 | Build/Test Status Reporting | Himanshu, Theo, Matt |
 | 15 | Plans for Testability | Himanshu, Theo, Matt |
@@ -49,8 +49,10 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 
 ![the logo for GNU](https://www.gnu.org/graphics/gerwinski-gnu-head.png)
 
-## 6. Architecture and Design Elements
+## 12. Process Structure (CI, Git Workflow, Review)
+![CI Architecture Digram](https://i.imgur.com/a/7CTvGR5.png)
 
+## 6. Architecture and Design Elements
 ![Backend Architecture Diagram](https://i.imgur.com/hp5gQlX.png)
 
 8. Main Tech Stack Choices
