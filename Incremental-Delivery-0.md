@@ -54,6 +54,7 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 ![Backend Architecture Diagram](https://i.imgur.com/hp5gQlX.png)
 
 8. Main Tech Stack Choices
+
 (1) Cross-platform Development with Flutter
 
 According to the stakeholders, the short-term goal of the project is a desktop app that satisfies the basic requirements, but the long-term goal of the project will be a mobile app eventually.
