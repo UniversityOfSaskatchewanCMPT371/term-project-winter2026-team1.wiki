@@ -16,3 +16,12 @@ Requirements and Accountable Roles:
 14. Build/Test Status Reporting → BM
 15. Plans for Testability → TL & BM (CI perspective)
 16. Plans for Investments in Testability → TL 
+
+
+# Deliverable Descriptions
+
+## 5. Software License (Martin)
+
+The software license chosen was GPLv3. The team feels its best that users have the right to view, modify and learn from the system we create.
+
+![the logo for GNU](https://www.gnu.org/graphics/gerwinski-gnu-head.png)
