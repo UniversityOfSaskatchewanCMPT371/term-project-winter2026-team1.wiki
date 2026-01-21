@@ -7,7 +7,7 @@ Requirements and Accountable Roles:
 | 3 | Project Documentation | Martin |
 | 4 | Issue Tracking | Martin |
 | 5 | Software License | Martin |
-| 6 | Plans for Software Evolvability and Modifiability |  |
+| 6 | Plans for Software Evolvability and Modifiability | Yousif |
 | 7 | Start on Architecture and Design Elements | Sayem (Front End), Mandeep (Back End) |
 | 8 | Tech Stack Choices | Huayi (Tech Stack), Himanshu (CI) |
 | 9 | Repository Structure | Himanshu, Theo, Matt |
