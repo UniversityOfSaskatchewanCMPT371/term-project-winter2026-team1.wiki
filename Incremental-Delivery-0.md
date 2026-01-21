@@ -55,11 +55,16 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 
 8. Main Tech Stack Choices
 (1) Cross-platform Development with Flutter
+
 According to the stakeholders, the short-term goal of the project is a desktop app that satisfies the basic requirements, but the long-term goal of the project will be a mobile app eventually.
 So for the frontend, a cross-platform solution fits the needs of the project.
 Flutter is the most mature and popular choice of all the major cross-platform solutions.
+
 (2) Self-hosted Supabase
+
 Supabase provides most of the features that are necessary for the current project, including an tightly integrated system of authentication, Postgres database for tabular SQL data and Supabase Storage for storing large files.
 Cybersecurity will be a major concern for this project. Using a mature self-hosted cloud solution will be the most secure way, and it significantly lowers the workload of backend development so we can save time.
+
 (3) Self-hosted PowerSync
+
 One nice-to-have of the project features is offline usage. To address this requirement, self-hosted PowerSync should solve it. PowerSync provides the offline local SQLite database Flutter can use, and it synchronizes and handles conflicts with Supabase.
