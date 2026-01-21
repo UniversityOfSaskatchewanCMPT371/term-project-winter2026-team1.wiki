@@ -49,12 +49,6 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 
 ![the logo for GNU](https://www.gnu.org/graphics/gerwinski-gnu-head.png)
 
-## 12. Process Structure (CI, Git Workflow, Review)
-
-<img width="2832" height="869" alt="figma CI" src="https://github.com/user-attachments/assets/6d1635dd-9177-44ee-82bb-32ebbc157714" />
-
-https://www.figma.com/board/65vrI0GSwVvoEc71tZ4CWB/Untitled?node-id=0-1&t=JSkvbLKMbN9d288m-1
-
 ## 6. Architecture and Design Elements
 ![Backend Architecture Diagram](https://i.imgur.com/hp5gQlX.png)
 
@@ -74,3 +68,9 @@ Cybersecurity will be a major concern for this project. Using a mature self-host
 (3) Self-hosted PowerSync
 
 One nice-to-have of the project features is offline usage. To address this requirement, self-hosted PowerSync should solve it. PowerSync provides the offline local SQLite database Flutter can use, and it synchronizes and handles conflicts with Supabase.
+
+## 12. Process Structure (CI, Git Workflow, Review)
+
+<img width="2832" height="869" alt="figma CI" src="https://github.com/user-attachments/assets/6d1635dd-9177-44ee-82bb-32ebbc157714" />
+
+https://www.figma.com/board/65vrI0GSwVvoEc71tZ4CWB/Untitled?node-id=0-1&t=JSkvbLKMbN9d288m-1
