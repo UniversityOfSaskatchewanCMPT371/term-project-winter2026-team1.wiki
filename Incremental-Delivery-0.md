@@ -70,13 +70,33 @@ Cybersecurity will be a major concern for this project. Using a mature self-host
 
 One nice-to-have of the project features is offline usage. To address this requirement, self-hosted PowerSync should solve it. PowerSync provides the offline local SQLite database Flutter can use, and it synchronizes and handles conflicts with Supabase.
 
+## 9. Repo structure
+
+Repo structure will involve both the CLIENT and SERVER existing in the same repo, all testing will also be embedded in the repo along all source code. The structure will have a MASTER/main that will require the CI pipeline to be completed in order to merge, development branches are allowed and do not need to follow CI pipeline until they are "merged" with the master. Large branches are heavily discouraged.
+
+## 10. Spike prototypes
+
+Spike prototypes will be strongly time limited in order to stop scope creep and not spend too much time on prototyping. Spike prototypes will be setup before development begins and clear timelines will be given. Team members shall consistently communicate progess and rely on SCRUM daily meetings in order to communicate about blockers and shifts required to requirements due to experimentation on their prototype.
+
+# 11. Inspections
+
+Inspections will involve an AC (Acceptance criteria) objective set on epics/features. This will involve clear output on who is required to review the acceptance criteria and that feature/ticket CANNOT be set to complete until the acceptance criteria are done. Acceptance Criteria can include, clear manual testing, stakeholder requirements that must be finished/completed in this 'inspection' or automated testing that must PASS before the ticket can be closed.
+
 ## 12. Process Structure (CI, Git Workflow, Review)
 
 <img width="2832" height="869" alt="figma CI" src="https://github.com/user-attachments/assets/6d1635dd-9177-44ee-82bb-32ebbc157714" />
-(1.) Process Structure will involve an initial "git commit" or git review that will trigger a basic suite of tests to do, smoke tests, static analysis (code style enforcement and general static analysis), general available unit tests on direct code and a build end to end to check for compilation errors and build blockages. This will BLOCK the code from going through if it fails any of these steps.
+(1.) Process Structure will involve an initial "git commit" or git review that will trigger a basic suite of tests to do, smoke tests, static analysis (code style enforcement and general static analysis), general available unit tests on direct code and a build end to end to check for compilation errors and build blockages. This will BLOCK the code from going through if it fails any of these steps, including static analysis.
 
-(2.) Second step will involve a github review involving at least 2 developers, preference is preferred for owners of that area of code, however that is not necessary. This peer review is vital and a strong emphasis on code quality and readability will be involve this review.
+(2.) Second step will involve a github review involving at least 2 developers, preference for reviews are owners/managers of that area of code, however that is not necessary. This peer review is vital and a strong emphasis on code quality and readability will be involve this review.
 
-(3.) End to end integration test. This will involve the majority of all available tests, limiting it to under an hour. This will NOT include large smoke tests and long term stress testing, this will be done in the NIGHTLY test.
+(3.) End to end integration test. This will involve the majority of all available tests, limiting it to under an hour. This will NOT include large smoke tests and long term stress testing, large tests will be done in the NIGHTLY test.
+
+## 13 Plans for Github Actions and Build Pipelines
+
+Number 12 already discusses the basic walk through for build pipelines and it's associated github actions. Direct actions are not set in stone and are dependent on what programs are needed to accomplish the build. Basic logging capacities are available with git hub actions and Logging severity already exists in Dart for Flutter. Github actions notifications will be enabled only on if a failed task occurs. Basic html reports are already available to allow a clean output on git commit testing, nightly tests, final git pull tests and unit testing.
+
+# 14 Build/Test Status Reporting
+
+Reporting will be focused around git hub actions executing CI and automated testing. GITHUB ACTIONS will handle basic error reporting for developers and research is continuing on potential VECTOR log collection and Grafana log centralization. As of writing, the focus will be on basic log collections using stdout and stderr and programmatic log escalation.
 
 https://www.figma.com/board/65vrI0GSwVvoEc71tZ4CWB/Untitled?node-id=0-1&t=JSkvbLKMbN9d288m-1
