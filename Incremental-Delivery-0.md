@@ -53,13 +53,13 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 
 (1) Plans for the Software Evolvability - Over time but also throughout the process
 
-Software evolvability will focus on making sure the system can grow as the project continues and as requirements change. The stakeholder has made it clear that this is a research tool built around existing data, so the system should not be locked into a fixed set of features. New artifact categories, tags, and additional data should be able to be added later without needing to redesign the system.
+The primary goal of software evolvability is to ensure the system will be capable of adapting to changes during both the development phase and throughout the project due to evolving requirements. The stakeholder indicated the project is a research tool developed using an existing dataset; therefore, the system will be designed to remain flexible and adaptable rather than to be confined to a fixed set of features. If there are any changes to how researchers need to use the system, it should be possible to add new artifact categories, tags, and data types into the system and support those additions without having to fundamentally redesign the system for each addition.
 
-The backend will be built around a single API that handles all communication with the database. This allows new features or clients to be added while keeping the backend mostly unchanged. The current focus is a desktop application, but the same backend setup can support other platforms later if needed.
+A central API will be used to route all interactions with the database, which will allow for the introduction of new features or client applications while keeping changes to the backend minimal. Although the primary focus will be developing the desktop version of the product, the backend system will be designed to support other platforms in the future if needed.
 
 (2) Plans for Software Modifiability
 
-for the modifiability aspect, the main goal is to make certain changes feel more safe and more easier than usual. When something changes to the backend or database should not cause the rest of the system to fail or require large rewrites.To support this, the client will never connect directly to the database and will instead go through the API. The client, backend, and database will remain separated so changes stay contained to one part of the system. This makes bug fixes, updates, and small improvements easier to apply and test without affecting unrelated areas of the project.
+for the modifiability aspect, the main goal is to make certain changes feel more safe and more easier than usual. When something changes to the backend or database should not cause the rest of the system to fail or require large rewrites.To support this, the client will never connect directly to the database and will instead go through the API. The client, backend, and database will remain separated so changes stay contained to one part of the system. This makes bug fixes, updates, and small improvements easier to apply and test without affecting unrelated areas of the project (future teams can update parts of the system without needing to understand or change everything at once.”) .
 
 
 ## 7. Architecture and Design Elements
