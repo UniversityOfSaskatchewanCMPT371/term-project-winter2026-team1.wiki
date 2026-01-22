@@ -49,11 +49,14 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 
 ![the logo for GNU](https://www.gnu.org/graphics/gerwinski-gnu-head.png)
 
-## 6. Architecture and Design Elements
-![Backend Architecture Diagram](https://i.imgur.com/hp5gQlX.png)
-<img width="1241" height="571" alt="chart_371_ui01" src="https://github.com/user-attachments/assets/edc0b21d-5ac5-414b-96d2-5182dd56f290" />
+## 7. Architecture and Design Elements
+### Back End Architecture 
+![Back End Architecture Diagram](https://i.imgur.com/hp5gQlX.png)
 
-8. Main Tech Stack Choices
+### Front End Architecture 
+![Front End Architecture Diagram]<img width="1241" height="571" alt="chart_371_ui01" src="https://github.com/user-attachments/assets/edc0b21d-5ac5-414b-96d2-5182dd56f290" />
+
+## 8. Main Tech Stack Choices
 
 (1) Cross-platform Development with Flutter
 
