@@ -73,5 +73,8 @@ One nice-to-have of the project features is offline usage. To address this requi
 ## 12. Process Structure (CI, Git Workflow, Review)
 
 <img width="2832" height="869" alt="figma CI" src="https://github.com/user-attachments/assets/6d1635dd-9177-44ee-82bb-32ebbc157714" />
+1. Process Structure will involve an initial "git commit" or git review that will trigger a basic suite of tests to do, smoke tests, static analysis (code style enforcement and general static analysis), general available unit tests on direct code and a build end to end to check for compilation errors and build blockages. This will BLOCK the code from going through if it fails any of these steps.
+2. Second step will involve a github review involving at least 2 developers, preference is preferred for owners of that area of code, however that is not necessary. This peer review is vital and a strong emphasis on code quality and readability will be involve this review.
+3. End to end integration test. This will involve the majority of all available tests, limiting it to under an hour. This will NOT include large smoke tests and long term stress testing, this will be done in the NIGHTLY test.
 
 https://www.figma.com/board/65vrI0GSwVvoEc71tZ4CWB/Untitled?node-id=0-1&t=JSkvbLKMbN9d288m-1
