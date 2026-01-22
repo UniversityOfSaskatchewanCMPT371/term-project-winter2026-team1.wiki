@@ -51,7 +51,7 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 
 ## 7. Architecture and Design Elements
 ### Back End Architecture 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/1GCH3BtF/s-EARCH-Backend-Architecture-Diagram.png" alt="s-EARCH-Backend-Architecture-Diagram" border="0" /></a>
+![Back End](https://i.ibb.co/1GCH3BtF/s-EARCH-Backend-Architecture-Diagram.png)
 
 ### Front End Architecture 
 <img width="1241" height="571" alt="chart_371_ui01" src="https://github.com/user-attachments/assets/edc0b21d-5ac5-414b-96d2-5182dd56f290" />
