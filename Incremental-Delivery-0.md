@@ -113,3 +113,17 @@ Number 12 already discusses the basic walk through for build pipelines and it's 
 Reporting will be focused around git hub actions executing CI and automated testing. GITHUB ACTIONS will handle basic error reporting for developers and research is continuing on potential VECTOR log collection and Grafana log centralization. As of writing, the focus will be on basic log collections using stdout and stderr and programmatic log escalation.
 
 https://www.figma.com/board/65vrI0GSwVvoEc71tZ4CWB/Untitled?node-id=0-1&t=JSkvbLKMbN9d288m-1
+
+## 17 Initial Thoughts on Top 10 Risks
+| Rank | Risk | Likelihood | Consequence | Score |
+|---|---|---|---|---|
+| 1 | External academic workload reducing project capacity | 8 | 7 | 56 |
+| 2 | Loss of early momentum on initial deliverables | 7 | 7 | 49 |
+| 3 | Inconsistent team attendance impacting coordination | 7 | 6 | 42 |
+| 4 | Unclear or evolving stakeholder requirements | 6 | 7 | 42 |
+| 5 | Misconfigured security rules causing data exposure | 5 | 8 | 40 |
+| 6 | Self-hosted insfrastructure feasability and reliability concerns | 5 | 7 | 35 |
+| 7 | Unauthorized access to API or database services | 4 | 8 | 32 |
+| 8 | PowerSync breaking changes or sync instability | 4 | 7 | 28 |
+| 9 | Stakeholders unable to maintain niche tech stack | 4 | 6 | 24 |
+| 10 | Team members dropping the course | 3 | 7 | 21 |
