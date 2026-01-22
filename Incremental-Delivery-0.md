@@ -54,7 +54,7 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 ![Back End Architecture Diagram](https://i.imgur.com/hp5gQlX.png)
 
 ### Front End Architecture 
-![Front End Architecture Diagram](<img width="1241" height="571" alt="chart_371_ui01" src="https://github.com/user-attachments/assets/edc0b21d-5ac5-414b-96d2-5182dd56f290" />)
+<img width="1241" height="571" alt="chart_371_ui01" src="https://github.com/user-attachments/assets/edc0b21d-5ac5-414b-96d2-5182dd56f290" />
 
 ## 8. Main Tech Stack Choices
 
