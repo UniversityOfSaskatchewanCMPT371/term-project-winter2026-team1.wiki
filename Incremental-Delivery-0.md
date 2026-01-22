@@ -41,7 +41,7 @@ Since there will be sufficient complexity to this project from user and administ
 
 When the team decided against using Confluence the advantages of Jira were subsided. GitHub's issue tracking and Kanban board are east to use, familiar to those of us with Gitlab experience and well integrated.
 
-## 5. Software License (Martin)
+## 5. Software License
 
 The software license chosen was GPLv3. The team feels its best that users have the right to view, modify and learn from the system we create. In the interest of providing researchers with better tools to collect and analyze data it's not in the interest of academic integrity for the tooling properties to be hidden.
 
@@ -51,7 +51,7 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 
 ## 7. Architecture and Design Elements
 ### Back End Architecture 
-![Back End Architecture Diagram](https://i.imgur.com/hp5gQlX.png)
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/1GCH3BtF/s-EARCH-Backend-Architecture-Diagram.png" alt="s-EARCH-Backend-Architecture-Diagram" border="0" /></a>
 
 ### Front End Architecture 
 <img width="1241" height="571" alt="chart_371_ui01" src="https://github.com/user-attachments/assets/edc0b21d-5ac5-414b-96d2-5182dd56f290" />
