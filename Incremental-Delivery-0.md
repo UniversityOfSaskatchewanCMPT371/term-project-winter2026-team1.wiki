@@ -49,6 +49,19 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 
 ![the logo for GNU](https://www.gnu.org/graphics/gerwinski-gnu-head.png)
 
+## 6. Plans for Software Evolvability and Modifiability
+
+(1) Plans for the Software Evolvability - Over time but also throughout the process
+
+Software evolvability will focus on making sure the system can grow as the project continues and as requirements change. The stakeholder has made it clear that this is a research tool built around existing data, so the system should not be locked into a fixed set of features. New artifact categories, tags, and additional data should be able to be added later without needing to redesign the system.
+
+The backend will be built around a single API that handles all communication with the database. This allows new features or clients to be added while keeping the backend mostly unchanged. The current focus is a desktop application, but the same backend setup can support other platforms later if needed.
+
+(2) Plans for Software Modifiability
+
+for the modifiability aspect, the main goal is to make certain changes feel more safe and more easier than usual. When something changes to the backend or database should not cause the rest of the system to fail or require large rewrites.To support this, the client will never connect directly to the database and will instead go through the API. The client, backend, and database will remain separated so changes stay contained to one part of the system. This makes bug fixes, updates, and small improvements easier to apply and test without affecting unrelated areas of the project.
+
+
 ## 7. Architecture and Design Elements
 ### Back End Architecture 
 ![Back End](https://i.ibb.co/pBVnWL6S/s-EARCH-Architecture-Diagram-drawio-3.png)
