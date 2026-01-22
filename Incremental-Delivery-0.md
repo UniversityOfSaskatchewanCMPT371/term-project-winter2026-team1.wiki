@@ -54,7 +54,7 @@ We chose against the AGPLv3 as the license would confer upon anyone using the AP
 ![Back End Architecture Diagram](https://i.imgur.com/hp5gQlX.png)
 
 ### Front End Architecture 
-![Front End Architecture Diagram]<img width="1241" height="571" alt="chart_371_ui01" src="https://github.com/user-attachments/assets/edc0b21d-5ac5-414b-96d2-5182dd56f290" />
+![Front End Architecture Diagram](<img width="1241" height="571" alt="chart_371_ui01" src="https://github.com/user-attachments/assets/edc0b21d-5ac5-414b-96d2-5182dd56f290" />)
 
 ## 8. Main Tech Stack Choices
 
@@ -81,7 +81,7 @@ Repo structure will involve both the CLIENT and SERVER existing in the same repo
 
 Spike prototypes will be strongly time limited in order to stop scope creep and not spend too much time on prototyping. Spike prototypes will be setup before development begins and clear timelines will be given. Team members shall consistently communicate progess and rely on SCRUM daily meetings in order to communicate about blockers and shifts required to requirements due to experimentation on their prototype.
 
-# 11. Inspections
+## 11. Inspections
 
 Inspections will involve an AC (Acceptance criteria) objective set on epics/features. This will involve clear output on who is required to review the acceptance criteria and that feature/ticket CANNOT be set to complete until the acceptance criteria are done. Acceptance Criteria can include, clear manual testing, stakeholder requirements that must be finished/completed in this 'inspection' or automated testing that must PASS before the ticket can be closed.
 
@@ -98,7 +98,7 @@ Inspections will involve an AC (Acceptance criteria) objective set on epics/feat
 
 Number 12 already discusses the basic walk through for build pipelines and it's associated github actions. Direct actions are not set in stone and are dependent on what programs are needed to accomplish the build. Basic logging capacities are available with git hub actions and Logging severity already exists in Dart for Flutter. Github actions notifications will be enabled only on if a failed task occurs. Basic html reports are already available to allow a clean output on git commit testing, nightly tests, final git pull tests and unit testing.
 
-# 14 Build/Test Status Reporting
+## 14 Build/Test Status Reporting
 
 Reporting will be focused around git hub actions executing CI and automated testing. GITHUB ACTIONS will handle basic error reporting for developers and research is continuing on potential VECTOR log collection and Grafana log centralization. As of writing, the focus will be on basic log collections using stdout and stderr and programmatic log escalation.
 
