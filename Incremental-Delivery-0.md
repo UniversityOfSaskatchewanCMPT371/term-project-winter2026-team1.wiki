@@ -10,7 +10,7 @@ Requirements and Accountable Roles:
 | 6 | Plans for Software Evolvability and Modifiability | Yousif |
 | 7 | Start on Architecture and Design Elements | Sayem (Back End), Mandeep (Front End) |
 | 8 | Tech Stack Choices | Huayi (Tech Stack), Himanshu (CI) |
-| 9 | Repository Structure | Talha, Himanshu |
+| 9 | Repository Structure | Theo, Talha, Himanshu |
 | 10 | Spike Prototypes | Himanshu, Theo, Matt |
 | 11 | Inspections | Himanshu, Theo, Matt |
 | 12 | Process Structure (CI, Git Workflow, Review) | Talha, Himanshu, Theo |
