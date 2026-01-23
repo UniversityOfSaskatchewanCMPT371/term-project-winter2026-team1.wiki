@@ -140,3 +140,6 @@ https://www.figma.com/board/65vrI0GSwVvoEc71tZ4CWB/Untitled?node-id=0-1&t=JSkvbL
 | 8 | Loss of early momentum on initial deliverables | 5 | 7 | 35 |
 | 9 | Unauthorized access to API or database services | 3 | 10 | 30 |
 | 10 | Team members dropping the course | 3 | 8 | 24 |
+
+# Presentation as shown on 2026-01-26
+[ID0 Presentation.pdf](https://github.com/user-attachments/files/24812567/ID0.Presentation.pdf)
