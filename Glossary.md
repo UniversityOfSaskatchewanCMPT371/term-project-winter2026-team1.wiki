@@ -31,9 +31,9 @@
 
 ### Prototypes
 
-### semantic versioning
+### Semantic versioning
 
-### squash merging
+### Squash merging
 
 ### Smoke Tests
 
