@@ -6,6 +6,6 @@
 | --- | --- |
 | Martin (PM) | Sayem |
 | Theo (BM) | Himanshu |
-| Talha (RM) | |
+| Talha (RM) | Yousif |
 | Huayi (T/D Lead) | Jonathan |
 | Matt (T/D Lead) | |
