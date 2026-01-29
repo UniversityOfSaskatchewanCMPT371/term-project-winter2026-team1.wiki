@@ -7,5 +7,5 @@
 | Martin (PM) | Sayem |
 | Theo (BM) | Himanshu |
 | Talha (RM) | |
-| Huayi (T/D Lead) | |
+| Huayi (T/D Lead) | Jonathan |
 | Matt (T/D Lead) | |
