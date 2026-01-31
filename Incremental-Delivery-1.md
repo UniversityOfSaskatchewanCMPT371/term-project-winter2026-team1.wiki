@@ -1,8 +1,8 @@
 # Broken Down Syllabus:
 Broken down ID1 requirements as reported by Sayem: https://docs.google.com/document/d/1wSB3NsxT6_WrAgOC7b5O72Rhrkk7fqk-D_0S6tQa-gg/edit?usp=sharing
 
-# Requirements
-## System Architecture and Design
+# System Architecture and Design
+Please give a thorough breakdown of the following:
 ## Thorough Characterization of the System Architecture
 * Overall Structure of the system (ideally uml diagrams that show api endpoints)
 * Major Subsystems/components
@@ -44,7 +44,15 @@ High-level description
 * Spike Prototypes
   * Documentation regarding Spike Prototypes
     * Relaxed requirements. Docs discuss what you did and what you learned, and a teaching tool.
-
+  * Findings from each spike:
+    * What was tested
+    * What was learned
+    * What Decision it informed
+  * Connection between spikes and planned system
+* Working System State
+  * Runnable and stable system state
+    * System should build and run, or at least we should have a spike prototype running
+  *'
 * NO Formal Specification Documentation Needed
 ---
 
