@@ -166,7 +166,18 @@ The main focus for ID2 will be to deliver a usable prototype that supports core 
 <img width="1357" height="405" alt="jakeFigma" src="https://github.com/user-attachments/assets/a6660fee-b95f-4467-9609-e2bc10dd7f88" />
 
 # Role Documentation
-<img width="1224" height="1256" alt="image" src="https://github.com/user-attachments/assets/1c353632-60b2-4841-b479-5ce91a1a214b" />
+<img width="1235" height="1260" alt="image" src="https://github.com/user-attachments/assets/c29b8faf-e885-48ab-80b3-44e7d3468653" />
+
+
+## Shadowing Responsibilities
+| Role | Shadow |
+| --- | --- |
+| Martin (PM) | Sayem |
+| Theo (BM) | Himanshu |
+| Talha (RM) | Yousif |
+| Huayi (T/D Lead) | Jonathan |
+| Matt (T/D Lead) | Tyler |
+
 
 # Review and Inspection Notes
 https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.kqeq8p14zn2j
