@@ -8,7 +8,17 @@ Broken down ID1 requirements as reported by Sayem: https://docs.google.com/docum
 
 # Spike Prototypes
 
-## Prototype 1
+## Spike prototype CI Pipeline and dockerized system:
+
+The goal of this CI Pipeline was to test our initial docker setup in a github actions pipeline and assess the risk of using our containerized networking in CI Pipeline and test cases. The spike prototype assessed multiple technologies including, github actions, self hosted github runners, dockerized networks and flutter testing pipeline in github.
+
+All the work done on this prototype was done in tandem in the branch “alt-folder-structure’’. It assessed and fixed our networking problems as well as did a rough test of CI pipelining. You can find our super basic yml files in the /.github/ directory. We did not add this directly to our CI as we are still waiting for github runners from the University. In the meantime we ran Theo’s self hosted github runner on a private network at home as a sanity check to ensure the tech stacked work. You can see this in the ‘x’ marked next the repo with all our failed attempts. They weren’t direct failures and were used to test our build pipeline.
+
+The big thing we learned was that there is a major skill/learning curve associated with self hosting a complex system. Supabase, powersync and the flutter application all need to work in tandem on each developer's local system in order to function. Furthermore, the majority of the group does not have experience debugging complicated networking issues such as port conflictions or race conditions on build start ups. This alt-folder-structure addressed this struggle by facilitating the build system with only a few command using docker compose and automated key handling for the database API interactions. Due to the difficulty involved in this and general spike prototype exploring this, CI pipeline was minimal. The major change done is ‘develop’ mandates a pull request and must be code reviewed by 2 people in order to merge.
+
+This investigation allowed us to gain confidence on our initial CI pipeline ideas as well as get up to speed on github actions and familiarize us with the tech stack interacting as a whole system. As a spike prototype goes, this will be used as inspiration for our main id2 feature but will inevitably be deleted.
+
+
 
 Each spike must:
   * Address a specific technical risk or unknown
