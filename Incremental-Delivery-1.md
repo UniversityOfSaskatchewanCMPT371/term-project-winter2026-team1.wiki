@@ -18,6 +18,8 @@ The big thing we learned was that there is a major skill/learning curve associat
 
 This investigation allowed us to gain confidence on our initial CI pipeline ideas as well as get up to speed on github actions and familiarize us with the tech stack interacting as a whole system. As a spike prototype goes, this will be used as inspiration for our main id2 feature but will inevitably be deleted.
 
+You can view this spike prototype here: https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/tree/alt-folder-structure
+
 
 
 Each spike must:
