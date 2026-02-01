@@ -1,4 +1,4 @@
-# Broken Down Syllabus:
+[text](url)# Broken Down Syllabus:
 Broken down ID1 requirements as reported by Sayem: https://docs.google.com/document/d/1wSB3NsxT6_WrAgOC7b5O72Rhrkk7fqk-D_0S6tQa-gg/edit?usp=sharing
 
 
@@ -23,7 +23,19 @@ Each spike must:
 
 ## Prototype 2
 
-## Prototype 3
+## Prototype 3 pgTAP
+We planned to use pgTAP to make unit tests for our database, the prototype was to use basic pgTAP commands for learning purposes.
+
+What was learned:
+- that pgTAP provides many functions to do assertions and commands that can be used to count the number of assertions that passed and failed
+
+how to assert that 
+- a table exists
+- a table has a specified column
+- that 2 things are equal (in this case, how to check if the contents of a row in the database was what was expected)
+
+
+
 
 # Source Code Repository
 https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
