@@ -10,6 +10,17 @@ Broken down ID1 requirements as reported by Sayem: https://docs.google.com/docum
 
 ## Prototype 1
 
+Each spike must:
+  * Address a specific technical risk or unknown
+  * Be tightly scoped
+  * Use one or two technologies
+  * Explanation of findings from each spike
+  * What was tested
+  * What was learned
+  * What decision it informed
+  * Connection between spikes and planned system
+  * How spike results influenced architecture or plans
+
 ## Prototype 2
 
 ## Prototype 3
