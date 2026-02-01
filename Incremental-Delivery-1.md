@@ -8,7 +8,7 @@ Broken down ID1 requirements as reported by Sayem: https://docs.google.com/docum
 
 # Spike Prototypes
 
-## Spike prototype CI Pipeline and dockerized system:
+## 1. Spike prototype CI Pipeline and dockerized system:
 
 The goal of this CI Pipeline was to test our initial docker setup in a github actions pipeline and assess the risk of using our containerized networking in CI Pipeline and test cases. The spike prototype assessed multiple technologies including, github actions, self hosted github runners, dockerized networks and flutter testing pipeline in github.
 
