@@ -1,6 +1,8 @@
 [text](url)# Broken Down Syllabus:
 Broken down ID1 requirements as reported by Sayem: https://docs.google.com/document/d/1wSB3NsxT6_WrAgOC7b5O72Rhrkk7fqk-D_0S6tQa-gg/edit?usp=sharing
 
+# Source Code Repository
+https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
 # Software Architecture
 ## Reasoning
@@ -48,10 +50,6 @@ how to assert that
 
 
 
-
-# Source Code Repository
-https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
-
 # CI Pipeline Configuration
 CI Pipeline status:
 
@@ -74,6 +72,69 @@ This is being tracked here and in more detail. Once refinement is set and our sp
 ## Evidence
 
 # Requirements document
+This section describes the system's initial requirements, our goals for the upcoming milestone (ID2), and the team's strategy for transitioning from early prototypes to a functional implementation. Stakeholder meetings, Discord conversations, and internal team planning provide the foundation for these criteria.
+
+Initial Requirements
+
+    a) Functional Requirements (user-facing)
+
+These specifications outline the functions that users of the system must be able to do.
+
+    1) Through an application interface, the system must enable the researchers to access data. Direct access to the database is not allowed.
+
+    2) A desktop application is the main development platform. In the future, additional platforms might also be taken into consideration.
+
+    3) Artifacts and sites must be able to be searched and filtered using attribute qualities by the system.
+
+    4) Artifacts must be arranged according to a standardized classification scheme.
+
+    5) The search results must be shown in an easy-to-read table that resembles a spreadsheet.
+
+    6) User authentication and basic role management (admin and normal user) must be part of the system.
+
+    7) New records for sites, levels, and artifacts must be able to be made by users.
+
+    8) Newly created records must be editable and updatable by users.
+
+    9) Advanced search functions should be supported by the system; these will be improved in subsequent phases.
+
+    10) Results should be able to be exported from the system in CSV or Excel formats.
+
+    b) Non-functional requirements (System qualities)
+
+These requirements would be used to describe how the system would perform and operate. 
+    1) Stakeholder data ownership must be maintained, and the system must be self-hosted.
+
+    2) Encrypted connections (TLS/HTTPS) must be used for all client-backend communication.
+
+    3) When a connection is available, the system should enable synchronization for offline use.
+
+    4) Functionality and usability should take precedence over aesthetic appeal in the user interface.
+
+    5) Real stakeholder data cannot be moved externally and must stay on authorized hardware.
+
+    6) For routine research use, the system should be dependable and stable.
+
+
+## Requirements for the next deliverable(ID2)
+
+The main focus for ID2 will be to deliver a usable prototype that supports core research workflows, and by the it should include the following:- 
+
+    1) A functional desktop application with role-based access and login.
+
+    2) An actual database is linked to a functional search interface.
+
+    3) A table that shows the results of the search.
+
+    4) a minimum of one finished process (site, level, or item).
+
+    5) An update/edit function for newly created records.
+
+    6) Encrypted communication is safe.
+
+    7) Basic features for exporting data (if possible).
+
+    8) clear documentation on the system's deployment.
 
 # Test Cases and Test Matrix
 
@@ -89,13 +150,275 @@ This is being tracked here and in more detail. Once refinement is set and our sp
 # Effort/Size Estimation
 
 # GUI/Paper Prototypes
+## Yousif's Prototype
+<img width="747" height="560" alt="image" src="https://github.com/user-attachments/assets/f97e329f-8b8d-4b1c-9d19-223c71c596c1" />
+<img width="747" height="560" alt="image" src="https://github.com/user-attachments/assets/fc556a09-c29c-4ebb-9e06-eae60d90f186" />
+<img width="747" height="560" alt="image" src="https://github.com/user-attachments/assets/d70a85ee-65bb-4b06-b6f0-a44eebb79677" />
+
+## Sayem's Prototype
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c9ebbe2e-824b-4836-89b2-2a73babf29da" />
+
+## Talha's Prototype
+<img width="2944" height="2059" alt="image" src="https://github.com/user-attachments/assets/0b2a2cdb-b507-4e30-8d76-8c1757fac746" />
+
+## Jake's Prototype
+[Figma Link](https://www.figma.com/board/W88JK1JWOD3HydGdiq8V72/cmpt-371?node-id=0-1&p=f&t=1A70kdrvzmAgnbNe-0)
+<img width="1357" height="405" alt="jakeFigma" src="https://github.com/user-attachments/assets/a6660fee-b95f-4467-9609-e2bc10dd7f88" />
 
 # Role Documentation
+<img width="1224" height="1256" alt="image" src="https://github.com/user-attachments/assets/1c353632-60b2-4841-b479-5ce91a1a214b" />
 
 # Review and Inspection Notes
+https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.kqeq8p14zn2j
 
-# Stakeholder Meeting Notes
 
 # Activity Reporting
 
+# Stakeholder Meeting Notes
+[Google Docs Link](https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.a9jxt0b5lx3c)
+
+## Stakeholder Meeting **Wednesday, Jan 28**
+
+## **Duration:** 10:30am \- 
+
+## **Attendees**
+
+* Attendees: Huayi, Martin, Jake, Matt, Yousif, Sayem  
+* Recorders: Tyler, Martin
+* Stakeholder(s) present:  Dr Stuart, Bennett, Dr Clark,
+### Note
+This is the meeting notes in full, the software requirements are more clearly defined above. This has been used as our source of truth.
+
+### **Goals**
+
+- Refine specification requirements  
+- Get feedback on UI prototypes  
+ 
+### Must have features:
+
+* An application that connects to the database  
+  * Researchers cannot connect directly to the database  
+* Desktop Client for said application  
+  * The tools we’re using will be able to make mobile/web systems relatively easily, but we feel that’s out of scope for now.  
+  * Staged building \- research oriented \-\> public/management oriented  
+* Researchers are able to search the database, through filtering by different components  
+* Artifacts are able to be categorized  
+* Data visualization will be basic. Likely in the form of a spreadsheet  
+  * We mocked up a few ideas  
+  * Everything up to faunal sample is well defined:\>  
+  * Make software good enough for refactoring
+
+* Login System  
+  * Basic Role System  
+    * Admin check  
+    * ‘User’ will have very limited permissions as a proof of concept for the project. Further development time would be needed to get this right. 
+
+* Advanced Search  
+  * This needs further refinement. Plain SQL seems like a surefire bet, or even SQL statements that go through “data sanitation”.
+
+* All communication between ‘remote’ database and the researcher’s computer goes through HTTP/TLS Encryption
+
+The data validation rules for the following two use cases could 
+
+* “Add/Create”  
+  * New site  
+  * New level  
+  * New artifact
+
+* A way to Edit and Update new data  
+  * Hoping to have strong data validation rules
+
+
+
+- Some smaller projects letter them and use report descriptions  
+- Could try to support both by keying?
+
+### Maybe features
+
+* Export to arcgis or other apps  
+  * We can probably consider it in our UI, but the actual work may be out of scope  
+* Photos/Audio/Large file handling  
+  * Adding these may be problematic  
+  * Just focus on images. (Can be small)  
+* Online Functionality
+
+### Open Questions
+
+* How does data ownership work in your estimation?  
+  * In creating new entries in the database  
+  * In accessing the database, a copy is made on your machine.   
+  * Expected and Understood
+--- 
+##  Meeting notes:
+
+- DJRX6 (letter LAT/Long) num site discovery  
+- Multiple fields, event search  
+- Basic search goes through all fields and does some matching?  
+- Advanced search AND OR, column based.  
+- Collection date and Estimated age of artifact/fauna  
+- Researchers should be able to add categories (add faunal/whatever)  
+- Users should not be able to delete anything  
+- Page to create more users is nice to have.  
+- Arch branch in BC has a pretty similar component, form \-\> site with more info and if there’s more than one site a more csv oriented output makes sense
+
+- Archaeology info
+  - Depth below surface \- 10 cm increments  
+  - Northing and easting
+
+- Action causing deletion should be reviewed.
+- Taxon, species, etc you can add more categories.
+  - Not new column/schema. Rows.
+- Logos\!\!
+
+End of Martin's section of notes, beginning of Tyler's.
+--- 
+- Envisioned development/versions in steps
+
+- Desktop to start, on a few machines in their offices  
+  - Want it to grow to a public museum interface  
+  - Then to mobile (they are using Ipads)  
+  - ^ feature teams should have the ability to do the above  
+- Does it need to have a uniform interface  
+  - In the end yes, but it doesn’t have to  
+- Research oriented then becoming more public and management oriented  
+  - Up to us how we want to do it, whether it is just focusing on the first thing while having the other in mind (keep it possible)  
+- Should be easy to upload data and download  
+- Can we turn off powersync on mobile?  
+  - Is afraid of someone messing up  
+- What powersync does  
+  - Provides a local database and a sync (server?) to sync with the server  
+- Need to be careful about conflict resolution  
+- Database dump file they provided  
+  - Didn’t provide the entire schema  
+  - Doesn’t have burn analysis  
+  - Somewhat has the samples  
+  - DO NOT TREAT IT AS THE DEFACTO SCHEMA THEY WANT  
+  - Everything up to sample faunal(?) is pretty well defined  
+    - Sites, levels, units, excavators, excavations,   
+      - Also materials and material descriptors but not as important  
+    - ER diagram  
+  - Sent us a headers file, each header is a column in the CSV  
+- CSV is totally denormalized  
+- The faker data (can treat as valid data for our designs)  
+- Do they plan to add columns later  
+  - For us, they said we shouldn’t consider it  
+  - We can treat the final schema as fixed  
+  - If they do plan to add columns, they will make someone else refactor it  
+- For data sets, making sure that they follow the format  
+- Site generator will generate a properly formatted site  
+- Depth(?) will be in 10cm increments   
+- Column for northing(?) and easting (?)  
+- Data types are likely to be strings  
+- How should audio and images be stored  
+  - There will be images (are pngs), but can be compressed jpegs  
+  - Audio and video will be later thing  
+  - Definitely not audio right now  
+- Having an album of images would be nice  
+  - Being able to flip through bear images, or site images  
+  - Filter system for the images as well  
+- What kind of search features should we aim for  
+  - Location (site)  
+  - Taxa represented (species and genera)  
+    - How many large animals were found at a site  
+    - Some will be unidentifiable  
+      - Small mammal  
+- Board numbers are latitude and longitude, last numbers are the order they were discovered  
+  - I think is the site location number  
+- Questions they would get  
+  - How much cider charcoal was found at a site  
+  - Number of large mammals at a site  
+  - How many fish were found at a certain level  
+- If general search is achievable, do it  
+  - They cannot tell us which keys to index and columns to look at  
+- How advanced search should look like  
+  - Something like searching for research papers  
+- How do you want the data entry to look like (sort of didn’t answer it)  
+- Specific things we need to filter by  
+  - The columns  
+  - Once you select site, it should restrict what levels you have access to, etc  
+- Need 2 dates, date it was found, and age
+
+### For UI
+
+Jake’s design
+
+- It would be nice to have a list display  
+- But also for some stuff like artifacts having a forum display all the information about that artifact would be nice  
+  - Seem to like Jake’s(?) idea  
+  - Would like the idea of a traditional list and one that has thumbnails  
+    - Would be ideal for the museum (which isn’t a priority for us?)
+
+
+
+
+Yousif’s UI design
+
+- Researchers should be able to add categories  
+  - Just because they found an albatross at a site, should have to have an admin to add it  
+- Regular users should not be able to delete information or edit  
+  - Should be admin role  
+- Bennett likes how it has a page for inputting data and one for adding users (?)  
+- Not sure between Jake’s design and Yousif’s
+
+Sayem’s design
+
+- Something wide open like that could be useful like being able to see some information already in the database while adding new data  
+  - Like suggestions
+
+- Something like excel or CSV would be fine for viewing it
+
+Missed a bit that Martin said he got (something about CSVs and what it's like in some other places or what others did? (I’m really not sure what I missed but that’s my best guess))
+
+Users
+
+- Should be able to add items and categories  
+  - Can add more items in the same column (add a new animal or something)  
+  - Can only add rows  
+- Cannot delete or change
+
+- Not a column per category  
+- Wouldn’t go off of what is in the database they have (there are columns they don’t use / don’t want)  
+- For the online functionality  
+  - Huayi was talking about cloud  
+    - As soon as they start putting in interview data, that has to be on physical hardware (that is the sensitive data)  
+    - The stuff we will be working with is fine for now  
+  - They are fine if the sync happens months later, doesn’t have to be in real time  
+  - Up to us whether we do cloud or local
+
+- They can bring in the IT people in when we are ready  
+- We would like to talk to the grad students at some point because they will be the end user  
+- They like to see their logos on things  
+- Emailed Martin the excel of how the data is currently set up, but keep in mind that they might not want all the columns
+
+- And and ors (programming conditionals)  
+  - Assume complete ignorance on it  
+- Fine to share faunal excel data with team  
+- Import export feature  
+  - They think it is impossible to import with their current dataset  
+- If we have questions about what should and shouldn’t be included, can ask them (Terry?)  
+- Really don’t want people to be able to get into the backend and screw with things  
+- Prof wanted us to ask about the licensing again  
+  - Talked about copy left  
+    - Martin thinks okay for academic purposes  
+  - MIT license       
+    - Is what we will go with (?)  
+  - So long as people are allowed to change it later on, it is fine
+
+- Local support  
+  - Whoever who has access to the device has access to the system
+
+- Reason why they were hesitant in giving us the excel (my notes are a mess in this section, Benett was just talking with Martin)  
+  - Talk to (dr stuart?) for sample, faunal  
+    - Something about a bag  
+    - Way more complicated then it needs to be (?)  
+  - Many things are either in a weird spot or are irrelevant  
+  - Taxonomy has a really defined hierarchy  
+    - Want to be able to search by shashal name, common name, and latin name  
+  - Also want to be able to have shashal(?) things  
+  - level , location details, and ???  
+
+
+
+
 # Presentation Slides
+To be submitted at a later date.
