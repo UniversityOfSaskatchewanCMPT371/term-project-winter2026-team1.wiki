@@ -1,4 +1,4 @@
-<img width="1235" height="1260" alt="image" src="https://github.com/user-attachments/assets/e4f2e409-01ca-4779-a6a9-9da6990f6e80" />
+<img width="1235" height="1260" alt="image" src="https://github.com/user-attachments/assets/8b9436ba-32ab-4562-9bcc-1eac47ded45f" />
 
 
 # Shadowing Responsibilities
