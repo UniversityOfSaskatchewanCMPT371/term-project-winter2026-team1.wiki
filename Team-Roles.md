@@ -1,4 +1,4 @@
-![Figma Board of Team Roles](https://github.com/user-attachments/assets/0ea40f10-c9b0-40b4-8ec8-080c0ef8567b)
+<img width="1224" height="1256" alt="image" src="https://github.com/user-attachments/assets/1dfe1caa-1813-4856-9855-603b56248780" />
 
 
 # Shadowing Responsibilities
