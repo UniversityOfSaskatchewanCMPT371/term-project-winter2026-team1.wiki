@@ -51,6 +51,20 @@ how to assert that
 https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
 # CI Pipeline Configuration
+CI Pipeline status:
+
+Due to the difficulties involved in setting up the builds and the lack of readily available runners. The major pipeline work was not met for id1. Going forward the main goals of id2 will be as follows:
+
+1. Blocking git pulls if flutter analyze requirements are not met
+2. Initializing/setting up flutter_lints to our project
+3. Enforce a commit style using commit-msg hooks (regex check)
+4. Setting up a nightly build that runs and moves all daily ‘develop’ changes to main
+5. Setting up a build end-to-end test that verifies all systems can come up
+6. Enforcing and blocking a git pulls based on the outcome of a unit test suite
+7. Setting up an integration test that blocks the git pull if it fails.
+
+
+This is being tracked here and in more detail. Once refinement is set and our sprint starts these will be completed for id2: https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/issues/12
 
 # Smoke Test
 ## Description
