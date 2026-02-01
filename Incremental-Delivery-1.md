@@ -53,7 +53,7 @@ https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 # CI Pipeline Configuration
 CI Pipeline status:
 
-Due to the difficulties involved in setting up the builds and the lack of readily available runners. The major pipeline work was not met for id1. Going forward the main goals of id2 will be as follows:
+Due to the difficulties involved in setting up the builds and the lack of readily available runners. The major pipeline work was not met for id1. Major pieces were developed as spike prototype for the CI pipeline but will be discarded. Steps have been taken to get access self hosted runners early on in id2 and the spike prototype above has given us confidence in completing the following for id2:
 
 1. Blocking git pulls if flutter analyze requirements are not met
 2. Initializing/setting up flutter_lints to our project
