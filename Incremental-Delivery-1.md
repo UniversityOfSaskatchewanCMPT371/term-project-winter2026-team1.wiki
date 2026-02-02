@@ -106,10 +106,6 @@ Since the tests have not been written due to needing a more developed system des
 - try to do a search that excludes that new entry
 
 
-## Description
-
-## Evidence
-
 # Requirements document
 This section describes the system's initial requirements, our goals for the upcoming milestone (ID2), and the team's strategy for transitioning from early prototypes to a functional implementation. Stakeholder meetings, Discord conversations, and internal team planning provide the foundation for these criteria.
 
@@ -194,8 +190,35 @@ The main focus for ID2 will be to deliver a usable prototype that supports core 
 ## Risk Report
 
 # Mini-Milestone plan
+Milestones are generally defined by us to mean end-to-end user requirements fully implemented into our system. Mini-milestones are those that support incremental progress.
+## Development Environment Setup
+- Create a streamlined set-up such that any developer can easily onboard onto the project on their (Windows/Mac/Linux) Machine
+- Document the set-up process to ensure it is understandable
+- Ensure team 1 can construct and manage the project
+
+## Authentication System
+- Establish a login system
+  - Account Creation can be done by CLI
+- Create two user roles (Admin and User)
+  - User has a tiny subset of permissions
+## Search and Results Display
+- Create a search interface
+- Create a back-end call for the interface to utilize
+- Display findings as a table
+## Create Workflow
+- Use the UI form to create entries
+- Save to the database
+  -Some form of input verification would be very nice to have, but is out of scope at the moment
+## Edit and Export Features
+- User is able to edit records
+- Ability to export cells as CSV
+## Testing and Demo Preparation
+- Conduct system testing
+- Implement smoke test suite
+
 
 # Effort/Size Estimation
+Effort and Size Estimation was not formally done for this deliverable. The plan currently is that the project manager will explain Estimation techniques and planning poker along with refinement strategies on Tuesday, February 3rd.
 
 # GUI/Paper Prototypes
 ## Yousif's Prototype
