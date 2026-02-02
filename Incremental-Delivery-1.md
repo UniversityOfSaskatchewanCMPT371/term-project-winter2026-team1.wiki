@@ -1,3 +1,5 @@
+A PDF of this document has been provided as outlined in the submission requirements, however it is highly encouraged to instead use the wiki page of the same name as formatting is far better. It can be confirmed that no modifications have been made after the due date by looking at the revision history.
+
 # Source Code Repository
 https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
