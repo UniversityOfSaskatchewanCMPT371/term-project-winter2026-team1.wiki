@@ -425,8 +425,65 @@ Effort and Size Estimation was not formally done for this deliverable. The plan 
 | Matt (T/D Lead) | Tyler |
 
 
-# Review and Inspection Notes
+# sEARCH API/CMS ID1 Inspection Report
 https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.kqeq8p14zn2j
+
+Review Date: 02/01/2026  
+Reviewer(s): Huayi, Jonathan, Theo, Tyler, Martin  
+Moderator: Martin  
+Notetaker: Martin
+
+Type of Review: Walkthrough   
+Artifact: CI Building  
+File(s) Reviewed: flutter.yml, flutter-linter.yml, github runner, action runner repo  
+Author: Theo (Build Master)
+
+Discussion: 
+
+Defects Found:
+
+* Theo had no access to runners and used his own self-hosted option, which is a security risk  
+* Build failures are not linked to a notification service  
+* No end-to-end testing framework
+
+Rework Required:
+
+* Setup of github runners on university VMs  
+* Investigate browser testing frameworks like playwright
+
+Type of Review: Walkthrough   
+Artifact: Repo Folder Structure  
+File(s) Reviewed: windows-docker-compose.yml, powersync Dockerfile  
+Author: Jonathan, Theo
+
+Defects Found:
+
+* Windows Directory issues with docker-compose  
+* Repo Branches need some sort of tagging  
+* Final product should have some collaboration with the shíshálh nation  
+* Setup required for supabase self hosting  
+  * Difficulty in securing system  
+* No clear release tagging system
+
+Rework Required:
+
+* Development Environment will require devs to use an Ubuntu VM/ WSL OR a rework to the windows compose file is needed  
+* Simplification of production server and hardening
+
+Type of Review: Walkthrough   
+Artifact: Clean Architecture Repo Setup  
+File(s) Reviewed: frontend/flutter\_counter clean\_architecture branch  
+Author: Huayi
+
+Defects Found:
+
+* Far more complicated for developers to implement than MVC/MVVC  
+  * MVC/MVVM were researched, but decided against  
+* Overthinking
+
+Rework Required:
+
+* Better documentation to illuminate how clean Architecture works
 
 
 # Activity Reporting
