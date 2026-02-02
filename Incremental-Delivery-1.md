@@ -25,11 +25,10 @@ https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
    2. <img width="1178" height="684" alt="image2" src="https://github.com/user-attachments/assets/9d87b1c2-2d8d-4c85-8758-b8ca7578f886" />
 
 ## **Ontologies (if applicable)**  
-   1. None so far???
 
 # Spike Prototypes
 
-## 1. Spike prototype CI Pipeline and dockerized system:
+## 1. Spike prototype CI Pipeline and Dockerized system:
 
 The goal of this CI Pipeline was to test our initial docker setup in a github actions pipeline and assess the risk of using our containerized networking in CI Pipeline and test cases. The spike prototype assessed multiple technologies including, github actions, self hosted github runners, dockerized networks and flutter testing pipeline in github.
 
@@ -220,19 +219,8 @@ Application finished.
 
 
 ## Prototype 2
-[Streamable Link](https://streamable.com/66q003?src=player-page-share)
-https://github.com/user-attachments/assets/9e5380e1-3171-4850-9daf-41e6014b57c2
+[![Spike Prototype App Video - sEARCH](https://img.youtube.com/vi/_SGLVhzJ9ZfA.jpg)](https://youtu.be/SGLVhzJ9ZfA)
 
-Each spike must:
-  * Address a specific technical risk or unknown
-  * Be tightly scoped
-  * Use one or two technologies
-  * Explanation of findings from each spike
-  * What was tested
-  * What was learned
-  * What decision it informed
-  * Connection between spikes and planned system
-  * How spike results influenced architecture or plans
 
 ## Prototype 3 pgTAP
 We planned to use pgTAP to make unit tests for our database, the prototype was to use basic pgTAP commands for learning purposes.
