@@ -336,18 +336,22 @@ The main focus for ID2 will be to deliver a usable prototype that supports core 
 
     8) clear documentation on the system's deployment.
 
+
 # Test Cases and Test Matrix
 
-| Test number | Location | Description | Test Level | Features: | Allow user to add an entry to the database | Display database content to the user | search feature | manage added data entries | user authentification / role system |   |   |
-|-------------|----------|-------------|------------|-----------|--------------------------------------------|--------------------------------------|----------------|---------------------------|-------------------------------------|---|---|
-|             |          |             |            |           |                                            |                                      |                |                           |                                     |   |   |
-|             |          |             |            |           |                                            |                                      |                |                           |                                     |   |   |
-|             |          |             |            |           |                                            |                                      |                |                           |                                     |   |   |
-|             |          |             |            |           |                                            |                                      |                |                           |                                     |   |   |
-|             |          |             |            |           |                                            |                                      |                |                           |                                     |   |   |
-|             |          |             |            |           |                                            |                                      |                |                           |                                     |   |   |
+| Test number | Location | Feature                                     | Test Level        |
+|-------------|----------|---------------------------------------------|-------------------| 
+| 1           |          |  Allow user to add an entry to the database | Unit, Integration |
+| 2           |          |  Display database content to the user       | Unit, Integration |
+| 3           |          |  search feature                             | planned           | 
+| 4           |          | manage added data entries                   | planned           |
+| 5           |          | user authentification / role system         | planned           |
+| 6           |ID1/pgTAP | database schema validation                  | Unit              |
+
 
 # Test Report
+
+Incremental Deliverable 1 primarily served to develop our understanding of testing a Flutter application. This included individual unit tests, testing multiple components in integration tests, validating Flutter widgets (akin to a UI test) and testing our database structure using PostgreSQL pgTAP tests. Throughout the process of creating spike prototypes, one of the most important advancements in testing was incorporating code validation into an automatic process through our build pipeline. This will ensure that full product development will be well tested, with multiple testing levels included each time the automation is triggered. While spike prototype testing remained rudimentary, this provides us with a good platform of understanding as we move into the next deliverable. 
 
 # Risks
 ## Risk List and Risk Report
