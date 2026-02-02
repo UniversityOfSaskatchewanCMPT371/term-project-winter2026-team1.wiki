@@ -86,6 +86,13 @@ Due to the difficulties involved in setting up the builds and the lack of readil
 This is being tracked here and in more detail. Once refinement is set and our sprint starts these will be completed for id2: https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/issues/12
 
 # Smoke Test
+Since the tests have not been written due to needing a system design, some of the tests we plan to have include:
+- creating a new user
+- adding an element to the database (Ex a new artifact or dig site)
+- try to search for the new entry using the search feature
+- try to do a search that excludes that new entry
+
+
 ## Description
 
 ## Evidence
