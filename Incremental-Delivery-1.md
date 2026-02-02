@@ -219,7 +219,7 @@ Application finished.
 
 
 ## Prototype 2
-[!Spike Prototype App Demo](https://youtu.be/SGLVhzJ9ZfA)
+[Spike Prototype App Demo](https://youtu.be/SGLVhzJ9ZfA)
 
 
 ## Prototype 3 pgTAP
