@@ -138,7 +138,7 @@ The main focus for ID2 will be to deliver a usable prototype that supports core 
 
 # Test Cases and Test Matrix
 
-| Test number | Location | Description | Test Level | Features: | Allow user to add an entry to the database | Display database content to the user | search feature | manage added data entries | user authentification / role system |   |   |   |   |   |   |   |   |
+| **Test number** | **Location** | **Description** | **Test Level** | **Features:** | Allow user to add an entry to the database | Display database content to the user | search feature | manage added data entries | user authentification / role system |   |   |   |   |   |   |   |   |
 |-------------|----------|-------------|------------|-----------|--------------------------------------------|--------------------------------------|----------------|---------------------------|-------------------------------------|---|---|---|---|---|---|---|---|
 |             |          |             |            |           |                                            |                                      |                |                           |                                     |   |   |   |   |   |   |   |   |
 |             |          |             |            |           |                                            |                                      |                |                           |                                     |   |   |   |   |   |   |   |   |
