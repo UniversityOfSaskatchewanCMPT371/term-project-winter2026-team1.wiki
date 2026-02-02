@@ -1,6 +1,3 @@
-Broken Down Syllabus:
-Broken down ID1 requirements as reported by Sayem: https://docs.google.com/document/d/1wSB3NsxT6_WrAgOC7b5O72Rhrkk7fqk-D_0S6tQa-gg/edit?usp=sharing
-
 # Source Code Repository
 https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
