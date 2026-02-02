@@ -185,9 +185,20 @@ The main focus for ID2 will be to deliver a usable prototype that supports core 
 # Test Report
 
 # Risks
-## Risk List
+## Risk List and Risk Report
 
-## Risk Report
+Rank | Description | Likelihood | Impact | Score | Why | Mitigation Strategies / Contingency Plans
+-- | -- | -- | -- | -- | -- | --
+1 | External academic workload reducing project capacity | 8 | 7 | 56 | - High likelihood due to concurrent assignments and examinations- Sustained external workload impacts velocity and availability- Affects entire team simultaneously and silently | Mitigation Strategy:- Have scoped sprint goals and conservative estimations- Prioritize core functionality over low priority features- Chosen strategy because workload is predictable and can be planned around with communication
+2 | Team members dropping the course | 7 | 8 | 56 | - High likelihood in this course, especially as the course goes on into the later months of the term- High impact due to code ownership and low bus factor- Redistributes workload unevenly | Contingency Plan:- Have someone shadowing for each accountable position who can take over when need be- Ensure shared documentation and code ownership- Chosen as mitigation is not possible once withdrawal occurs
+3 | Partial disengagement resulting in reduced effective contribution | 7 | 7 | 49 | - Likely in any long-term group project- Hard to detect early- Impacts team morale and overall productivity | Mitigation Strategy:- Use task tracking (Kanban style) with Github issues- Regular check ins during Scrum meetings with their team- Mitigation chosen to remove disengagement early
+4 | Inconsistent team attendance impacting coordination | 8 | 6 | 48 | - High likelihood due to schedule conflicts- Medium impact if asynchronous communication is available and readily used- Increases decision latency as deliverables go on | Mitigation Strategy:- Maintain written meeting summaries- Have issues that are pending approval- Mitigation chosen since attendance can be improved as time goes on
+5 | Unclear or evolving stakeholder requirements | 6 | 8 | 48 | - Early on requirements are inherently unstable and prone to change- Potentially high impact on architecture and data modeling- Particularly critical in this project due to data ownership concerns | Mitigation Strategy:- Capture decisions in meeting notes and Github wiki as source of truth- Validate assumptions during meetings with stakeholders- Mitigation chosen to reduce ambiguity early
+6 | Stakeholders unable to maintain niche stack | 6 | 7 | 42 | - Flutter, Supabase, PowerSync combination may be unfamiliar- Medium impact post handoff- Affects long term sustainability of the system | Mitigation Strategy:- Emphasize documentation and architectural decision clarity- Avoid unnecessary complications- Mitigation chosen since stack choice is already somewhat decided and promotes well written documentation
+7 | Misconfigured security rules causing data exposure | 4 | 10 | 40 | - Moderate likelihood due to complexity of rules- Extremely high impact given the sensitive archaeological data we are working with- Risk could possibly increase with self-hosting | Mitigation Strategy:- Peer review all security-related changes- Mitigation chosen to prevent occurrence and build a secure foundation
+8 | Self-hosted infrastructure feasibility and reliability concerns | 5 | 8 | 40 | - Self-hosting adds operational complexity- Failures can block development and testing | Mitigation Strategy:- Start with minimal, documented deployment and build from there- Avoid premature optimization- Mitigation chosen to reduce system fragility
+9 | Uncontrolled use of LLMs for code generation impacting academic and project integrity | 5 | 7 | 35 | - Increasing AI use in coursework- Potential impact on academic integrity and grading | Mitigation Strategy:- Establish team expectations for AI usage- Require declaration and review for AI assisted contributions- Mitigation chosen to prevent policy violations early on
+10 | Unauthorized access to API or database services | 3 | 10 | 30 | - Extremely high impact if it occurs due to sensitive data being exposed | Mitigation Strategy:- Restrict exposed endpoints- Enforce authentication from initial setup- Mitigation chosen as prevention is essential
 
 # Mini-Milestone plan
 Milestones are generally defined by us to mean end-to-end user requirements fully implemented into our system. Mini-milestones are those that support incremental progress.
