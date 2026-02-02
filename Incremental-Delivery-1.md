@@ -477,6 +477,70 @@ Rework Required:
 
 
 # Activity Reporting
+Google Sheet: https://docs.google.com/spreadsheets/d/1o4vFhKCiq02quuCC48cgvvDSpquEm_9buHUg7m_bFiY/edit?usp=sharing
+
+Group Total Hours: 160.5
+
+|NSID  |Total Hours|Name              |
+|------|-----------|------------------|
+|mat534|18         |Thingvold, Martin |
+|qzl241|8          |Hassan, Talha     |
+|brw789|6.5        |Evertman, Jacob   |
+|huh742|51         |Huang, Huayi      |
+|ytq183|2.5        |Warda, Yousif     |
+|jxa417|4          |Berry, Matt       |
+|trb702|26         |Buckley, Theo     |
+|tsc221|3.5        |Chow, Tyler       |
+|jtm813|14         |Mutakura, Jonathan|
+|eav357|25         |Khondaker, Sayem  |
+|Xtg264|2          |Bawa, Mandeep     |
+
+## Breakdown By Activity
+|Date  |NSID |Current Role      |Task Description                                                                                                  |Category                |Estimated Hrs|Actual Hrs|Status      |Notes                                                                           |
+|------|-----|------------------|------------------------------------------------------------------------------------------------------------------|------------------------|-------------|----------|------------|--------------------------------------------------------------------------------|
+|1/24/2026|mat534|Project Manager   |Create more chat spaces to accomodate separate teams                                                              |Planning                |0.25         |0.25      |Done        |                                                                                |
+|1/22/2026|mat534|Project Manager   |Email Stakeholders to setup ID1 Planning meeting                                                                  |Planning                |1.5          |1         |Done        |                                                                                |
+|1/25/2026|mat534|Project Manager   |Prepare for 01-25 Meeting                                                                                         |Planning/Docs           |0.5          |0.5       |Done        |                                                                                |
+|1/26/2026|mat534|Project Manager   |Setup Activity Log Spreadsheet                                                                                    |Docs                    |2            |1         |Done        |Trying to add more validation rules to make entry easy                          |
+|1/26/2026|qzl241|Risk Manager      |Created a test flutter app and did a flutter course                                                               |Spike Prototype         |3            |4         |Done        |                                                                                |
+|2/1/2026|mat534|Project Manager   |Place Project Requirements in the Wiki                                                                            |Docs                    |1            |1         |Done        |Lost work due to a power surge.                                                 |
+|1/27/2026|brw789|Test Team         |create low fidelity UI prototypes                                                                                 |UI/UX                   |1-2          |1.5       |Done        |                                                                                |
+|1/27/2026|huh742|Dev Lead          |Docker backend self-hosting exploration                                                                           |Spike Prototype         |40           |40        |Done        |                                                                                |
+|1/27/2026|qzl241|Risk Manager      |create low fidelity UI prototypes                                                                                 |UI/UX                   |1            |1         |Done        |                                                                                |
+|1/25/2026|mat534|Project Manager   |Planning Stakeholder Meetings                                                                                     |Stakeholder Coordination|1            |1         |Done        |                                                                                |
+|1/27/2026|ytq183|Dev Team          |created low fidelity sketches for the UI prototypes                                                               |UI/UX                   |1-2          |2.5       |Done        |                                                                                |
+|1/27/2026|jxa417|Test Lead         |Created test team issues for spike                                                                                |Spike Prototype         |1            |1         |Done        |                                                                                |
+|1/26/2026|jxa417|Test Lead         |Create workflow process templates                                                                                 |Docs                    |1            |2         |Needs Review|                                                                                |
+|1/27/2026|trb702|Build Master      |Ensure stability in docker end-to-end                                                                             |Spike Prototype         |2            |14        |In Progress |                                                                                |
+|1/30/2026|trb702|Build Master      |Spike prototype on CI                                                                                             |Spike Prototype         |2            |7         |In Progress |                                                                                |
+|1/30/2026|qzl241|Risk Manager      |Eliciting Risks and Reordering Risks from ID1                                                                     |Docs                    |0.5          |1         |Done        |                                                                                |
+|1/28/2026|trb702|Build Master      |Enable docker support on windows                                                                                  |Builds                  |2            |5         |In Progress |                                                                                |
+|1/31/2026|tsc221|Test Team         |spike prototype for pgTAP                                                                                         |Spike Prototype         |1            |2.5       |Done        |                                                                                |
+|2/1/2026|mat534|Project Manager   |Meeting to confirm project requirements                                                                           |Planning                |1            |1         |Done        |                                                                                |
+|2/1/2026|mat534|Project Manager   |Setting wiki page for meetings, Roles, requirements                                                               |Docs                    |1            |1         |Done        |                                                                                |
+|2/1/2026|tsc221|Test Team         |worked on the test matrix                                                                                         |docs                    |0.5          |1         |Done        |I haven't added people's tests yet, since I don't know the details              |
+|2/1/2026|qzl241|Risk Manager      |Mitigation Planning for Risks Document                                                                            |Docs                    |1.5          |2         |Done        |                                                                                |
+|1/26/2026|jtm813|Dev Team          |Worked on the local dev envoironment for the frontend to communicate with the backend via docker & a local network|Builds & Development    |1            |3         |Needs Review|                                                                                |
+|1/28/2026|jtm813|Dev Team          |Continued work on the local development environment                                                               |Builds & Development    |1            |4         |Needs Review|Some people still experiencing errors on the local windows environment          |
+|1/30/2026|huh742|Dev Lead          |Brick plugin exploration                                                                                          |Planning                |5            |5         |Done        |Too complex to use if PowerSync works                                           |
+|2/1/2026|huh742|Dev Lead          |Meetings and documentations for ID1                                                                               |Docs                    |6            |6         |Done        |                                                                                |
+|2/1/2026|jtm813|Dev Team          |Infrastructure & bug cleanup                                                                                      |Builds & Development    |3            |7         |Done        |                                                                                |
+|2/1/2026|mat534|Project Manager   |Collecting all of the Documents in the wiki                                                                       |Docs                    |4            |4         |Done        |                                                                                |
+|2/1/2026|brw789|Test Team         |Integration test spike prototype                                                                                  |Spike Prototype         |5            |5         |Done        |                                                                                |
+|2/1/2026|jxa417|Test Lead         |modified test matrix and added test report for id1                                                                |Docs                    |1            |1         |Done        |                                                                                |
+|2/1/2026|mat534|Project Manager   |Tagging Release and finishing Wiki                                                                                |Docs                    |1            |1         |In Progress |                                                                                |
+|1/25/2026|eav357|Dev Team          |Flutter + Supabase setup and practice                                                                             |Spike Prototype         |3            |3         |Done        |                                                                                |
+|1/26/2026|eav357|Dev Team          |Integrating PowerSync to Supabase and Flutter                                                                     |Spike Prototype         |2            |4         |Done        |                                                                                |
+|1/28/2026|eav357|Dev Team          |Design UI prototype on Canva                                                                                      |UI/UX                   |1            |1         |Done        |                                                                                |
+|1/28/2026|eav357|Dev Team          |Advanced Flutter + Supabase practice                                                                              |Spike Prototype         |3            |3         |Done        |                                                                                |
+|1/29/2026|eav357|Dev Team          |Phase A (Supabase + Flutter) of spike prototype app including basic unit tests                                    |Spike Prototype         |4            |4         |Done        |                                                                                |
+|1/30/2026|eav357|Dev Team          |Finish Phase A of spike prototype app                                                                             |Spike Prototype         |2            |2         |Done        |                                                                                |
+|1/31/2026|eav357|Dev Team          |Phase B (Supabase + PowerSync + Flutter) of spike prototype app                                                   |Spike Prototype         |3            |4         |Done        |                                                                                |
+|2/1/2026|eav357|Dev Team          |Finish Phase B of spike prototype app                                                                             |Spike Prototype         |4            |4         |Done        |                                                                                |
+|1/26/2026|mat534|Project Manager   |Discussing Tooling Decisions                                                                                      |Planning                |0.25         |0.25      |Done        |                                                                                |
+|1/31/2026|Xtg264|Dev Team          |Requirements section for ID 01 (point 4)                                                                          |Docs                    |2            |2         |Done        |                                                                                |
+|2/1/2026|mat534|Project Manager   |Communication with developers throughout Project                                                                  |Communication           |6            |6         |Done        |I felt like this was a lot of my time sink, but it's very difficult to calculate|
+
 
 # Stakeholder Meeting Notes
 [Google Docs Link](https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.a9jxt0b5lx3c)
