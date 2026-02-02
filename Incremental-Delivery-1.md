@@ -5,8 +5,27 @@ Broken down ID1 requirements as reported by Sayem: https://docs.google.com/docum
 https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
 # Software Architecture
-## Reasoning
-## Diagrams
+## **System Architecture**  
+   This is a mostly CRUD program for archaeological research purposes. For the scope of project implementation in this course, the stakeholders want a self-hosted postgres backend, and a desktop frontend that can be extended to mobile in the future. Additionally, they also list offline support as a nice-to-have feature as Internet connection on the field is not always guaranteed.  
+   To address these requirements, we pick self-hosted Suapabase as the backend, self-hosted PowerSync as the sync layer between the frontend and the backend, and Flutter as the frontend, as Flutter projects can output to most platforms without too many issues in ideal situations.  
+## **Frontend Architecture**  
+   1. We are using clean architecture with Bloc, which allows for a separation of UI, Business logic & Data Layer.  
+   2. Bloc is the state management package for event-driven frontend design, which is suitable for declarative UI framework. It can transition among different states based on events.  
+   3. PowerSync provides the SQLite database for the frontend. The frontend will use the PowerSync SDK to communicate with the SQLite database.  
+## **Use of architectural patterns**  
+   1. Clean architecture & BLOC  
+      The core of clean architecture is breaking down the application into different features. We make the presentation layer, domain layer and data layer for each individual feature, and organize accordingly. This gives a clean separation among different features and pages.   
+   2. Offline first model with sync layer as powersync  
+      The data is copied and saved locally. When there is a connection, PowerSync will seek to sync the changes with the backend. When there are multiple devices changing the same data, the conflict resolution rule is the last write prevails.  
+## **Anticipated interfaces**  
+   1. The flutter frontend is going to communicate with the Supabase backend via the powersync client, which in turn communicates with the powersync backend and is responsible for syncing data between the local sqlite database and the backend Supabase database.  
+## **Design and architecture diagrams**  
+   1. <img width="1241" height="571" alt="image1" src="https://github.com/user-attachments/assets/f45c6132-f150-4a0e-994a-549330c61681" />
+        
+   2. <img width="1178" height="684" alt="image2" src="https://github.com/user-attachments/assets/9d87b1c2-2d8d-4c85-8758-b8ca7578f886" />
+
+## **Ontologies (if applicable)**  
+   1. None so far???
 
 # Spike Prototypes
 
