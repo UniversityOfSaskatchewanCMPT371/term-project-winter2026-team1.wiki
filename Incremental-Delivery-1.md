@@ -37,18 +37,6 @@ This investigation allowed us to gain confidence on our initial CI pipeline idea
 
 You can view this spike prototype here: https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/tree/alt-folder-structure
 
-
-
-Each spike must:
-  * Address a specific technical risk or unknown
-  * Be tightly scoped
-  * Use one or two technologies
-  * Explanation of findings from each spike
-  * What was tested
-  * What was learned
-  * What decision it informed
-  * Connection between spikes and planned system
-  * How spike results influenced architecture or plans
 # Spike Prototype: Integration Testing with Flutter and Chrome
 
 ## Goal
