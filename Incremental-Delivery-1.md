@@ -384,6 +384,16 @@ Milestones are generally defined by us to mean end-to-end user requirements full
 - Conduct system testing
 - Implement smoke test suite
 
+# Next Deliverable Plans
+* Roles and Authentication Systems
+* Search and table visualization
+* Adding to the database
+* Editing
+* Requesting Deletion
+* Enable Encryption
+* Build a Test Suite
+* Large "Blob" File-Handling
+
 
 # Effort/Size Estimation
 Effort and Size Estimation was not formally done for this deliverable. The plan currently is that the project manager will explain Estimation techniques and planning poker along with refinement strategies on Tuesday, February 3rd.
