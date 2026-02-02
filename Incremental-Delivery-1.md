@@ -56,6 +56,19 @@ Each spike must:
 
 ## Prototype 2
 
+https://github.com/user-attachments/assets/9e5380e1-3171-4850-9daf-41e6014b57c2
+
+Each spike must:
+  * Address a specific technical risk or unknown
+  * Be tightly scoped
+  * Use one or two technologies
+  * Explanation of findings from each spike
+  * What was tested
+  * What was learned
+  * What decision it informed
+  * Connection between spikes and planned system
+  * How spike results influenced architecture or plans
+
 ## Prototype 3 pgTAP
 We planned to use pgTAP to make unit tests for our database, the prototype was to use basic pgTAP commands for learning purposes.
 
