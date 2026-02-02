@@ -1,4 +1,4 @@
-[text](url)# Broken Down Syllabus:
+Broken Down Syllabus:
 Broken down ID1 requirements as reported by Sayem: https://docs.google.com/document/d/1wSB3NsxT6_WrAgOC7b5O72Rhrkk7fqk-D_0S6tQa-gg/edit?usp=sharing
 
 # Source Code Repository
@@ -219,7 +219,7 @@ Application finished.
 
 
 ## Prototype 2
-[![Spike Prototype App Video - sEARCH](https://img.youtube.com/vi/_SGLVhzJ9ZfA.jpg)](https://youtu.be/SGLVhzJ9ZfA)
+[![Spike Prototype App Demo](https://img.youtube.com/vi/_SGLVhzJ9ZfA/0.jpg)](https://youtu.be/SGLVhzJ9ZfA)
 
 
 ## Prototype 3 pgTAP
