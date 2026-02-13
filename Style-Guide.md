@@ -2,9 +2,116 @@
 
 Team members will follow the *Effective Dart* style as proposed by
 the Dart online documentation. Although this style guide will not
-explicitly cover the entire document, the group will mainly refer to it whenever
-they need to make any stylistic decisions. That said, the following sub-sections
-discuss areas that are relevant to the course.
+explicitly cover the entire document, the team will refer to it whenever
+they need to make any stylistic decisions.
+
+## Lines of 80 characters or fewer
+
+- Exception: URI or file path in a string (usually in an import or export)
+- Exception: Multi-line strings
+- Linter rule: lines_longer_than_80_chars
+
+## Flow control statements using curly braces
+
+- Exception: An if statement with no else clause and the if statement fits on one line
+- Linter rule: curly_braces_in_flow_control_structures
+
+Ex)
+if (isWeekDay) {
+        print('Bike to work!');
+} else {
+        print('Go dancing or read a book!');
+}
+
+if (overflowChars != other.overflowChars) {
+        return overflowChars < other.overflowChars;
+}
+
+if (arg == null) return defaultValue;
+
+
+## Naming Types and Extensions
+#### Classes, enum, typedefs, type parameters, extensions
+
+- Name classes, enum, typedefs, type parameters and extensions using **UpperCamelCase**
+- Linter rules: camel_case_types, camel_case_extensions
+
+Ex)
+class HttpRequest {
+        ...
+}
+
+typedef Predicate<T> = bool Function(T value);
+
+extension SmartIterable<T> on Iterable<T> {
+        ...
+}
+
+
+## Naming Source Files, Directories, Packages and Import Prefixes
+
+- Name source files, directories, packages and import prefixes using **lowercase_with_underscores**
+- Linter rules: file_names, package_names, library_prefixes
+
+Ex)
+my_package
+        lib
+                file_system.dart
+                slider_menu.dart
+
+import 'package:angular_components/angular_components.dart' as angular_components;
+
+
+## Naming Other Identifiers
+#### Variables, parameters, class members, top-level definitions
+
+- Name variables, parameters, class members and top-level definitions using **lowerCamelCase**
+- Linter rule: non_constant_identifier_names
+
+Ex)
+var count = 3;
+
+HttpRequest httpRequest;
+
+void align(bool clearItems) {
+        ...
+}
+
+
+## Ordering of Imports
+
+- Linter rule: directives_ordering
+
+- Place dart: imports before other imports
+
+Ex)
+import 'dart:async';
+
+import 'package:bar/bar.dart';
+
+- Place package: imports before relative imports
+
+Ex)
+import 'package:bar/bar.dart';
+
+import 'util.dart';
+
+- Specify exports in a seperate section after all imports
+
+Ex)
+import 'src/foo_bar.dart';
+
+export 'src/error.dart';
+
+- Sort sections alphabetically
+
+Ex)
+import 'package:bar/bar.dart';
+import 'package:foo/foo.dart';
+
+import 'foo.dart';
+import 'foo/foo.dart';
+
 
 # (Postgre) SQL
 
