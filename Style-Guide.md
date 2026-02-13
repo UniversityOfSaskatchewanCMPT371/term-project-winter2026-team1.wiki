@@ -1,7 +1,7 @@
 # Dart/Flutter
 
-Team members will follow the *Effective Dart* as proposed by
-Dart online documentation. Although this style guide will not
+Team members will follow the *Effective Dart* style as proposed by
+the Dart online documentation. Although this style guide will not
 explicitly cover the entire document, the group will mainly refer to it whenever
 they need to make any stylistic decisions. That said, the following sub-sections
 discuss areas that are relevant to the course.
