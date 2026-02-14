@@ -5,6 +5,33 @@ the Dart online documentation. Although this style guide will not
 explicitly cover the entire document, the team will refer to it whenever
 they need to make any stylistic decisions.
 
+## Dart/Flutter Tools for Formatting and Analysis
+#### dart format
+
+- Removes whitespace
+- Wraps every line to 80 characters long or shorter
+- Adds trailing commas to any argument or parameter list that splits across multiple lines
+
+Format for CI:
+dart format -o none --set-exit-if-changed [ DIRECTORY | DART_FILE ]
+
+-o none: see which files would change by running dart format
+--set-exit-if-changed: if changes occur, the command returns 1 and if not 0
+[ DIRECTORY | DART_FILE ]: provide the path to one file or directory, where it recurses into subdirectories as well
+Use exit codes with CI so they can trigger another action in response to the exit code.
+
+#### dart analyze
+
+- Performs static analysis over all the Dart files under the current directory
+
+Format:
+dart analyze [ DIRECTORY | DART_FILE ]
+
+Configuring the Analysis: analysis_options.yaml
+- Configure linter rules in here
+- analysis_options.yaml should be on the project root level
+
+
 ## Lines of 80 characters or fewer
 
 - Exception: URI or file path in a string (usually in an import or export)
