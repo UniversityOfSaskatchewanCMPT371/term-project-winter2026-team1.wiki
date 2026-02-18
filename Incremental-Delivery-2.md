@@ -1,5 +1,6 @@
 # Preamble
 
+
 # Software Architecture and Development work
 
 ## UI High Fidelity Prototype
@@ -21,6 +22,8 @@
 ## Spike Prototype (If Applicable)
 
 # Project Organization
+## Sprints
+A major change made from the previous deliverable is that we have attempted to divvy up our deliverables into smaller, more manageable sprints. This had mixed results. While teams had familiarity with the concept, in execution we ran into difficulty scheduling during the break week.
 
 ## Risks
 
@@ -33,6 +36,10 @@
 ## AI Usage Reporting
 
 ## Stakeholder Meeting Notes
+
+## Demo Videos
+
+## Meeting Videos
 
 ## ID2 Presentation Slides
 
