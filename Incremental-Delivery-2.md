@@ -11,6 +11,14 @@
 
 # CI/CD Work
 
+CI/CD work done for ID2 was focused on github action bringup and ensuring functionality for integration and units tests in a flutter applications. The original intention was to finish log aggregation and log storage setup using grafana, loki and vector however this was delayed to ID2 to focus on helping setup processes in place for proper scrum development. Basic prototyping was setup and functional for this log aggregation, however this was not pushed to main to keep the project simple until all developers and testers are brought up to speed on the entirety of the project.
+
+The buildmaster during ID2 was focused on working with the team and helping facilitate pair/group programming. You can see the status of ID2 here: 
+
+https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/issues/12
+
+ In order to not avoid going over scope we have massively scaled back our CI pipeline plans. This includes the removal of a planned develop to main nightly merge. This instead simply moves merges all changes in develop to main at midnight everyday. The skeleton for this merge will remain in place in case there is enough time at the end of the term to implement a larger end-to-end stress test.
+
 # Testing
 
 ## Smoke Test
