@@ -29,6 +29,8 @@ https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
 ## Spike Prototype (If Applicable)
 
+Our spike prototype for this sprint was repurposed from an early attempt at an integration test.
+
 # Project Organization
 ## Sprints
 A major change made from the previous deliverable is that we have attempted to divvy up our deliverables into smaller, more manageable sprints. This had mixed results. While teams had familiarity with the concept, in execution we ran into difficulty scheduling during the break week.
