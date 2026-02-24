@@ -1,0 +1,1 @@
+This is the base of the Incremental Deliverable 2. The aim here is to attempt to address some of the previously identified readability problems that arise in Github's wiki in substantially large documents.
