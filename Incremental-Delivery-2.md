@@ -12,8 +12,6 @@ If you are viewing the document on the [CMPT371 sEARCH Team Wiki](https://github
 
 Each of these topics is classified by their heading size in the document.
 
-It would be preferred that we
-
 ---
 
 # Software Architecture and Development work
@@ -84,6 +82,8 @@ The Project Board utilization changed this sprint. Previously each team (Dev/Tes
 ## Inspections
 
 ## Activity Reporting
+
+Over the last Milestone activity reporting improved significantly from the last deliverable. The team still experienced challenges in fin
 
 ## AI Usage Reporting
 
