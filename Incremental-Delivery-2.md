@@ -1,5 +1,15 @@
 # Preamble
 
+In preparing this Document great care was taken to ensure that the experience of the Graders was prioritized.
+Unfortunately the GitHub Wiki and markdown generally is not the most suited for creating a large outline as we have done.
+Wiki styling is not as strong as the team would like, so please understand.
+The sidebar has been ordered in a tree of:
+
+- Topic
+    - Subtopic (If Applicable)
+        - Subtopic Section (If applicable)
+
+Each of these topics is classified by their heading size
 
 # Software Architecture and Development work
 
