@@ -5,7 +5,9 @@ This page explains the architecture for the project.
 # The Official Docs
 
 Supabase Documentation: [Supabase Docs](https://supabase.com/docs)
+
 PowerSync Documentation: [PowerSync Docs](https://docs.powersync.com/intro/powersync-overview)
+
 Flutter Documentation: [Flutter Docs](https://docs.flutter.dev/)
 
 # Architecture and Tech Stack
@@ -14,6 +16,7 @@ Flutter Documentation: [Flutter Docs](https://docs.flutter.dev/)
 For the backend, this project uses Supabase as the main backend server and PowerSync to provide the sync service for offline support. The PowerSync frontend SDK will provide a local SQLite database to store SQL data so we can CRUD offline, and it will synchronize with Supabase when network is available.
 
 Supabase Architecture: [Supabase Architecture](https://supabase.com/docs/guides/getting-started/architecture)
+
 PowerSync Architecture: [PowerSync Architecture](https://docs.powersync.com/architecture/architecture-overview)
 
 ## Frontend
