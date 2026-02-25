@@ -66,6 +66,7 @@ In clean architecture, the application should be broken down into different feat
 There should be three different layers for each feature, one folder for each, and they each will have these sub-folders:
 
 1. Data Layer
+
 	(1) data_sources folder: This folder contains the api contract and api implementation
 
 	(2) models folder: This is the class to construct to pass data between repository and API, if application
@@ -73,6 +74,7 @@ There should be three different layers for each feature, one folder for each, an
 	(3) repositories: This contains the actual implementations of the repository contracts 
 
 2. Domain Layer
+
 	(1) entities folder: This is the folder that contains the data classes for the business layer, and the Success and Failure classes 
 to return for calls
 	(2) repositories folder: This folder contains the repository contracts
@@ -80,6 +82,7 @@ to return for calls
 	(3) usecases folder: The folder contains the collection of usecases and each individual use cases
 
 3. Presentation Layer
+
 	(1) bloc folder: This folder contains the bloc file, state definitions and event definitions
 
 	(2) pages folder: This stores the pages
