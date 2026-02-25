@@ -106,6 +106,7 @@ Current Possibilities include:
 Since sharing Google Apps Script projects is non trivial I have pasted the current version of the integration script in the dropdown below:
 <details>
   <summary> The Code.gs file that integrates the AI Usage form into a document
+
 ```javascript
 /**
  * Google Form → Sheet → Master Doc appender
@@ -310,6 +311,7 @@ function sanitize_(s) {
   return String(s || '').replace(/[<>&]/g, (m) => ({'<':'&lt;','>':'&gt;','&':'&amp;'}[m]));
 }
 ```
+
 </details>
 
 ## Stakeholder Meeting Notes
