@@ -2,14 +2,16 @@
 
 In preparing this Document great care was taken to ensure that the experience of the Graders was prioritized.
 Unfortunately the GitHub Wiki and markdown generally is not the most suited for creating a large outline as we have done.
-Wiki styling is not as strong as the team would like, so please understand.
-The sidebar has been ordered in a tree of:
+
+Wiki styling is not as strong as the team would like. 
+If you are viewing the document on the [CMPT371 sEARCH Team Wiki](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/Incremental-Delivery-2) The sidebar has been ordered in a tree as so:
 
 - Topic
     - Subtopic (If Applicable)
         - Subtopic Section (If applicable)
+Each of these topics is classified by their heading size.
 
-Each of these topics is classified by their heading size
+**When viewed as a PDF the sidebar sectioning is not included**
 
 # Software Architecture and Development work
 
