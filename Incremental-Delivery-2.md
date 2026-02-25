@@ -63,15 +63,40 @@ The Project Board utilization changed this sprint. Previously each team (Dev/Tes
 
 ## Stakeholder Meeting Notes
 
-## Demo Videos
-
 ## Meeting and Tutorial Videos
 
-[Team 1 Meeting: Schema and ID2 Retro ](https://www.youtube.com/watch?v=2TU90YPXOlI)
+As part of the Course requirements is identifying sections of the system that can be updated we've tried out using our meeting recording transcriptions to get a simple meeting summary. This has been somewhat flawed, and more iteration is needed. Below are two meeting recordings and a tutorial recording. The summarized notes have been differently created to be used as an indication of how well copilot's transcription recording compares to human input.
+
+With proper prompting Copilot could prove very capable at producing a useful summary for both the team, graders and future project contributors. 
+
+[Team 1 Meeting: Schema and ID2 Retro 02/16/2026](https://www.youtube.com/watch?v=2TU90YPXOlI)
+**AI Generated Meeting Summary. Output reviewed and edited by Martin**
+
+The team discussed the challenges of designing a flexible and future‑proof database schema for archaeological data, emphasizing that the user interface should adapt dynamically to backend output rather than enforce rigid structures. They noted the complexity of the provided ER diagrams and schema resources, especially around excavation, assemblage, elements, and artifact data. Several dataset components—like botanical, burn, butchering, and fracture details—were confirmed as unnecessary for initial deliverables, reducing immediate scope. The group acknowledged that core entities specifically artifact samples and their properties still require significant clarification from stakeholder input. They also emphasized the need to define which information must be entered manually versus derived automatically.
+
+The discussion then shifted to project logistics: virtual machines for development, task distribution, frontend work on a table view, and how schema progress affects UI development. They agreed to create a temporary minimal schema for ID2, focusing only on well-understood components, with refinement and expansion later. The team also coordinated upcoming meetings, expectations for the sprint, division of responsibilities, and the need for early code completion so testers can work before the freeze. Additional technical notes included using Supabase authentication (with built‑in hashing and salting), avoiding unnecessary password‑reset work for now, and ensuring teams collaborate across frontend and backend when refining issues.
+
+
 
 [Spike Prototype: Understanding refinement - Learning Session | 02/08/2026](https://www.youtube.com/watch?v=I0dkcvxvexk)
+**AI Generated Meeting Summary. Output reviewed, but not edited by Martin**
+
+The meeting focused on explaining the refinement process and preparing teams for upcoming development sprints. Refinement was described as breaking down user stories or features into clear, manageable tasks so nobody feels lost about where to begin. The goal is to create issues small enough to understand, estimate, implement, and test. The group also discussed Agile Poker for estimating task complexity using point values, emphasizing the importance of overestimating rather than underestimating work and aiming for consistent weekly workloads. Backlog pruning was also introduced as a way to keep uncompleted or duplicate tasks organized and up to date.
+
+The second half of the meeting involved knowledge sharing from spike prototypes, with demonstrations of integrating Flutter, Supabase, and PowerSync, as well as setting up integration tests with ChromeDriver. Teams discussed how to structure the GitHub repo moving forward, agreeing to merge previous prototype work into a clean architecture layout while maintaining small pull requests and strong documentation. Several responsibilities were clarified for backend setup, CI/CD, testing, and style guidelines. The meeting ended with planning for refinement sessions and confirmations on team roles and next steps.
+
 
 [Pull Request Tutorial | 02/07/2026](https://youtu.be/NWb60D2d9kg)
+
+**Human Generated Summary**
+A demo exploring the different features around project management in GitHub. Specifically the demo explains how to format code reviews, how to reference issues and pull requests inside github and the changes made to the project board. In addition the review discusses some of the course expectations around pull requests and commits.
+
+**Copilot's Summary**
+The speaker walks the team through how to properly handle pull requests in their project, emphasizing expectations for reviews, comments, and commit quality. They show how to navigate GitHub’s pull request interface, link pull requests to issues, and use keywords like closes or resolves to automatically close issues upon merging. They highlight the importance of meaningful commit messages and properly documenting AI usage by referencing commit hashes in the LLM usage form. The speaker also demonstrates how to leave comments, make suggestions, and apply batch changes during code review, stressing the need for thoughtful reviewer feedback—something that was lacking in the previous evaluation.
+
+They then discuss the updated project board, noting that team members should refine issues, break down larger feature requests into smaller tasks, and link everything appropriately for tracking. The pull request review process includes using the "Files changed" tab, leaving suggestions, and approving or requesting changes when ready. Throughout, the speaker reinforces that even small changes should follow good commit practices since they affect grading and code quality. The session ends with an invitation for questions after the walkthrough.
+
+
 
 ## ID2 Presentation Slides
 
