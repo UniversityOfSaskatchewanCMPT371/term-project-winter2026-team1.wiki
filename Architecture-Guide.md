@@ -77,6 +77,7 @@ There should be three different layers for each feature, one folder for each, an
 
 	(1) entities folder: This is the folder that contains the data classes for the business layer, and the Success and Failure classes 
 to return for calls
+
 	(2) repositories folder: This folder contains the repository contracts
 
 	(3) usecases folder: The folder contains the collection of usecases and each individual use cases
