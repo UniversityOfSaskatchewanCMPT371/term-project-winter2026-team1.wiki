@@ -64,7 +64,7 @@ The Project Board utilization changed this sprint. Previously each team (Dev/Tes
 
 ## Meeting and Tutorial Videos
 
-[Team 1 Meeting: Schema and ID2 Retro | www.youtube.com/watch?v=2TU90YPXOlI)
+[Team 1 Meeting: Schema and ID2 Retro ](www.youtube.com/watch?v=2TU90YPXOlI)
 
 [Spike Prototype: Understanding refinement - Learning Session | 02/08/2026](https://www.youtube.com/watch?v=I0dkcvxvexk)
 
