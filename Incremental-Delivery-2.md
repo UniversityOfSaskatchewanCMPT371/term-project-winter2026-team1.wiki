@@ -9,6 +9,7 @@ If you are viewing the document on the [CMPT371 sEARCH Team Wiki](https://github
 - Topic
     - Subtopic (If Applicable)
         - Subtopic Section (If applicable)
+
 Each of these topics is classified by their heading size.
 
 **When viewed as a PDF the sidebar sectioning is not included**
@@ -66,7 +67,7 @@ The Project Board utilization changed this sprint. Previously each team (Dev/Tes
 
 ## Meeting and Tutorial Videos
 
-[Team 1 Meeting: Schema and ID2 Retro ](www.youtube.com/watch?v=2TU90YPXOlI)
+[Team 1 Meeting: Schema and ID2 Retro ](https://www.youtube.com/watch?v=2TU90YPXOlI)
 
 [Spike Prototype: Understanding refinement - Learning Session | 02/08/2026](https://www.youtube.com/watch?v=I0dkcvxvexk)
 
