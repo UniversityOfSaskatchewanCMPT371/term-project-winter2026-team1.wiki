@@ -81,6 +81,10 @@ The Project Board utilization changed this sprint. Previously each team (Dev/Tes
 
 ## Inspections
 
+[Feb 12 Meeting](https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.5zu31vy7nnf3)
+
+[Feb 24 Meeting](https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.w36npr14e398)
+
 ## Activity Reporting
 
 Over the last Milestone activity reporting improved significantly from the last deliverable. The team still experienced challenges in fin
