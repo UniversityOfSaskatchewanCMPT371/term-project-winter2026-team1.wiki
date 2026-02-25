@@ -38,7 +38,15 @@ https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
 ## Test Cases and Test Matrix
 
+[Matrix Google Sheet](https://docs.google.com/spreadsheets/d/1y12ZRJDmjRK-49orWvJAHjTo6w618gmC6XA3q7lU7lc/edit?usp=sharing)
+
+
 ## Test Report
+
+## Test Plan
+
+[Test Plan Google Doc](https://docs.google.com/document/d/1HsWIPYCeK9r9Tg8hK1BjGLF4AMCa5uSxRIs9Pk946_g/edit?usp=sharing)
+
 
 ## Spike Prototype (If Applicable)
 
@@ -63,6 +71,12 @@ The Project Board utilization changed this sprint. Previously each team (Dev/Tes
 
 ## Stakeholder Meeting Notes
 
+[Stakeholder Meeting Notes](https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.yu9jvbkcqghh)
+
+For this deliverable's meeting the team chose to limit it to the stakeholder with the strongest grasp of the schema (Bennett). The project at the time was in a state where further discussion of schema issues with the section of the team that has expertise in archaeology would result in the scope seeming oberwhelming.
+This opportunity was very helpful for the team in getting feedback on a number of open questions. The major questions were regarding the database schema. 
+
+
 ## Meeting and Tutorial Videos
 
 As part of the Course requirements is identifying sections of the system that can be updated we've tried out using our meeting recording transcriptions to get a simple meeting summary. This has been somewhat flawed, and more iteration is needed. Below are two meeting recordings and a tutorial recording. The summarized notes have been differently created to be used as an indication of how well copilot's transcription recording compares to human input.
@@ -70,6 +84,7 @@ As part of the Course requirements is identifying sections of the system that ca
 With proper prompting Copilot could prove very capable at producing a useful summary for both the team, graders and future project contributors. 
 
 [Team 1 Meeting: Schema and ID2 Retro 02/16/2026](https://www.youtube.com/watch?v=2TU90YPXOlI)
+
 **AI Generated Meeting Summary. Output reviewed and edited by Martin**
 
 The team discussed the challenges of designing a flexible and future‑proof database schema for archaeological data, emphasizing that the user interface should adapt dynamically to backend output rather than enforce rigid structures. They noted the complexity of the provided ER diagrams and schema resources, especially around excavation, assemblage, elements, and artifact data. Several dataset components—like botanical, burn, butchering, and fracture details—were confirmed as unnecessary for initial deliverables, reducing immediate scope. The group acknowledged that core entities specifically artifact samples and their properties still require significant clarification from stakeholder input. They also emphasized the need to define which information must be entered manually versus derived automatically.
@@ -79,6 +94,7 @@ The discussion then shifted to project logistics: virtual machines for developme
 
 
 [Spike Prototype: Understanding refinement - Learning Session | 02/08/2026](https://www.youtube.com/watch?v=I0dkcvxvexk)
+
 **AI Generated Meeting Summary. Output reviewed, but not edited by Martin**
 
 The meeting focused on explaining the refinement process and preparing teams for upcoming development sprints. Refinement was described as breaking down user stories or features into clear, manageable tasks so nobody feels lost about where to begin. The goal is to create issues small enough to understand, estimate, implement, and test. The group also discussed Agile Poker for estimating task complexity using point values, emphasizing the importance of overestimating rather than underestimating work and aiming for consistent weekly workloads. Backlog pruning was also introduced as a way to keep uncompleted or duplicate tasks organized and up to date.
