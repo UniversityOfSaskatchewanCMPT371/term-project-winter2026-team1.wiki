@@ -38,16 +38,20 @@ For dependency injections, we use a package called get_it. Essentially what it d
 
 
 ## The Organization of The Frontend Codebase
+
 1. main.dart
 	This is the entry point of the application. Most of the initial settings should be here. We should keep the file as small as possible to avoid it becomes bloated and difficult to manage in the future.
+
 2. config folder
 	Currently it only contains page route definition
+
 3.  core folder
 	It contains two folders and two dart files at the root.
 	(1) app_config.dart defines the connection details to the databases
 	(2) injections.dart is the collection of all injection initialization calls for the whole app
 	(3) The database folder contains the database initialization code
 	(4) utils folder contains the Result class template, which is used to extend and create the Success and Failure result classes, and the constants.dart where the global constants live.
+
 4. features
 	This folder contains all the features for the application.
 
@@ -60,17 +64,26 @@ In clean architecture, the application should be broken down into different feat
 
 ### Feature Folder Organization
 There should be three different layers for each feature, one folder for each, and they each will have these sub-folders:
+
 1. Data Layer
 	(1) data_sources folder: This folder contains the api contract and api implementation
+
 	(2) models folder: This is the class to construct to pass data between repository and API, if application
+
 	(3) repositories: This contains the actual implementations of the repository contracts 
+
 2. Domain Layer
-	(1) entities folder: This is the folder that contains the data classes for the business layer, and the Success and Failure classes to return for calls
+	(1) entities folder: This is the folder that contains the data classes for the business layer, and the Success and Failure classes 
+to return for calls
 	(2) repositories folder: This folder contains the repository contracts
+
 	(3) usecases folder: The folder contains the collection of usecases and each individual use cases
+
 3. Presentation Layer
 	(1) bloc folder: This folder contains the bloc file, state definitions and event definitions
+
 	(2) pages folder: This stores the pages
+
 	(3) widget folder: Stores reusable widget classes, if application
 
 ### Data Flow
