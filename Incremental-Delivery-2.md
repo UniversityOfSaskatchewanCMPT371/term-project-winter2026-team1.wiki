@@ -10,9 +10,11 @@ If you are viewing the document on the [CMPT371 sEARCH Team Wiki](https://github
     - Subtopic (If Applicable)
         - Subtopic Section (If applicable)
 
-Each of these topics is classified by their heading size.
+Each of these topics is classified by their heading size in the document.
 
-**When viewed as a PDF the sidebar sectioning is not included**
+It would be preferred that we
+
+---
 
 # Software Architecture and Development work
 
@@ -21,6 +23,14 @@ Each of these topics is classified by their heading size.
 ## Spike Prototype
 
 ## Database Schema
+
+//TODO Mention Bag of Bags :O
+
+## Architecture Guidance
+
+Wiki Documentation containing architecture guidance is housed in the [Architecture Guide Page](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/Architecture-Guide)
+
+---
 
 # CI/CD Work
 
@@ -32,6 +42,9 @@ https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
  In order to not avoid going over scope we have massively scaled back our CI pipeline plans. This includes the removal of a planned develop to main nightly merge. This instead simply moves merges all changes in develop to main at midnight everyday. The skeleton for this merge will remain in place in case there is enough time at the end of the term to implement a larger end-to-end stress test.
 
+--- 
+
+
 # Testing
 
 ## Smoke Test
@@ -40,8 +53,9 @@ https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
 [Matrix Google Sheet](https://docs.google.com/spreadsheets/d/1y12ZRJDmjRK-49orWvJAHjTo6w618gmC6XA3q7lU7lc/edit?usp=sharing)
 
-
 ## Test Report
+
+TBD: This may be the test case/matrix doc?
 
 ## Test Plan
 
@@ -52,12 +66,16 @@ https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
 Our spike prototype for this sprint was repurposed from an early attempt at an integration test.
 
+---
+
 # Project Organization
 ## Sprints
 A major change made from the previous deliverable is that we have attempted to divvy up our deliverables into smaller, more manageable sprints. This had mixed results. While teams had familiarity with the concept, in execution we ran into difficulty scheduling during the break week.
 
 ### Project Board
 The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues are highlighted under one area. 
+
+## Planning Poker
 
 ## Risks
 
@@ -69,12 +87,240 @@ The Project Board utilization changed this sprint. Previously each team (Dev/Tes
 
 ## AI Usage Reporting
 
+AI Usage Reporting was improved slightly from the last deliverable. More members of the team did file reports.
+
+In addition the team identified that Copilot was incredibly strong in its ability to create summaries of meetings from Youtube's transcripts. More on this in [Meeting and Tutorial Videos](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/Incremental-Delivery-2#-Meeting-and-Tutorial-Videos)
+
+
+### Refined AI Reporting System
+
+An effort was undertaken by Leadership to improve the experience of developer Ai Usage logging. An [AI Usage Disclosure Google Form](https://docs.google.com/forms/d/e/1FAIpQLScxTB2I5smGZ-wi4fltegv7XpGPu6emACaI1wIIoLDDH1vcLg/viewform?usp=dialog) was created, but was not utilized due to some limitations. After some testing it proved simpler for developers to manually add their AI usage report to the [Team AI Usage Google Doc](https://docs.google.com/document/d/1zttVvM6asgWBzY2PDsKTHN_NKPznu9RMf4d92scJ6O0/edit?usp=sharing) that was created. This is disadvantageous for future work, because it lacks the tracking that the integrated Google Forms/Google Sheets system had. More work could be valuable to the team, but more discussion and thinking needs to go into what solution would work the best for us.
+
+Current Possibilities include:
+* Using Google Scripts to extract and analyse fields provided by the Google Doc
+* Creating a plugin for Copilot that could automatically report chat logs to an API
+    - This one is likely infeasible, but may work okay for our use case
+* Finding an LLM Observability tool
+    - Usage may be difficult for developers and cursory looks don't show any CoPilot support
+
+Since sharing Google Apps Script projects is non trivial I have pasted the current version of the integration script in the dropdown below:
+<details>
+  <summary> The Code.gs file that integrates the AI Usage form into a document
+```javascript
+/**
+ * Google Form → Sheet → Master Doc appender
+ * Each submission becomes a new page/section in one Google Doc.
+ *
+ * Setup:
+ * 1) Set MASTER_DOC_ID below.
+ * 2) Install an "On form submit" trigger for onFormSubmit.
+ */
+
+const MASTER_DOC_ID = '1zttVvM6asgWBzY2PDsKTHN_NKPznu9RMf4d92scJ6O0';  
+// <-- REQUIRED
+const ADD_TOC_IF_MISSING = false;            // Auto-insert Table of Contents at top once
+
+// These are the EXACT form question titles used to fetch values:
+const FIELD_TITLES = {
+  timestamp: 'Timestamp', // auto-added by Form/Sheet
+  nsid: 'NSID',
+  date: 'Date',
+  tool: 'AI Tool',
+  prompt: 'Prompt',
+  response: 'Response',
+  incorped: 'Was the response Incorporated into the system?',
+  helpful: 'How helpful was it?',
+  notes: 'Additional Notes?' // optional
+};
+
+function onFormSubmit(e) {
+  // Use a lock to avoid race conditions with simultaneous submissions
+  const lock = LockService.getDocumentLock();
+  lock.waitLock(30000); // up to 30 seconds
+
+  try {
+    const nv = e && e.namedValues ? e.namedValues : {};
+    const get = (key) => (nv[key] && nv[key][0]) ? String(nv[key][0]).trim() : '';
+
+    const timestamp = get(FIELD_TITLES.timestamp) || new Date().toLocaleString();
+    const nsid = get(FIELD_TITLES.nsid) || 'Unknown';
+    const tool = get(FIELD_TITLES.tool) || '';
+    const prompt = get(FIELD_TITLES.prompt) || '';
+    const response = get(FIELD_TITLES.response) || '';
+    const incorped = get(FIELD_TITLES.incorped) || '';
+    const helpful = get(FIELD_TITLES.helpful) || '';
+    const notes = get(FIELD_TITLES.notes) || '';
+
+    const doc = DocumentApp.openById(MASTER_DOC_ID);
+    const body = doc.getBody();
+    var memberName = '';
+    switch(nsid){
+      case 'mat534':
+      memberName = 'Martin Thingvold';
+      break;
+      case 'tsc221':
+      memberName = 'Tyler Chow';
+      break;
+      case 'xtg264':
+      memberName = 'Mandeep Bawa';
+      break;
+      case 'jtm813':
+      memberName = 'Jonathan Mutakura';
+      break;
+      case 'jxa417':
+      memberName = 'Matt Berry';
+      break;
+      case 'brw789':
+      memberName = 'Jacob Evertman';
+      case 'qzl241':
+      memberName = 'Talha Hassan';
+      break;
+      case 'ytq183':
+      memberName = 'Yousif Warda';
+      break;
+      case 'trb702':
+      memberName = 'Theo Buckley';
+      break;
+      case 'eav357':
+      memberName = 'Sayem Khondaker';
+      break;
+      case 'oer185':
+      memberName = 'Himanshu Goyal';
+      break;
+      case 'huh742':
+      memberName = 'Huayi Huang';
+      break;
+      default:
+      memberName = 'Name not found';
+      break;
+    }
+    var stars = '';
+    switch(helpful){
+      case 1:
+      stars = '⭐';
+      break;
+      case 2:
+      stars = '⭐⭐';
+      break;
+      case 3:
+      stars = '⭐⭐⭐';
+      break;
+      default:
+      stars = 'incorrect value provided.';
+      break;
+    }
+    // Optionally add a TOC at the top once
+    if (ADD_TOC_IF_MISSING) ensureToc_(doc, body);
+
+    // If the doc already has content, add a page break before appending new entry
+    if (body.getNumChildren() > 0) body.appendPageBreak();
+
+    // Heading for this entry
+    const headingText = `LOG: ${ timestamp} — ${memberName}`;
+    const h = body.appendParagraph(headingText);
+    h.setHeading(DocumentApp.ParagraphHeading.HEADING1);
+
+    // Create a bookmark on the heading so we can share a direct link
+    const bookmark = createBookmarkForParagraph_(doc, h);
+
+    // Subheading with meta
+    const meta = body.appendParagraph(`Submitted: ${timestamp}  |  Tool: ${tool}`);
+
+    // Body sections
+    appendLabeledSectionBox_(body, 'Prompt: ', prompt, '#E6F5CB');
+    appendLabeledSectionBox_(body, 'Response: ', response,'#B1DCFC');
+    appendLabeledSection_(body, 'Incorporated into System?', incorped);
+    appendLabeledSection_(body, 'Out of three stars how helpful was this? ', stars);
+    appendLabeledSection_(body, 'Additional Notes: ', notes);
+
+    doc.saveAndClose();
+
+
+
+  } catch (err) {
+    console.error('onFormSubmit error:', err);
+    
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function appendLabeledSection_(body, label, content) {
+  const p = body.appendParagraph(label);
+  body.appendParagraph(content || '(no response)').setSpacingAfter(12);
+}
+
+
+// Helper: create a bookmark at the start of a paragraph
+function createBookmarkForParagraph_(doc, paragraph) {
+  // Ensure the paragraph has at least one text node
+  if (paragraph.getNumChildren() === 0) {
+    paragraph.appendText(''); // create an empty text node
+  }
+  const firstChild = paragraph.getChild(0);
+  const textEl = firstChild.asText ? firstChild.asText() : null;
+  if (!textEl) {
+    // Fallback: ensure there is text to anchor to
+    const fallbackText = paragraph.appendText('');
+    return doc.addBookmark(doc.newPosition(fallbackText, 0));
+  }
+  const pos = doc.newPosition(textEl, 0);
+  return doc.addBookmark(pos);
+}
+
+
+/**
+ * Appends a labeled section where the response text sits inside
+ * a 1x1 table cell with a light blue background.
+ *
+ * @param {Body} body - Document body
+ * @param {string} label - Section label (e.g., "AI Output Summary")
+ * @param {string} content - Response text to display in the box
+ * @param {string=} hexColor - Optional hex color (default light blue)
+ */
+function appendLabeledSectionBox_(body, label, content, hexColor) {
+
+  // Label as a subheading
+  const p = body.appendParagraph(label);
+  p.setHeading(DocumentApp.ParagraphHeading.HEADING4);
+
+  // Create a 1x1 table to hold the content
+  const table = body.appendTable([['']]);
+
+  // Get the only cell
+  const cell = table.getCell(0, 0);
+
+  // Set background color for the “box”
+  cell.setBackgroundColor(hexColor);
+
+  // Optional: make the text normal paragraph style inside the cell
+  // Clear the default empty paragraph in the cell
+  while (cell.getNumChildren() > 0) {
+    cell.removeChild(cell.getChild(0));
+  }
+  const contentPara = cell.appendParagraph(content && content.trim() ? content : '(no response)');
+  contentPara.setHeading(DocumentApp.ParagraphHeading.NORMAL);
+
+  // Optional spacing after the box
+  body.appendParagraph('').setSpacingAfter(12);
+}
+
+
+function sanitize_(s) {
+  return String(s || '').replace(/[<>&]/g, (m) => ({'<':'&lt;','>':'&gt;','&':'&amp;'}[m]));
+}
+```
+</details>
+
 ## Stakeholder Meeting Notes
 
 [Stakeholder Meeting Notes](https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.yu9jvbkcqghh)
 
 For this deliverable's meeting the team chose to limit it to the stakeholder with the strongest grasp of the schema (Bennett). The project at the time was in a state where further discussion of schema issues with the section of the team that has expertise in archaeology would result in the scope seeming oberwhelming.
-This opportunity was very helpful for the team in getting feedback on a number of open questions. The major questions were regarding the database schema. 
+This opportunity was very helpful for the team in getting feedback on a number of open questions. The major questions were regarding the database schema.
+The team was given very helpful specific instruction on how to develop around an in-progress schema, which we discuss in [Database Schema](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/Incremental-Delivery-2#database-schema)
+
+We also solicited feedback on our initial UI designs, including sections that are currently scoped as 'nice to haves'.
 
 
 ## Meeting and Tutorial Videos
