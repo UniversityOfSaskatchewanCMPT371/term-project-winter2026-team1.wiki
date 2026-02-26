@@ -202,10 +202,15 @@ Our spike prototype for this sprint was repurposed from an early attempt at an i
 A major change made from the previous deliverable is that we have attempted to divvy up our deliverables into smaller, more manageable sprints. This had mixed results. While teams had familiarity with the concept, in execution we ran into difficulty scheduling during the break week.
 While attempts were made to have the team asynchronously perform retrospectives, accountability was not held in this regard. The solution we've come to is to ensure that all sprint related meetings are done in person.
 
-### Project Board
+## Project Board
 The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues for a sprint are Organized in two views (Backlog and Sprint). Backlog helps with organizing refinements and seeing what issues are ready to be put in.
 
 The board did not get as much attention paid to it. For all future (planned) meetings a team member will begin with a team member displaying the sprint board.
+
+## Retros
+We had a very successful first retro, the second had little discussion due to being done asyncronously, which will not occur again.
+[!Successful Retro](https://i.imgur.com/wwgQk7D.png)
+
 
 ## Planning Poker
 In our scrum teams, after refining an issue those refining it would estimate the difficulty of completing that issue for one person. When people gave different estimates, the outliers would explain why they were thinking/why they gave the issue that number, repeat until the scrum team agreed. Though we weren't very consistent doing it after the initial refinement meeting. Next milestone we intend to require issues have an estimate before they can be taken into the sprint
@@ -235,9 +240,11 @@ Rank | Description | Likelihood | Impact | Score | Why | Mitigation Strategies |
 ## Roles
 
 Team roles undertook two major shifts. First we broke the teams into smaller chunks of 3-4 people. (Machu) Pichu, Helix and Aerodactyl. The intention was to have these smaller teams break down issues together and meet with their respective test/dev teams regularly through the week. The issue here was that the cross team communication between testers subsided significantly.
+[!Old Team Roles](https://i.imgur.com/ZYgO0sj.png)
 
 The solution to this was to divide the dev/test teams into four teams. 2-3 devs/testers a team. The further fragmentation has a much larger requirement. All work must be done together in person. This is to attempt to ensure knowledge sharing and completeness of the overall project. The dev/test meetings will still occur, with the two after classes being in person, and the remainder being optional, but preferably in person.
 
+[!New Team Roles](https://i.imgur.com/0X891ZQ.png)
 
 Our Test Lead took a vacation which excacerbated the testing related issues. This made it very difficult for the test team to be organized.
 As such we decided it best to reassign the test lead. 
