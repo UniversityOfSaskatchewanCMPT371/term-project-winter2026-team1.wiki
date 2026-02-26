@@ -18,6 +18,7 @@ Each of these topics is classified by their heading size in the document.
 # Software Architecture and Development work
 
 ## UI High Fidelity Prototype
+Below is a flow chart of our high fidelity ui design. following meetings regarding project scope we have decided to cut out all "nice to haves" in order to give us a better chance at getting this project completed. We have cut many potential freatures from the previous UI designs that were talked about in id1 and from early designs in id2. Some of these cut features would include having a page for the admin to control user accounts, an export feature, the ability to edit the spreadsheet directly, a settings window, and the delete feature. Although this may seem extreme it gives us a much better chance at delivering more professional product that is more within our scope and timeframe.
 ![alt text](image.png)
 
 ![alt text](image-1.png)
@@ -73,7 +74,7 @@ Add notes on how CI versions here.
 
 ## Test Report
 
-TBD: This may be the test case/matrix doc?
+Unfortunately we are missing our test reports due to the fact that we did not have any up and running tests in time for us to complete them for this deliverable. We have gone through many meetings and discussions to ensure that from now on we can be more on top of things as a group, and take on more responsibility and accountability as individuals. This is a top priority of ours and it will be one of the first things to be implemented at the start of id3, we will work harder and do better to make sure we can make good on this for the next deliverable.
 
 ## Test Plan
 
