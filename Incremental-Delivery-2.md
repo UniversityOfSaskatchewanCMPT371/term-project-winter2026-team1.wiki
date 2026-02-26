@@ -167,7 +167,7 @@ Add notes on how CI versioning is planned here.
 
 [Matrix Google Sheet live link](https://docs.google.com/spreadsheets/d/1lFeqZ9scwICmUFsFxM970EWK_P8GVqPKMjSPub4uAzQ/edit?usp=sharing)
 
-[local non-live version](.term-project-winter2026-team1.wiki\Test Plan.xlsx)
+[local non-live version](./Test Plan.xlsx)
 
 ## Test Report
 
