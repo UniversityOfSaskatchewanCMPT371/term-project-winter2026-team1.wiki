@@ -89,7 +89,7 @@ Add notes on how CI versioning is planned here.
 
 ## Test Cases and Test Matrix
 
-[Matrix Google Sheet](https://docs.google.com/spreadsheets/d/1y12ZRJDmjRK-49orWvJAHjTo6w618gmC6XA3q7lU7lc/edit?usp=sharing)
+[Matrix Google Sheet](https://docs.google.com/spreadsheets/d/1lFeqZ9scwICmUFsFxM970EWK_P8GVqPKMjSPub4uAzQ/edit?usp=sharing)
 
 ## Test Report
 
@@ -97,7 +97,7 @@ Unfortunately we are missing our test reports due to the fact that we did not ha
 
 ## Test Plan
 
-[Test Plan Google Doc](https://docs.google.com/spreadsheets/d/1lFeqZ9scwICmUFsFxM970EWK_P8GVqPKMjSPub4uAzQ/edit?usp=sharing)
+[Test Plan Google Doc](https://docs.google.com/document/d/1HsWIPYCeK9r9Tg8hK1BjGLF4AMCa5uSxRIs9Pk946_g/edit?usp=sharing)
 
 
 ## Spike Prototype
