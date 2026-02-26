@@ -32,7 +32,7 @@ Below is a flow chart of our high fidelity ui design. following meetings regardi
 
 ## Architecture Guidance
 
-Wiki Documentation containing architecture guidance is housed in the [Architecture Guide Page](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/Architecture-Guide)
+Wiki Documentation containing architecture guidance is housed in the [Architecture Guide Page](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/ID2-Architecture-Guide)
 
 ## Software Contracts
 
@@ -109,7 +109,7 @@ Our spike prototype for this sprint was repurposed from an early attempt at an i
 # Project Organization
 ## Sprints
 A major change made from the previous deliverable is that we have attempted to divvy up our deliverables into smaller, more manageable sprints. This had mixed results. While teams had familiarity with the concept, in execution we ran into difficulty scheduling during the break week.
-While attempts were made to have the team asynchronously schedule
+While attempts were made to have the team asynchronously schedule 
 
 ### Project Board
 The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues for a sprint are Organized in two views (Backlog and Sprint). Backlog helps with organizing refinement and
