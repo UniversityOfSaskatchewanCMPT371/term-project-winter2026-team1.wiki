@@ -12,6 +12,7 @@ If you are viewing the document on the [CMPT371 sEARCH Team Wiki](https://github
 
 Each of these topics is classified by their heading size in the document.
 
+
 ---
 
 # Software Architecture and Development work
@@ -21,6 +22,7 @@ Each of these topics is classified by their heading size in the document.
 
 ![alt text](image-1.png)
 ![alt text](image-2.png)
+
 ## Spike Prototype
 
 ## Database Schema
@@ -30,6 +32,12 @@ Each of these topics is classified by their heading size in the document.
 ## Architecture Guidance
 
 Wiki Documentation containing architecture guidance is housed in the [Architecture Guide Page](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/Architecture-Guide)
+
+## Software Contracts
+
+## Software Architecture
+
+## Software
 
 ---
 
@@ -43,12 +51,21 @@ https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
  In order to not avoid going over scope we have massively scaled back our CI pipeline plans. This includes the removal of a planned develop to main nightly merge. This instead simply moves merges all changes in develop to main at midnight everyday. The skeleton for this merge will remain in place in case there is enough time at the end of the term to implement a larger end-to-end stress test.
 
+#### Versioning
+Add notes on how CI versions here.
+
 --- 
 
 
 # Testing
 
 ## Smoke Test
+
+## Test hooks
+
+## Testability
+
+## Multi-level logging support
 
 ## Test Cases and Test Matrix
 
@@ -71,7 +88,7 @@ Our spike prototype for this sprint was repurposed from an early attempt at an i
 
 # Project Organization
 ## Sprints
-A major change made from the previous deliverable is that we have attempted to divvy up our deliverables into smaller, more manageable sprints. This had mixed results. While teams had familiarity with the concept, in execution we ran into difficulty scheduling during the break week.
+A major change made from the previous deliverable is that we have attempted to divvy up our deliverables into smaller, more manageable sprints. This had mixed results. While teams had familiarity with the concept, in execution we ran into difficulty scheduling during the break week. Our Review meeting went well, but our refinement, planning and retrospective meetings were mostly unaccounted for. This lead to tremendous difficulties in the team in following the processes as these meetings were moved offline.
 
 ### Project Board
 The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues are highlighted under one area. 
@@ -83,6 +100,10 @@ In our scrum teams, after refining an issue those refining it would estimate the
 - 2 some complexity
 - 3 some amount of digging requires
 - 5 this will take a full sprint
+
+## Backlog Refinement
+
+
 
 ## Risks
 
