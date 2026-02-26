@@ -44,13 +44,32 @@ Wiki Documentation containing architecture guidance is housed in the [Architectu
 
 # CI/CD Work
 
-CI/CD work done for ID2 was focused on github action bringup and ensuring functionality for integration and units tests in a flutter applications. The original intention was to finish log aggregation and log storage setup using grafana, loki and vector however this was delayed to ID2 to focus on helping setup processes in place for proper scrum development. Basic prototyping was setup and functional for this log aggregation, however this was not pushed to main to keep the project simple until all developers and testers are brought up to speed on the entirety of the project.
+CI/CD work done for ID2 was focused on github action bring up and ensuring functionality for integration and units tests in our flutter application. The original intention was to finish log aggregation and log storage setup using Grafana, loci and Vector however this was delayed to ID3 or potentially even ID4 to focus on helping setup processes in place for proper scrum development. Basic prototyping for logging and initial setup on the dev machines given to us had begun but was quickly delayed in order for the build master to focus on rebuilding and reformatting the team. This remains a significant impact on the build master's workload.
 
-The buildmaster during ID2 was focused on working with the team and helping facilitate pair/group programming. You can see the status of ID2 here: 
+As of id2 both aggressive linting and basic flutter unit tests are functional and blocking: ![[Pasted image 20260225203028.png]]
+
+Unit tests are covered in the 'flutter test' and flutter lint covered the static analysis and code style linting.
+
+Integration testing was not added to the CI pipeline as it was not completed for in time for ID2. Intentions are to integrate a smoke test based off integration testing and add it to the CI pipeline ASAP during id3. Build master remains on standby once testing improvements are done.
+
+Nightly Merge Job:
+![[Pasted image 20260225203241.png]]
+Nightly merges are initialized and running. This fires off at midnight and merges all changes from 'develop' to 'main'. The hope was to protect this with aggressive tests however due to the lack of tests made in id2 it will likely be scaled back and as of writing simply merges develop to main.
+
+The build master during ID2 was focused on working with the team and helping facilitate pair/group programming. You can see the status of ID2 CI Pipeline development here: 
 
 https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/issues/12
 
- In order to not avoid going over scope we have massively scaled back our CI pipeline plans. This includes the removal of a planned develop to main nightly merge. This instead simply moves merges all changes in develop to main at midnight everyday. The skeleton for this merge will remain in place in case there is enough time at the end of the term to implement a larger end-to-end stress test.
+ In order to not avoid going over scope we have massively scaled back our CI pipeline plans. This includes the removal of a planned develop to main nightly merge test. This instead simply moves merges all changes in develop to main at midnight everyday. The skeleton for this merge will remain in place in case there is enough time at the end of the project to implement a larger end-to-end stress test.
+
+CI pull requests for ID2:
+https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/pull/94
+https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/pull/95
+https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/pull/96
+
+Continuing onto ID3 CI/CD scope will remain small in order to facilitate the build master aiding in managing and teaching the team going forward. The build master will remain on standby as more code is implemented and CI workloads can be tested. Shadowing may be taken into action should this role need to be redirected and Theo moves into a leadership position on teams directly.
+
+The main goals for ID3 will be setting up all flutter loggers to aggregate to a central location for collection and automate test reporting to aggregate all test reports to a central location. As test activity ramps up we wish to have CI/CD centralize reporting in tandem with the test matrix, this will allow it to stay up to date on reports from the test team and help facilitate bug debriefs.
 
 #### Versioning
 Add notes on how CI versions here.
