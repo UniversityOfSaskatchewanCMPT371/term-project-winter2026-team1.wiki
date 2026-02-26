@@ -209,7 +209,8 @@ The board did not get as much attention paid to it. For all future (planned) mee
 
 ## Retros
 We had a very successful first retro, the second had little discussion due to being done asyncronously, which will not occur again.
-[!Successful Retro](https://i.imgur.com/wwgQk7D.png)
+
+<img width="603" height="561" alt="Retro" src="https://github.com/user-attachments/assets/a0089f04-9610-409a-a9b0-db57f6597d21" />
 
 
 ## Planning Poker
@@ -240,11 +241,11 @@ Rank | Description | Likelihood | Impact | Score | Why | Mitigation Strategies |
 ## Roles
 
 Team roles undertook two major shifts. First we broke the teams into smaller chunks of 3-4 people. (Machu) Pichu, Helix and Aerodactyl. The intention was to have these smaller teams break down issues together and meet with their respective test/dev teams regularly through the week. The issue here was that the cross team communication between testers subsided significantly.
-[!Old Team Roles](https://i.imgur.com/ZYgO0sj.png)
+![Old Team Roles](https://i.imgur.com/ZYgO0sj.png)
 
 The solution to this was to divide the dev/test teams into four teams. 2-3 devs/testers a team. The further fragmentation has a much larger requirement. All work must be done together in person. This is to attempt to ensure knowledge sharing and completeness of the overall project. The dev/test meetings will still occur, with the two after classes being in person, and the remainder being optional, but preferably in person.
 
-[!New Team Roles](https://i.imgur.com/0X891ZQ.png)
+![New Team Roles](https://i.imgur.com/0X891ZQ.png)
 
 Our Test Lead took a vacation which excacerbated the testing related issues. This made it very difficult for the test team to be organized.
 As such we decided it best to reassign the test lead. 
