@@ -162,7 +162,9 @@ Over the last Milestone activity reporting improved significantly from the last 
 To address this we are hoping that our future policy of mandating in person pair programming can help this a little bit. More care will be taken to ensure that the teams themselves won't diverge.
 The Project Manager will perform checks twice a week to ensure that activity report weightings are not heavily out of order as they have been with independent check-ins planned.
 
-[Activity Log](https://docs.google.com/spreadsheets/d/1o4vFhKCiq02quuCC48cgvvDSpquEm_9buHUg7m_bFiY/edit?usp=sharing)
+
+[371 Team 1 Activity Log.xlsx](https://github.com/user-attachments/files/25564151/371.Team.1.Activity.Log.xlsx)
+[Activity Log Google Sheet](https://docs.google.com/spreadsheets/d/1o4vFhKCiq02quuCC48cgvvDSpquEm_9buHUg7m_bFiY/edit?usp=sharing)
 
 ## AI Usage Reporting
 
