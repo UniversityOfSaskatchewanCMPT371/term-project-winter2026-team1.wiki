@@ -50,7 +50,7 @@ We are provided with the following bags from the other stakeholders to help us w
 <img width="500" height="500" alt="Bags" src="https://github.com/user-attachments/assets/0a6f95e9-21f4-4612-8b25-454fe8769968" />
 <img width="500" height="500" alt="Bags1" src="https://github.com/user-attachments/assets/e88ff403-c950-42a3-9c65-0b523e719496" />
 
-Below is WIP of the PostgreSQL schema:
+Below is a WIP of the PostgreSQL schema:
 ```sql
 CREATE TABLE site (
     id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
