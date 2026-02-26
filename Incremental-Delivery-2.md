@@ -261,8 +261,8 @@ Inspections remained relatively Informal for this deliverable as well. The team 
 
 [Feb 12 Meeting.pdf](https://github.com/user-attachments/files/25566717/Feb.12.Meeting.pdf)
 
+[Feb 24 Meeting (at the end of the document).pdf](https://github.com/user-attachments/files/25566727/Feb.24.Meeting.at.the.end.of.the.document.pdf)
 
-[Feb 24 Meeting\(at the end of the document\)](https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.w36npr14e398)
 
 ## Activity Reporting
 
