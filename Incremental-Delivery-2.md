@@ -17,7 +17,10 @@ Each of these topics is classified by their heading size in the document.
 # Software Architecture and Development work
 
 ## UI High Fidelity Prototype
+![alt text](image.png)
 
+![alt text](image-1.png)
+![alt text](image-2.png)
 ## Spike Prototype
 
 ## Database Schema
