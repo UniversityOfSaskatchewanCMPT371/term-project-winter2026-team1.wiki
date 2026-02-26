@@ -44,7 +44,7 @@ Since this work was experimental and was developed while the testing approach wa
 ## Database Schema
 
 After discussion with Bennett, we have decided to design the schema ourselves from scratch using the given ER diagram and the database dump file. Below is the ER diagram for the first phase of the schema design:
-<img width="1256" height="1542" alt="sEARCH_Basic_ER drawio (1)" src="https://github.com/user-attachments/assets/89b29c13-0f73-48d1-952e-303b57467ed8" />
+<img width="1258" height="1542" alt="sEARCH_Basic_ER drawio (1)" src="https://github.com/user-attachments/assets/ab8837fe-505b-4768-bbfa-51012d311bc0" />
 
 We are provided with the following bags from the other stakeholders to help us with the schema design:
 <img width="500" height="500" alt="Bags" src="https://github.com/user-attachments/assets/0a6f95e9-21f4-4612-8b25-454fe8769968" />
