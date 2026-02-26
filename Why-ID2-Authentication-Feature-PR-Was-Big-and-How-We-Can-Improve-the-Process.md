@@ -10,7 +10,6 @@ This document explains why the PR #101 was big and discusses about how we can im
 2. The initial branch setup and PRs for develop branch and dockers took too much time which caused the authentication feature development only had short amount time to complete. Breaking this PR into several small PRs would require sufficient time to go through the process, but we didn't have enough time for this ID. However, the project is fully set up now and we can address this process concern.
 
 
-
 # How We Can Improve It?
 
 As the team moves into a more pair programming-oriented and slow pace, we can have several smaller PRs rather than a big one.
@@ -38,3 +37,7 @@ Data Migration PR
 ## Note
 
 This may change depending on special cases. It is up to the team to approve of going against the process for special cases.
+
+## SideNote
+
+The team was still able to get some decent review in for the PR despite the size
