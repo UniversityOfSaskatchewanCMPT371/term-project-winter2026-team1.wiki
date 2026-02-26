@@ -404,7 +404,9 @@ The team was given very helpful specific instruction on how to develop around an
 We also solicited feedback on our initial UI designs, including sections that are currently scoped as 'nice to haves'.
 
 
-## Meeting and Tutorial Videos
+## Meeting and Tutorial Videos and Notes
+
+[ID2 371 Meeting Notes.odt](https://github.com/user-attachments/files/25564080/ID2.371.Meeting.Notes.odt)
 
 As part of the Course requirements is identifying sections of the system that can be updated we've tried out using our meeting recording transcriptions to get a simple meeting summary. This has been somewhat flawed, and more iteration is needed. Below are two meeting recordings and a tutorial recording. The summarized notes have been differently created to be used as an indication of how well copilot's transcription recording compares to human input.
 
