@@ -118,6 +118,9 @@ Unfortunately we are missing our test reports due to the fact that we did not ha
 
 [Test Plan Google Doc](https://docs.google.com/document/d/1HsWIPYCeK9r9Tg8hK1BjGLF4AMCa5uSxRIs9Pk946_g/edit?usp=sharing)
 
+## Mocking
+https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/pull/108
+
 
 ## Spike Prototype
 
@@ -128,10 +131,10 @@ Our spike prototype for this sprint was repurposed from an early attempt at an i
 # Project Organization
 ## Sprints
 A major change made from the previous deliverable is that we have attempted to divvy up our deliverables into smaller, more manageable sprints. This had mixed results. While teams had familiarity with the concept, in execution we ran into difficulty scheduling during the break week.
-While attempts were made to have the team asynchronously perform retrospectives, accountability was not held
+While attempts were made to have the team asynchronously perform retrospectives, accountability was not held in this regard. The solution we've come to is to ensure that all sprint related meetings are done in person.
 
 ### Project Board
-The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues for a sprint are Organized in two views (Backlog and Sprint). Backlog helps with organizing refinements and seeing what issues are ready to be  
+The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues for a sprint are Organized in two views (Backlog and Sprint). Backlog helps with organizing refinements and seeing what issues are ready to be 
 
 ## Planning Poker
 In our scrum teams, after refining an issue those refining it would estimate the difficulty of completing that issue for one person. When people gave different estimates, the outliers would explain why they were thinking/why they gave the issue that number, repeat until the scrum team agreed. Though we weren't very consistent doing it after the initial refinement meeting. Next milestone we intend to require issues have an estimate before they can be taken into the sprint
@@ -148,9 +151,8 @@ In our scrum teams, after refining an issue those refining it would estimate the
 
 ## Roles
 
-Team roles undertook two major shifts. First we broke the teams into smaller chunks of 3-4 people. (Machu) Pichu, Helix and Aerodactyl. The intention was to
-This was intended
-//POST Role images here
+Team roles undertook two major shifts. First we broke the teams into smaller chunks of 3-4 people. (Machu) Pichu, Helix and Aerodactyl. The intention was to have these smaller teams break down issues together and meet with their respective test/dev teams regularly through the week. The issue here was that the cross team communication between testers subsided significantly.
+This was 
 
 ## Inspections
 
