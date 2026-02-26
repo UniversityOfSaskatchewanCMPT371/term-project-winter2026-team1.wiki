@@ -72,7 +72,7 @@ Continuing onto ID3 CI/CD scope will remain small in order to facilitate the bui
 The main goals for ID3 will be setting up all flutter loggers to aggregate to a central location for collection and automate test reporting to aggregate all test reports to a central location. As test activity ramps up we wish to have CI/CD centralize reporting in tandem with the test matrix, this will allow it to stay up to date on reports from the test team and help facilitate bug debriefs.
 
 #### Versioning
-Add notes on how CI versions here.
+Add notes on how CI versioning is planned here.
 
 --- 
 
@@ -100,7 +100,7 @@ Unfortunately we are missing our test reports due to the fact that we did not ha
 [Test Plan Google Doc](https://docs.google.com/spreadsheets/d/1lFeqZ9scwICmUFsFxM970EWK_P8GVqPKMjSPub4uAzQ/edit?usp=sharing)
 
 
-## Spike Prototype (If Applicable)
+## Spike Prototype
 
 Our spike prototype for this sprint was repurposed from an early attempt at an integration test.
 
@@ -109,10 +109,10 @@ Our spike prototype for this sprint was repurposed from an early attempt at an i
 # Project Organization
 ## Sprints
 A major change made from the previous deliverable is that we have attempted to divvy up our deliverables into smaller, more manageable sprints. This had mixed results. While teams had familiarity with the concept, in execution we ran into difficulty scheduling during the break week.
-While attempts were made to have the team asynchronously schedule 
+While attempts were made to have the team asynchronously perform retrospectives, accountability was not held
 
 ### Project Board
-The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues for a sprint are Organized in two views (Backlog and Sprint). Backlog helps with organizing refinement and
+The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues for a sprint are Organized in two views (Backlog and Sprint). Backlog helps with organizing refinements and seeing what issues are ready to be  
 
 ## Planning Poker
 In our scrum teams, after refining an issue those refining it would estimate the difficulty of completing that issue for one person. When people gave different estimates, the outliers would explain why they were thinking/why they gave the issue that number, repeat until the scrum team agreed. Though we weren't very consistent doing it after the initial refinement meeting. Next milestone we intend to require issues have an estimate before they can be taken into the sprint
@@ -124,7 +124,6 @@ In our scrum teams, after refining an issue those refining it would estimate the
 
 ## Backlog Refinement
 
-// Martin will do this
 
 ## Risks
 
@@ -146,9 +145,9 @@ This was intended
 
 Over the last Milestone activity reporting improved significantly from the last deliverable. The team still experienced challenges in spreading work evenly.
 To address this we are hoping that our future policy of mandating in person pair programming can help this a little bit. More care will be taken to ensure that the teams themselves won't diverge.
-The Project Manager will perform checks twice a week to ensure that activity report weightings are not heavily out of order as they have been.
+The Project Manager will perform checks twice a week to ensure that activity report weightings are not heavily out of order as they have been with independent check-ins planned.
 
-// this needs a little more
+[Activity Log](https://docs.google.com/spreadsheets/d/1o4vFhKCiq02quuCC48cgvvDSpquEm_9buHUg7m_bFiY/edit?usp=sharing)
 
 ## AI Usage Reporting
 
