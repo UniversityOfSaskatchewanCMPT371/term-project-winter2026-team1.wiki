@@ -167,7 +167,8 @@ Add notes on how CI versioning is planned here.
 
 [Matrix Google Sheet live link](https://docs.google.com/spreadsheets/d/1lFeqZ9scwICmUFsFxM970EWK_P8GVqPKMjSPub4uAzQ/edit?usp=sharing)
 
-[local non-live version](Test Plan.xlsx)
+[Test Plan.xlsx](https://github.com/user-attachments/files/25566608/Test.Plan.xlsx)
+
 
 ## Test Report
 
