@@ -165,7 +165,9 @@ Add notes on how CI versioning is planned here.
 
 ## Test Cases and Test Matrix
 
-[Matrix Google Sheet](https://docs.google.com/spreadsheets/d/1lFeqZ9scwICmUFsFxM970EWK_P8GVqPKMjSPub4uAzQ/edit?usp=sharing)
+[Matrix Google Sheet live link](https://docs.google.com/spreadsheets/d/1lFeqZ9scwICmUFsFxM970EWK_P8GVqPKMjSPub4uAzQ/edit?usp=sharing)
+
+[local non-live version](.term-project-winter2026-team1.wiki\Test Plan.xlsx)
 
 ## Test Report
 
