@@ -12,11 +12,17 @@ If you are viewing the document on the [CMPT371 sEARCH Team Wiki](https://github
 
 Each of these topics is classified by their heading size in the document.
 
+
 ---
 
 # Software Architecture and Development work
 
 ## UI High Fidelity Prototype
+Below is a flow chart of our high fidelity ui design. following meetings regarding project scope we have decided to cut out all "nice to haves" in order to give us a better chance at getting this project completed. We have cut many potential freatures from the previous UI designs that were talked about in id1 and from early designs in id2. Some of these cut features would include having a page for the admin to control user accounts, an export feature, the ability to edit the spreadsheet directly, a settings window, and the delete feature. Although this may seem extreme it gives us a much better chance at delivering more professional product that is more within our scope and timeframe.
+![alt text](image.png)
+
+![alt text](image-1.png)
+![alt text](image-2.png)
 
 ## Spike Prototype
 
@@ -27,6 +33,12 @@ Each of these topics is classified by their heading size in the document.
 ## Architecture Guidance
 
 Wiki Documentation containing architecture guidance is housed in the [Architecture Guide Page](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/Architecture-Guide)
+
+## Software Contracts
+
+## Software Architecture
+
+## Software
 
 ---
 
@@ -40,6 +52,9 @@ https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
  In order to not avoid going over scope we have massively scaled back our CI pipeline plans. This includes the removal of a planned develop to main nightly merge. This instead simply moves merges all changes in develop to main at midnight everyday. The skeleton for this merge will remain in place in case there is enough time at the end of the term to implement a larger end-to-end stress test.
 
+#### Versioning
+Add notes on how CI versions here.
+
 --- 
 
 
@@ -47,13 +62,19 @@ https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1
 
 ## Smoke Test
 
+## Test hooks
+
+## Testability
+
+## Multi-level logging support
+
 ## Test Cases and Test Matrix
 
 [Matrix Google Sheet](https://docs.google.com/spreadsheets/d/1y12ZRJDmjRK-49orWvJAHjTo6w618gmC6XA3q7lU7lc/edit?usp=sharing)
 
 ## Test Report
 
-TBD: This may be the test case/matrix doc?
+Unfortunately we are missing our test reports due to the fact that we did not have any up and running tests in time for us to complete them for this deliverable. We have gone through many meetings and discussions to ensure that from now on we can be more on top of things as a group, and take on more responsibility and accountability as individuals. This is a top priority of ours and it will be one of the first things to be implemented at the start of id3, we will work harder and do better to make sure we can make good on this for the next deliverable.
 
 ## Test Plan
 
@@ -69,9 +90,10 @@ Our spike prototype for this sprint was repurposed from an early attempt at an i
 # Project Organization
 ## Sprints
 A major change made from the previous deliverable is that we have attempted to divvy up our deliverables into smaller, more manageable sprints. This had mixed results. While teams had familiarity with the concept, in execution we ran into difficulty scheduling during the break week.
+While attempts were made to have the team asynchronously schedule
 
 ### Project Board
-The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues are highlighted under one area. 
+The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues for a sprint are Organized in two views (Backlog and Sprint). Backlog helps with organizing refinement and
 
 ## Planning Poker
 In our scrum teams, after refining an issue those refining it would estimate the difficulty of completing that issue for one person. When people gave different estimates, the outliers would explain why they were thinking/why they gave the issue that number, repeat until the scrum team agreed. Though we weren't very consistent doing it after the initial refinement meeting. Next milestone we intend to require issues have an estimate before they can be taken into the sprint
@@ -81,11 +103,21 @@ In our scrum teams, after refining an issue those refining it would estimate the
 - 3 some amount of digging requires
 - 5 this will take a full sprint
 
+## Backlog Refinement
+
+// Martin will do this
+
 ## Risks
 
 ## Roles
 
+Team roles undertook two major shifts. First we broke the teams into smaller chunks of 3-4 people.
+This was intended
+//POST Role images here
+//Martin will finish this
+
 ## Inspections
+//martin will finish this
 
 [Feb 12 Meeting](https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.5zu31vy7nnf3)
 
@@ -93,7 +125,11 @@ In our scrum teams, after refining an issue those refining it would estimate the
 
 ## Activity Reporting
 
-Over the last Milestone activity reporting improved significantly from the last deliverable. The team still experienced challenges in fin
+Over the last Milestone activity reporting improved significantly from the last deliverable. The team still experienced challenges in spreading work evenly.
+To address this we are hoping that our future policy of mandating in person pair programming can help this a little bit. More care will be taken to ensure that the teams themselves won't diverge.
+The Project Manager will perform checks twice a week to ensure that activity report weightings are not heavily out of order as they have been.
+
+// this needs a little more
 
 ## AI Usage Reporting
 
