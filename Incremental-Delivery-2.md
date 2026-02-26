@@ -114,15 +114,12 @@ We will be discussing further with Bennett and hope to finish designing and impl
 
 Wiki Documentation containing architecture guidance is housed in the [Architecture Guide Page](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/ID2-Architecture-Guide)
 
-## Software Contracts
+## Why The Authentication PR Was Large
+The authentication related issues got batched together failing the requirements outlined in the course schema. The explanation to why this occured is related [here](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/Why-ID2-Authentication-Feature-PR-Was-Big-and-How-We-Can-Improve-the-Process)
 
 ## Requirements
 
 For detailed system requirements, see the [Requirements Document](Requirements.md).
-
-## Software Architecture
-
-## Software
 
 ---
 
@@ -249,7 +246,9 @@ As such we decided it best to reassign the test lead.
 Therefore the new Dev(ID3,5)/test(ID2,4) lead will be Himanshu. During this transition the team will offer as much support as possible to ensure his team's success.
 
 ### Shadowing
-Himanshu will temporarily serve the role of Build Master until a suitable replacement is determined.
+Himanshu will temporarily serve as the shadow of Build Master until a suitable replacement is determined.
+Determination is set for Friday.
+
 | Main Role | Shadow |
 | ----- | --------- |
 | Martin(PM) | Sayem |
