@@ -241,7 +241,8 @@ Rank | Description | Likelihood | Impact | Score | Why | Mitigation Strategies |
 ## Roles
 
 Team roles undertook two major shifts. First we broke the teams into smaller chunks of 3-4 people. (Machu) Pichu, Helix and Aerodactyl. The intention was to have these smaller teams break down issues together and meet with their respective test/dev teams regularly through the week. The issue here was that the cross team communication between testers subsided significantly.
-![Old Team Roles](https://i.imgur.com/ZYgO0sj.png)
+<img width="1268" height="1636" alt="371 Team 1 2026 OLD" src="https://github.com/user-attachments/assets/c445f0ee-8f1b-4775-a666-1c70ca25a60f" />
+
 
 The solution to this was to divide the dev/test teams into four teams. 2-3 devs/testers a team. The further fragmentation has a much larger requirement. All work must be done together in person. This is to attempt to ensure knowledge sharing and completeness of the overall project. The dev/test meetings will still occur, with the two after classes being in person, and the remainder being optional, but preferably in person.
 
