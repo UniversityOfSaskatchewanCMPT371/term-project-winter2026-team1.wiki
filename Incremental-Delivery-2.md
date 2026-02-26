@@ -127,9 +127,10 @@ Mocking in this project is done using the Mockito package, which lets us replace
 
 https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/pull/108
 
+(There is some error with Jake's account that is preventing us from seeing the pull request)
 In this pull requests our some unit tests for AuthenticationSignInUsecase which uses a mock of AbstractAuthenticationSignInRepository to test the general cases for a valid user logging in, an invalid user, a valid user with an invalid password, and edge cases
 
-As well as unit tests for AuthenticationSignInRepositoryImpl using a mock of AbstractAuthenticationSignInApi to test how it handles a valid user, invalid user, a valid user with an invalid password, and an empty password. With this one being commented to allow us to use it as a teaching resource to help the others learn about Mockito.
+As well as unit tests for AuthenticationSignInRepositoryImpl using a mock of AbstractAuthenticationSignInApi to test how it handles a valid user, invalid user, a valid user with an invalid password, and an empty password. With this one being commented to allow us to use it as a teaching resource to help the others learn about Mockito. 
 
 
 
