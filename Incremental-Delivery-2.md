@@ -407,6 +407,14 @@ The speaker walks the team through how to properly handle pull requests in their
 They then discuss the updated project board, noting that team members should refine issues, break down larger feature requests into smaller tasks, and link everything appropriately for tracking. The pull request review process includes using the "Files changed" tab, leaving suggestions, and approving or requesting changes when ready. Throughout, the speaker reinforces that even small changes should follow good commit practices since they affect grading and code quality. The session ends with an invitation for questions after the walkthrough.
 
 
+**Tutorial on Login Feature Architecture**
+[explanation of the login feature and clean architecture](https://www.youtube.com/watch?v=el7OIqW0y9E)
+
+
+![alt text](image-3.png)
+- red is path from front end to supabase
+- green is the return back to the front end
+- blue means that it might create an instance of it and return it
 
 ## ID2 Presentation Slides
 
