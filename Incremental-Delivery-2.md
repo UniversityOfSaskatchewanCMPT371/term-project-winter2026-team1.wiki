@@ -129,17 +129,17 @@ In our scrum teams, after refining an issue those refining it would estimate the
 
 ## Roles
 
-Team roles undertook two major shifts. First we broke the teams into smaller chunks of 3-4 people.
+Team roles undertook two major shifts. First we broke the teams into smaller chunks of 3-4 people. (Machu) Pichu, Helix and Aerodactyl. The intention was to
 This was intended
 //POST Role images here
-//Martin will finish this
 
 ## Inspections
-//martin will finish this
+
+Inspections remained relatively Informal for this deliverable as well. The team has been doing well performing these. Some desk checks and pair programming sessions were likely missed due to not being documented. Pair programming reporting may need to be made a bit easier. Deskchecks were consistent, both in person and online. These prove to be incredibly good ways to gain immediate feedback. Informal review was used, and the main barrier to formal inspection the team is facing is the planning involved to ensure it happens to the listed timeline.
 
 [Feb 12 Meeting](https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.5zu31vy7nnf3)
 
-[Feb 24 Meeting](https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.w36npr14e398)
+[Feb 24 Meeting\(at the end of the document\)](https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.w36npr14e398)
 
 ## Activity Reporting
 
