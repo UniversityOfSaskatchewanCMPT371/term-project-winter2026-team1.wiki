@@ -162,9 +162,8 @@ Add notes on how CI versioning is planned here.
 
 ## Test Cases and Test Matrix
 
-[Matrix Google Sheet live link](https://docs.google.com/spreadsheets/d/1lFeqZ9scwICmUFsFxM970EWK_P8GVqPKMjSPub4uAzQ/edit?usp=sharing)
 
-[Test matrix.xlsx](https://github.com/user-attachments/files/25566641/Test.matrix.xlsx)
+[Test matrix](https://github.com/user-attachments/files/25566641/Test.matrix.xlsx)
 
 
 
