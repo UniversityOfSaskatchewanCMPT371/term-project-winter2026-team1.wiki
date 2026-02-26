@@ -30,14 +30,14 @@ A bash test script was written for testing that the Supabase backend, docker ser
 
 A short video (no audio) has been included to demonstrate what the test script does during its run time itself:
 
-[text](url)(https://www.youtube.com/watch?v=PEL0L9McUlg)
+[Demo Video for the Spike Prototype](https://www.youtube.com/watch?v=PEL0L9McUlg)
 
 As noted above, the method of testing described does not meet the criteria for a good integration test. This is because the test will only verify if a service is "available" to some extent and does not verify how the system reacts under normal conditions or how an end user would react when interacting with the system through actual workflows.
 
 To increase the long term maintainability of future versions of the application, relying on a bash test script is also not a good idea. Flutter has provided an integration test framework that allows for UI interaction and complete workflow testing. Additionally, simple ping or connectivity checks can also be performed internally by these tests.
 
 Therefore, the bash test script is viewed as a spike prototype versus a fully implemented test solution. Although the experience of developing the test script may provide insight to future testing approaches, Flutter's integration testing will be used going forward.
-Since this work was experimental and was developed while the testing approach was being evaluated, the corresponding pull request was never completed nor merged and therefore will not be part of the final deliverable, since this was treated as a spike prototype and stayed under the Spike/supabase integration shell script branch, it was not merged into main. Only finalized deliverable work is required to be in main, and this was still under evaluation, so it was intentionally not included in the final submission. [text](url)(https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/tree/test/supabase-integration-shell-script/backend/tests)
+Since this work was experimental and was developed while the testing approach was being evaluated, the corresponding pull request was never completed nor merged and therefore will not be part of the final deliverable, since this was treated as a spike prototype and stayed under the Spike/supabase integration shell script branch, it was not merged into main. Only finalized deliverable work is required to be in main, and this was still under evaluation, so it was intentionally not included in the final submission. [Git Branch for the Spike prototype](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/tree/test/supabase-integration-shell-script/backend/tests)
 
 
 
