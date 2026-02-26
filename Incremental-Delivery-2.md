@@ -98,14 +98,6 @@ Add notes on how CI versioning is planned here.
 
 # Testing
 
-## Smoke Test
-
-## Test hooks
-
-## Testability
-
-## Multi-level logging support
-
 ## Test Cases and Test Matrix
 
 [Matrix Google Sheet](https://docs.google.com/spreadsheets/d/1lFeqZ9scwICmUFsFxM970EWK_P8GVqPKMjSPub4uAzQ/edit?usp=sharing)
