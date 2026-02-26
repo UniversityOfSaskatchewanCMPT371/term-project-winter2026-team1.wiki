@@ -74,6 +74,12 @@ A major change made from the previous deliverable is that we have attempted to d
 The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues are highlighted under one area. 
 
 ## Planning Poker
+In our scrum teams, after refining an issue those refining it would estimate the difficulty of completing that issue for one person. When people gave different estimates, the outliers would explain why they were thinking/why they gave the issue that number, repeat until the scrum team agreed.
+
+- 1 trivial, it should be completable in a single work session
+- 2 some complexity
+- 3 some amount of digging requires
+- 5 this will take a full sprint
 
 ## Risks
 
