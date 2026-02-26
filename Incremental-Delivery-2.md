@@ -88,10 +88,11 @@ Our spike prototype for this sprint was repurposed from an early attempt at an i
 
 # Project Organization
 ## Sprints
-A major change made from the previous deliverable is that we have attempted to divvy up our deliverables into smaller, more manageable sprints. This had mixed results. While teams had familiarity with the concept, in execution we ran into difficulty scheduling during the break week. Our Review meeting went well, but our refinement, planning and retrospective meetings were mostly unaccounted for. This lead to tremendous difficulties in the team in following the processes as these meetings were moved offline.
+A major change made from the previous deliverable is that we have attempted to divvy up our deliverables into smaller, more manageable sprints. This had mixed results. While teams had familiarity with the concept, in execution we ran into difficulty scheduling during the break week.
+While attempts were made to have the team asynchronously schedule
 
 ### Project Board
-The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues are highlighted under one area. 
+The Project Board utilization changed this sprint. Previously each team (Dev/Test/Leads) had separate project boards. This was abysmal for navigation and determining what was being worked on at a glance. As a result the old projects have been closed and all integrated into the 'sEARCH' project group. Now everyone's issues for a sprint are Organized in two views (Backlog and Sprint). Backlog helps with organizing refinement and
 
 ## Planning Poker
 In our scrum teams, after refining an issue those refining it would estimate the difficulty of completing that issue for one person. When people gave different estimates, the outliers would explain why they were thinking/why they gave the issue that number, repeat until the scrum team agreed.
@@ -103,13 +104,19 @@ In our scrum teams, after refining an issue those refining it would estimate the
 
 ## Backlog Refinement
 
-
+// Martin will do this
 
 ## Risks
 
 ## Roles
 
+Team roles undertook two major shifts. First we broke the teams into smaller chunks of 3-4 people.
+This was intended
+//POST Role images here
+//Martin will finish this
+
 ## Inspections
+//martin will finish this
 
 [Feb 12 Meeting](https://docs.google.com/document/d/1YOduGfGzgr2AP9yBv8e2u6h7zZ8aznwRddiXmQeG1pg/edit?tab=t.5zu31vy7nnf3)
 
@@ -117,7 +124,11 @@ In our scrum teams, after refining an issue those refining it would estimate the
 
 ## Activity Reporting
 
-Over the last Milestone activity reporting improved significantly from the last deliverable. The team still experienced challenges in fin
+Over the last Milestone activity reporting improved significantly from the last deliverable. The team still experienced challenges in spreading work evenly.
+To address this we are hoping that our future policy of mandating in person pair programming can help this a little bit. More care will be taken to ensure that the teams themselves won't diverge.
+The Project Manager will perform checks twice a week to ensure that activity report weightings are not heavily out of order as they have been.
+
+// this needs a little more
 
 ## AI Usage Reporting
 
