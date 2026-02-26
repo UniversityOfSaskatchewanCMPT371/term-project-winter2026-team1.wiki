@@ -237,7 +237,7 @@ Rank | Description | Likelihood | Impact | Score | Why | Mitigation Strategies |
 10 | Uncontrolled use of LLMs for code generation impacting academic and project integrity | 5 | 7 | 35 | - Increasing AI use in coursework- Potential impact on academic integrity and grading | Mitigation Strategy:- Establish team expectations for AI usage- Require declaration and review for AI assisted contributions- Mitigation chosen to prevent policy violations early on | Contingency Plan:- Remove questionable code contributions until clarified
 
 #### Risk Assesment Report
-
+https://docs.google.com/document/d/1tACKxrQRu73QXKkJGLgN6BZ4M1ppYo5qatCwqj0z3TI/edit?tab=t.0#heading=h.jo8gmg8ht1n5
 
 
 ## Roles
