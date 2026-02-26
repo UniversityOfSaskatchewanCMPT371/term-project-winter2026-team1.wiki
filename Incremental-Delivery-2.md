@@ -152,7 +152,6 @@ In our scrum teams, after refining an issue those refining it would estimate the
 
 
 ## Risks
-<head></head><b id="docs-internal-guid-921b697f-7fff-8cab-0c9f-bcef73da3cff" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
 Rank | Description | Likelihood | Impact | Score | Why | Mitigation Strategies | Contingency Plans
 -- | -- | -- | -- | -- | -- | -- | --
 1 | Lack of responsibility and ownership across team members | 8 | 9 | 72 | - During this break we have seen this already and it has halted growth- Reduced accountability causes issues to be delayed- Affects entire team simultaneously and silently | Mitigation Strategy:- Mandate daily standups via Discord bot- Enforce in person meetings during the week- Require 2-3 person groups that will work closely together | N/A
