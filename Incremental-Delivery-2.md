@@ -222,6 +222,7 @@ In our scrum teams, after refining an issue those refining it would estimate the
 - 5 this will take a full sprint
 
 ## Risks
+#### Top 10 Risks
 Rank | Description | Likelihood | Impact | Score | Why | Mitigation Strategies | Contingency Plans
 -- | -- | -- | -- | -- | -- | -- | --
 1 | Lack of responsibility and ownership across team members | 8 | 9 | 72 | - During this break we have seen this already and it has halted growth- Reduced accountability causes issues to be delayed- Affects entire team simultaneously and silently | Mitigation Strategy:- Mandate daily standups via Discord bot- Enforce in person meetings during the week- Require 2-3 person groups that will work closely together | N/A
@@ -235,7 +236,8 @@ Rank | Description | Likelihood | Impact | Score | Why | Mitigation Strategies |
 9 | External academic workload reducing project capacity | 7 | 5 | 35 | - High likelihood due to concurrent assignments and examinations- Sustained external workload impacts velocity and availability- Affects entire team simultaneously and silently | Mitigation Strategy:- Have scoped sprint goals and conservative estimations- Prioritize core functionality over low priority features- Chosen strategy because workload is predictable and can be planned around with communication | N/A
 10 | Uncontrolled use of LLMs for code generation impacting academic and project integrity | 5 | 7 | 35 | - Increasing AI use in coursework- Potential impact on academic integrity and grading | Mitigation Strategy:- Establish team expectations for AI usage- Require declaration and review for AI assisted contributions- Mitigation chosen to prevent policy violations early on | Contingency Plan:- Remove questionable code contributions until clarified
 
-</div></b>
+#### Risk Assesment Report
+
 
 
 ## Roles
