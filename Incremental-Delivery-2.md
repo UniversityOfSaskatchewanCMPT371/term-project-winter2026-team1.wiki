@@ -119,7 +119,18 @@ Unfortunately we are missing our test reports due to the fact that we did not ha
 [Test Plan Google Doc](https://docs.google.com/document/d/1HsWIPYCeK9r9Tg8hK1BjGLF4AMCa5uSxRIs9Pk946_g/edit?usp=sharing)
 
 ## Mocking
+
+https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/pull/106
+
+Mocking in this project is done using the Mockito package, which lets us replace real dependencies with fake versions during testing. Instead of calling real Supabase services or running actual repository and usecase logic, we generate mock classes (using build_runner) from abstract interfaces like AbstractAuthenticationSignInApi, AuthenticationSignInUsecase, and AuthenticationUsecases. The generated mocks contains classes such as MockAbstractAuthenticationSignInApi, which behave like the real interface but allow us to control what they return using when(...).thenAnswer(...), and to check that certain methods were called using verify(...). This helps keep each test focused on one layer at a time. For example, repository tests mock the API, and cubit tests mock the usecase. By mocking only interfaces (not real implementations), we keep the tests clean, independent, and fast, and we avoid calling external systems or unrelated parts of the application.
+
+
 https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/pull/108
+
+In this pull requests our some unit tests for AuthenticationSignInUsecase which uses a mock of AbstractAuthenticationSignInRepository to test the general cases for a valid user logging in, an invalid user, a valid user with an invalid password, and edge cases
+
+As well as unit tests for AuthenticationSignInRepositoryImpl using a mock of AbstractAuthenticationSignInApi to test how it handles a valid user, invalid user, a valid user with an invalid password, and an empty password. With this one being commented to allow us to use it as a teaching resource to help the others learn about Mockito.
+
 
 
 ## Spike Prototype
