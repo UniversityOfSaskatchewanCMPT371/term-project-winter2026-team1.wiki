@@ -416,6 +416,7 @@ They then discuss the updated project board, noting that team members should ref
 - red is path from front end to supabase
 - green is the return back to the front end
 - blue means that it might create an instance of it and return it
+- some of the other files are parent classes or contracts
 
 ## ID2 Presentation Slides
 
