@@ -12,7 +12,9 @@ R1.4. Ability to request account access from the admin via the application
 
 R1.5. Ability to access Archeological records
 
-R1.6. Ability to search archeological records
+R1.6. Ability to search Archeological records
+
+R1.7. Ability to use the system offline
 
 ## R2. Sign-up Specifications
 
