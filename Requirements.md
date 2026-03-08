@@ -48,10 +48,8 @@ R4.5. Settings - Tab for the researcher to manage, change or update information 
 
 R5.1. A dashboard separate from the researcher's view
 
-R5.2. It should be desktop, cross-platform (MacOS, Windows, Linux)
+R5.2. Has a view containing all the researchers in the system
 
-R5.3. Has a view containing all the researchers in the system
+R5.3. Selecting a researcher profile will bring up their information
 
-R5.4. Selecting a researcher profile will bring up their information
-
-R5.5. Ability to add new researcher accounts and manage & update specific researcher account information
+R5.4. Ability to add new researcher accounts and manage & update specific researcher account information
