@@ -14,6 +14,8 @@ R1.5. Ability to access and search Archeological records
 
 R1.6. Ability to use the system offline
 
+R1.7. Ability for UI to remain usable with larger input
+
 ## R2. Sign-up Specifications
 
 R2.1. Require: email and password - (Log-in Specification (registered user))
