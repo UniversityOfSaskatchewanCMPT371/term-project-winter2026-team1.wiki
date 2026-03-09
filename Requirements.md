@@ -46,12 +46,4 @@ R4.4. Add Archeological records - Tab to add archeological records into the data
 
 R4.5. Settings - Tab for the researcher to manage, change or update information on their account
 
-## R5. Admin Interface requirements
 
-R5.1. A dashboard separate from the researcher's view
-
-R5.2. Has a view containing all the researchers in the system
-
-R5.3. Selecting a researcher profile will bring up their information
-
-R5.4. Ability to add new researcher accounts and manage & update specific researcher account information
