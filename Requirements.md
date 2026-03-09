@@ -44,6 +44,5 @@ R4.3. Search feature: Different states:
 
 R4.4. Add Archeological records - Tab to add archeological records into the database
 
-R4.5. Settings - Tab for the researcher to manage, change or update information on their account
 
 
