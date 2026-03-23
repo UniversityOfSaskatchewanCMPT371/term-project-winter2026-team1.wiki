@@ -2,7 +2,7 @@ Documents are contained in the following links:
 
 371 ID4 Main Document
 
-371 ID4 AI Usage Document
+[371 ID4 AI Usage Document](https://github.com/user-attachments/files/26173887/ID.4.AI.Usage.Log.pdf)
 
 
 [371 ID4 Test Matrix](https://github.com/user-attachments/files/26173719/Test.Matrix.xlsx)
