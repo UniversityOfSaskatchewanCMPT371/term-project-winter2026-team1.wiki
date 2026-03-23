@@ -10,4 +10,6 @@ Documents are contained in the following links:
 
 371 ID4 Manual Testing.xlsx
 
+Mandeep Bawa Manual Testing Section
+
 ID 4 Presentation will be provided following the presentation on Tuesday the 24th.
