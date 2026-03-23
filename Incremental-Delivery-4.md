@@ -14,6 +14,7 @@ Documents are contained in the following links:
 [371 ID4 Manual Testing](https://github.com/user-attachments/files/26173713/Manual.Testing.xlsx)
 
 
+Mandeep's testing provided separately.
 
 [Mandeep Bawa Manual Testing Section.pdf](https://github.com/user-attachments/files/26173125/Manual.Testing.Detailed.Report.2.pdf)
 
