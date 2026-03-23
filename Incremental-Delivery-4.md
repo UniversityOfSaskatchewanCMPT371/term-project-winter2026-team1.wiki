@@ -10,6 +10,7 @@ Documents are contained in the following links:
 
 371 ID4 Manual Testing.xlsx
 
+[Manual Testing Detailed Report.pdf](https://github.com/user-attachments/files/26172981/Manual.Testing.Detailed.Report.pdf)
 
 [Mandeep Bawa Manual Testing Section.pdf](https://github.com/user-attachments/files/26173125/Manual.Testing.Detailed.Report.2.pdf)
 
