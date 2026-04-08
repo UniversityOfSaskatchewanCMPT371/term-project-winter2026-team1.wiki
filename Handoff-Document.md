@@ -94,3 +94,8 @@ This is the business logic layer. It contains the data class entities and differ
 ## Presentation Layer
 
 This stores the UIs and Bloc. Bloc handles UI state management. It calls use cases and then use polymorphism to process the use case result, and then do state transitions accordingly.
+
+
+# Manual Testing Reports
+
+We had a very extensive set of manual tests, and as our system interactions only came together late the Manual Test cases documents contained in [Incremental Delivery 5](github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/Incremental-Delivery-5). These are filled with issues that exist at time of 1.0.0 release. If you're looking for a good place to sync your teeth into flutter/dart this is it.
