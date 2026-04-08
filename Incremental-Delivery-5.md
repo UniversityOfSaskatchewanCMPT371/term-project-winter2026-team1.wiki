@@ -16,7 +16,7 @@ Documents are contained in the following links:
 
 Mandeep's testing provided separately below:
 
-[Mandeep Bawa Manual Testing Section.pdf](https://github.com/user-attachments/files/26551233/Manual.Testing.Detailed.Report.pdf)
+[Mandeep Bawa Manual Testing Section PDF](https://github.com/user-attachments/files/26558380/Manual.Testing.Detailed.Report.6.pdf)
 
 
 
