@@ -1,7 +1,7 @@
 The goal of this document is to give a high level overview of the systems in place, how to deploy them and where to look for keys areas that need improvement.
 
 
-# START UP
+# Start Up
 
 In order to startup the backend of the system on a local system you only need Docker as well as it's associated packages. You can then run:
 
