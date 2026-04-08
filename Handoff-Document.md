@@ -68,12 +68,12 @@ We STRONGLY encourage you not to expose any unnecessary ports to the global netw
 
 Our Flutter project is broken into data, domain and presentation layers. Each layer is associated with the view, domain specific classes.
 
-# Sync Rules (Theo adjust as needed)
+# Sync Rules
 In PowerSync, Sync Rules define which data is synchronized from the backend (Supabase) to client devices. These rules control both what data is available offline and which users can access specific data.
 
 In our project, Sync Rules are set to sync all records from the core archaeological tables (`site` to `artifact_faunal`). This ensures that the full dataset is available locally on the client for offline use. Currently, all tables are fully synced (`SELECT *`), but this can be refined in the future to limit data per user or reduce sync size. In addition, user-specific rules are included to sync role-based data, allowing the system to support permission handling (e.g., identifying user roles).
 
-In local development, Sync Rules are defined in a YAML file (`powersync.yaml`), which has been the case in our project. Any time new table are added to the Supabase database or data access requirements change, these rules must be updated accordingly to ensure proper syncing.
+In local development, Sync Rules are defined in a YAML file (`powersync.yaml`), which has been the case in our project. Any time new tables are added to the Supabase database or data access requirements change, these rules must be updated accordingly to ensure proper syncing.
 
 For more details, refer to the PowerSync documentation: 
 https://docs.powersync.com/sync/overview
