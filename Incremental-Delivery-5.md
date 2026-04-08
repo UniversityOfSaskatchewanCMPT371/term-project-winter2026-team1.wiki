@@ -21,3 +21,4 @@ Mandeep's testing provided separately below:
 [Handoff Document(GitHub Wiki Link)](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/Handoff-Document)
 
 ID 5 Presentation:
+[CMPT 371 ID5.pdf](https://github.com/user-attachments/files/26559041/CMPT.371.ID5.pdf)
