@@ -66,7 +66,68 @@ We STRONGLY encourage you not to expose any unnecessary ports to the global netw
 
 # Flutter Configuration
 
-Our Flutter project is broken into data, domain and presentation layers. Each layer is associated with the view, domain specific classes.
+## Overview
+
+The frontend is a Flutter application built with Dart SDK `^3.8.1`.
+It uses Supabase for authentication and storage, and PowerSync to keep a local SQLite
+database in sync with Supabase so the app works offline.
+
+---
+
+## Configuration
+
+### Supported Platforms
+Linux, Windows, macOS. Active CI testing targets **Linux**
+(integration tests) and **Windows** (system tests).
+
+### Key Dependencies
+
+| Purpose | Package |
+|---|---|
+| Offline sync | `powersync` 1.15.2 |
+| Auth + remote DB | `supabase_flutter` 2.10.1 |
+| State management | `flutter_bloc` 9.1.1 |
+| Dependency injection | `get_it` 9.2.0 |
+| Routing | `go_router` 17.1.0 |
+
+### Environment Variables
+Passed at build time via `--dart-define`:
+
+| Variable | Purpose |
+|---|---|
+| `SUPABASE_URL` | Supabase instance URL |
+| `POWERSYNC_URL` | PowerSync instance URL |
+| `TEST_EMAIL` / `TEST_PASSWORD` | Test user credentials |
+
+Both URLs fall back to `localhost` if not provided.
+
+---
+
+## Architecture
+
+The app is split into two features — **authentication** and **dashboard** — each organized
+into three layers.
+
+### Layers
+
+**Domain** — business logic only, no Flutter dependencies.
+Defines entities (e.g. `SiteEntity`), use cases (e.g. `InsertSiteUseCase`),
+and abstract repository contracts.
+
+**Data** — implements the domain contracts.
+Models map raw database rows to entities. Repository implementations
+call the local PowerSync SQLite database and return results to the domain layer.
+
+**Presentation** — UI and state only.
+Cubits call use cases and emit states. Widgets listen to state and rebuild.
+The presentation layer never touches the data layer directly.
+
+### Data Flow
+Widget → Cubit → UseCase → Repository → PowerSync SQLite
+
+### Dependency Injection
+All dependencies are wired up at startup using `get_it`.
+Each feature registers its own data sources, repositories, and use cases.
 
 # Sync Rules
 In PowerSync, Sync Rules define which data is synchronized from the backend (Supabase) to client devices. These rules control both what data is available offline and which users can access specific data.
