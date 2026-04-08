@@ -18,6 +18,6 @@ Mandeep's testing provided separately below:
 
 [Mandeep Bawa Manual Testing Section PDF](https://github.com/user-attachments/files/26558380/Manual.Testing.Detailed.Report.6.pdf)
 
-
+[Handoff Document(GitHub Wiki Link)](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-winter2026-team1/wiki/Handoff-Document)
 
 ID 5 Presentation:
