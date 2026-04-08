@@ -81,3 +81,16 @@ https://docs.powersync.com/sync/overview
 <img width="553" height="360" alt="image" src="https://github.com/user-attachments/assets/f8919952-adfc-41d6-849d-9bc87e3a9f3f" />
 
 
+# Architecture Layers of Feature
+
+## Data Layer
+
+This is where the actual calls to databases and other APIs live. It also has a model folder that contains the data class models and repo implementation folder that contains the repository implementations.
+
+## Domain Layer
+
+This is the business logic layer. It contains the data class entities and different use cases for each feature. The API calls are processed by repository and then passed back to use cases.
+
+## Presentation Layer
+
+This stores the UIs and Bloc. Bloc handles UI state management. It calls use cases and then use polymorphism to process the use case result, and then do state transitions accordingly.
