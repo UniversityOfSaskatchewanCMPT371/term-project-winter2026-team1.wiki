@@ -1,0 +1,463 @@
+<nightlyReport date="2026-10-14">
+<testsuites>
+  <testsuite errors="0" failures="0" tests="1" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.pages.dashboard_home_page" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.pages.dashboard_home_page" name="Homepage widget tests" time="0.893"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="1" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.pages.add_data_page_widget" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.pages.add_data_page_widget" name="widget tests for the add data page checking that there is a save button" time="1.427"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="19" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search query is an empty string" time="0.017"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search query checking if it is case sensitive" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search query that no rows meet its criteria" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search on an empty list of rows" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the site borden number meets the criteria" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the site name meets the criteria" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the area name meets the criteria" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the unit name meets the criteria" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the level name meets the criteria" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the level upLimit meets the criteria" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the level lowLimit meets the criteria" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the assemblage name meets the criteria" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the artifact faunal porosity meets the criteria" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the artifact faunal sizeUpper meets the criteria" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the artifact faunal sizeLower meets the criteria" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the artifact faunal comment meets the criteria" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the artifact faunal pre excevation fragments(preExcavFrags) meets the criteria" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the artifact faunal post excevation fragments(postExcavFrags) meets the criteria" time="0.001"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.presentation.bloc.basic_search" name="Unit tests for basic search search where the artifact faunal elements meets the criteria" time="0.001"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="6" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_units_api_impl" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_units_api_impl" name="GetAllUnitsApiImpl GET-ALL-UNITS-API-1-returns mapped UnitModel list when rows are returned" time="0.038"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_units_api_impl" name="GetAllUnitsApiImpl GET-ALL-UNITS-API-2-returns an empty list when no rows are returned" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_units_api_impl" name="GetAllUnitsApiImpl GET-ALL-UNITS-API-3-queries the unit table once" time="0.01"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_units_api_impl" name="GetAllUnitsApiImpl GET-ALL-UNITS-API-4-rethrows when the database query fails" time="0.01"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_units_api_impl" name="GetAllUnitsApiImpl GET-ALL-UNITS-API-5-throws AssertionError when PowerSync status has an error" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_units_api_impl" name="GetAllUnitsApiImpl GET-ALL-UNITS-API-6-throws AssertionError when no authenticated session exists" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="6" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_sites_api_impl" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_sites_api_impl" name="GetAllSitesApiImpl GET-ALL-SITES-API-1-returns mapped SiteModel list when rows are returned" time="0.046"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_sites_api_impl" name="GetAllSitesApiImpl GET-ALL-SITES-API-2-returns an empty list when no rows are returned" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_sites_api_impl" name="GetAllSitesApiImpl GET-ALL-SITES-API-3-queries the site table once" time="0.01"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_sites_api_impl" name="GetAllSitesApiImpl GET-ALL-SITES-API-4-rethrows when the database query fails" time="0.01"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_sites_api_impl" name="GetAllSitesApiImpl GET-ALL-SITES-API-5-throws AssertionError when PowerSync status has an error" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_sites_api_impl" name="GetAllSitesApiImpl GET-ALL-SITES-API-6-throws AssertionError when no authenticated session exists" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="6" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_levels_api_impl" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_levels_api_impl" name="GetAllLevelsApiImpl GET-ALL-LEVELS-API-1-returns mapped LevelModel list when rows are returned" time="0.042"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_levels_api_impl" name="GetAllLevelsApiImpl GET-ALL-LEVELS-API-2-returns an empty list when no rows are returned" time="0.005"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_levels_api_impl" name="GetAllLevelsApiImpl GET-ALL-LEVELS-API-3-queries the level table once" time="0.011"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_levels_api_impl" name="GetAllLevelsApiImpl GET-ALL-LEVELS-API-4-rethrows when the database query fails" time="0.007"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_levels_api_impl" name="GetAllLevelsApiImpl GET-ALL-LEVELS-API-5-throws AssertionError when PowerSync status has an error" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_levels_api_impl" name="GetAllLevelsApiImpl GET-ALL-LEVELS-API-6-throws AssertionError when no authenticated session exists" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="6" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_areas_api_impl" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_areas_api_impl" name="GetAllAreasApiImpl GET-ALL-AREAS-API-1-returns mapped AreaModel list when rows are returned" time="0.037"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_areas_api_impl" name="GetAllAreasApiImpl GET-ALL-AREAS-API-2-returns an empty list when no rows are returned" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_areas_api_impl" name="GetAllAreasApiImpl GET-ALL-AREAS-API-3-queries the area table once" time="0.008"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_areas_api_impl" name="GetAllAreasApiImpl GET-ALL-AREAS-API-4-rethrows when the database query fails" time="0.009"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_areas_api_impl" name="GetAllAreasApiImpl GET-ALL-AREAS-API-5-throws AssertionError when PowerSync status has an error" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.data_sources.get_all_areas_api_impl" name="GetAllAreasApiImpl GET-ALL-AREAS-API-6-throws AssertionError when no authenticated session exists" time="0.006"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="5" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_units_repository_impl" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_units_repository_impl" name="GetAllUnitsRepositoryImpl GET-ALL-UNITS-REPO-1-returns Success with mapped UnitEntity list when API succeeds" time="0.039"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_units_repository_impl" name="GetAllUnitsRepositoryImpl GET-ALL-UNITS-REPO-2-returns Success with an empty list when API returns no units" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_units_repository_impl" name="GetAllUnitsRepositoryImpl GET-ALL-UNITS-REPO-3-returns Failure when API throws an exception" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_units_repository_impl" name="GetAllUnitsRepositoryImpl GET-ALL-UNITS-REPO-4-returns Failure when PowerSync status has an error" time="0.005"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_units_repository_impl" name="GetAllUnitsRepositoryImpl GET-ALL-UNITS-REPO-5-returns Failure when no authenticated session exists" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="5" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_levels_repository_impl" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_levels_repository_impl" name="GetAllLevelsRepositoryImpl GET-ALL-LEVELS-REPO-1-returns Success with mapped LevelEntity list when API succeeds" time="0.036"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_levels_repository_impl" name="GetAllLevelsRepositoryImpl GET-ALL-LEVELS-REPO-2-returns Success with an empty list when API returns no levels" time="0.005"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_levels_repository_impl" name="GetAllLevelsRepositoryImpl GET-ALL-LEVELS-REPO-3-returns Failure when API throws an exception" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_levels_repository_impl" name="GetAllLevelsRepositoryImpl GET-ALL-LEVELS-REPO-4-returns Failure when PowerSync status has an error" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_levels_repository_impl" name="GetAllLevelsRepositoryImpl GET-ALL-LEVELS-REPO-5-returns Failure when no authenticated session exists" time="0.004"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="5" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_sites_repository_impl" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_sites_repository_impl" name="GetAllSitesRepositoryImpl GET-ALL-SITES-REPO-1-returns Success with mapped SiteEntity list when API succeeds" time="0.034"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_sites_repository_impl" name="GetAllSitesRepositoryImpl GET-ALL-SITES-REPO-2-returns Success with an empty list when API returns no sites" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_sites_repository_impl" name="GetAllSitesRepositoryImpl GET-ALL-SITES-REPO-3-returns Failure when API throws an exception" time="0.007"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_sites_repository_impl" name="GetAllSitesRepositoryImpl GET-ALL-SITES-REPO-4-returns Failure when PowerSync status has an error" time="0.006"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_sites_repository_impl" name="GetAllSitesRepositoryImpl GET-ALL-SITES-REPO-5-returns Failure when no authenticated session exists" time="0.005"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="5" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_areas_repository_impl" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_areas_repository_impl" name="GetAllAreasRepositoryImpl GET-ALL-AREAS-REPO-1-returns Success with mapped AreaEntity list when API succeeds" time="0.051"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_areas_repository_impl" name="GetAllAreasRepositoryImpl GET-ALL-AREAS-REPO-2-returns Success with an empty list when API returns no areas" time="0.005"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_areas_repository_impl" name="GetAllAreasRepositoryImpl GET-ALL-AREAS-REPO-3-returns Failure when API throws an exception" time="0.006"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_areas_repository_impl" name="GetAllAreasRepositoryImpl GET-ALL-AREAS-REPO-4-returns Failure when PowerSync status has an error" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.data.repositories.get_all_areas_repository_impl" name="GetAllAreasRepositoryImpl GET-ALL-AREAS-REPO-5-returns Failure when no authenticated session exists" time="0.004"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="13" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers GetAllSitesApiImpl" time="0.028"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers GetAllSitesRepositoryImpl" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers GetAllSitesUseCase" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers GetAllAreasApiImpl" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers GetAllAreasRepositoryImpl" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers GetAllAreasUseCase" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers GetAllUnitsApiImpl" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers GetAllUnitsRepositoryImpl" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers GetAllUnitsUseCase" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers GetAllLevelsApiImpl" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers GetAllLevelsRepositoryImpl" time="0.005"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers GetAllLevelsUseCase" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.dashboard_injections" name="initDashboardInjections registers DashboardUsecases" time="0.004"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="4" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_levels_result_classes" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_levels_result_classes" name="Success GET-ALL-LEVELS-RESULT-1-stores the provided listOfLevelEntity" time="0.02"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_levels_result_classes" name="Success GET-ALL-LEVELS-RESULT-2-stores an empty listOfLevelEntity" time="0.005"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_levels_result_classes" name="Failure GET-ALL-LEVELS-RESULT-3-stores the provided errorMessage" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_levels_result_classes" name="Failure GET-ALL-LEVELS-RESULT-4-stores an empty errorMessage" time="0.002"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="4" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_areas_result_classes" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_areas_result_classes" name="Success GET-ALL-AREAS-RESULT-1-stores the provided listOfAreaEntity" time="0.023"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_areas_result_classes" name="Success GET-ALL-AREAS-RESULT-2-stores an empty listOfAreaEntity" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_areas_result_classes" name="Failure GET-ALL-AREAS-RESULT-3-stores the provided errorMessage" time="0.008"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_areas_result_classes" name="Failure GET-ALL-AREAS-RESULT-4-stores an empty errorMessage" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="4" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_sites_result_classes" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_sites_result_classes" name="Success GET-ALL-SITES-RESULT-1-stores the provided listOfSiteEntity" time="0.017"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_sites_result_classes" name="Success GET-ALL-SITES-RESULT-2-stores an empty listOfSiteEntity" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_sites_result_classes" name="Failure GET-ALL-SITES-RESULT-3-stores the provided errorMessage" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_sites_result_classes" name="Failure GET-ALL-SITES-RESULT-4-stores an empty errorMessage" time="0.002"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="4" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_units_result_classes" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_units_result_classes" name="Success GET-ALL-UNITS-RESULT-1-stores the provided listOfUnitEntity" time="0.018"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_units_result_classes" name="Success GET-ALL-UNITS-RESULT-2-stores an empty listOfUnitEntity" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_units_result_classes" name="Failure GET-ALL-UNITS-RESULT-3-stores the provided errorMessage" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.entities.get_all_units_result_classes" name="Failure GET-ALL-UNITS-RESULT-4-stores an empty errorMessage" time="0.002"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="5" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_sites_usecase" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_sites_usecase" name="GetAllSitesUseCase GET-ALL-SITES-USECASE-1-returns Success from the repository unchanged" time="0.039"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_sites_usecase" name="GetAllSitesUseCase GET-ALL-SITES-USECASE-2-returns Failure from the repository unchanged" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_sites_usecase" name="GetAllSitesUseCase GET-ALL-SITES-USECASE-3-calls repository.getAllSites once" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_sites_usecase" name="GetAllSitesUseCase GET-ALL-SITES-USECASE-4-throws AssertionError when PowerSync status has an error" time="0.008"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_sites_usecase" name="GetAllSitesUseCase GET-ALL-SITES-USECASE-5-throws AssertionError when no authenticated session exists" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="5" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_areas_usecase" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_areas_usecase" name="GetAllAreasUseCase GET-ALL-AREAS-USECASE-1-returns Success from the repository unchanged" time="0.035"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_areas_usecase" name="GetAllAreasUseCase GET-ALL-AREAS-USECASE-2-returns Failure from the repository unchanged" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_areas_usecase" name="GetAllAreasUseCase GET-ALL-AREAS-USECASE-3-calls repository.getAllAreas once" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_areas_usecase" name="GetAllAreasUseCase GET-ALL-AREAS-USECASE-4-throws AssertionError when PowerSync status has an error" time="0.008"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_areas_usecase" name="GetAllAreasUseCase GET-ALL-AREAS-USECASE-5-throws AssertionError when no authenticated session exists" time="0.004"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="5" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_levels_usecase" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_levels_usecase" name="GetAllLevelsUseCase GET-ALL-LEVELS-USECASE-1-returns Success from the repository unchanged" time="0.033"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_levels_usecase" name="GetAllLevelsUseCase GET-ALL-LEVELS-USECASE-2-returns Failure from the repository unchanged" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_levels_usecase" name="GetAllLevelsUseCase GET-ALL-LEVELS-USECASE-3-calls repository.getAllLevels once" time="0.005"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_levels_usecase" name="GetAllLevelsUseCase GET-ALL-LEVELS-USECASE-4-throws AssertionError when PowerSync status has an error" time="0.007"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_levels_usecase" name="GetAllLevelsUseCase GET-ALL-LEVELS-USECASE-5-throws AssertionError when no authenticated session exists" time="0.004"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="5" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_units_usecase" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_units_usecase" name="GetAllUnitsUseCase GET-ALL-UNITS-USECASE-1-returns Success from the repository unchanged" time="0.045"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_units_usecase" name="GetAllUnitsUseCase GET-ALL-UNITS-USECASE-2-returns Failure from the repository unchanged" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_units_usecase" name="GetAllUnitsUseCase GET-ALL-UNITS-USECASE-3-calls repository.getAllUnits once" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_units_usecase" name="GetAllUnitsUseCase GET-ALL-UNITS-USECASE-4-throws AssertionError when PowerSync status has an error" time="0.013"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.domain.usecases.get_all_units_usecase" name="GetAllUnitsUseCase GET-ALL-UNITS-USECASE-5-throws AssertionError when no authenticated session exists" time="0.005"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="10" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row" name="Create entity with valid inputs" time="0.015"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row" name="Create entity with empty inputs" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row" name="Will throw an AssertionError if upLimit >= lowLimit" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row" name="Will throw an AssertionError if porosity &lt; 1" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row" name="Will throw an AssertionError if porosity > 5" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row" name="Will throw an AssertionError if sizeUpper &lt; sizeLower" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row" name="Will throw an AssertionError if preExcavFrags, postExcavFrags, elements &lt; 1" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row" name="Create model with valid inputs" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row" name="toEntity() should return TableRowEntity with same values it had before conversion" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row" name="Ensure toEntity() funtion returns an TableRowEntity" time="0.004"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="11" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_faunal" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_faunal" name="Create entity with valid inputs" time="0.014"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_faunal" name="Create entity with empty inputs" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_faunal" name="Will throw an AssertionError if id is empty" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_faunal" name="Will throw an AssertionError if assemblageID is empty" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_faunal" name="Will throw an AssertionError if porosity &lt; 1" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_faunal" name="Will throw an AssertionError if porosity > 5" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_faunal" name="Will throw an AssertionError if sizeUpper &lt; sizeLower" time="0.001"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_faunal" name="Will throw an AssertionError if preExcavFrags, postExcavFrags, elements &lt; 1" time="0.001"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_faunal" name="Create model with valid inputs" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_faunal" name="toEntity() should return ArtifactFaunalEntity with same values it had before conversion" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_faunal" name="Ensure toEntity() funtion returns an ArtifactFaunalEntity" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="7" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.unit" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.unit" name="create entity wiht valid inputs" time="0.019"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.unit" name="will throw AssertionError if id is empty" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.unit" name="will throw AssertionError if siteId is empty" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.unit" name="will throw AssertionError if name is empty" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.unit" name="create model with valid inputs" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.unit" name="toEntity() should return UnitEntity with same values it had before conversion" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.unit" name="make sure toEntity() function returns a UnitEntity" time="0.002"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="7" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site_area" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site_area" name="create entity with valid inputs" time="0.022"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site_area" name="will throw AssertionError if id is empty" time="0.005"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site_area" name="will throw AssertionError if siteId is empty" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site_area" name="will throw AssertionError if areaId is empty" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site_area" name="create SiteAreaModel with valid inputs" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site_area" name="toEntity() should return SiteAreaEntity with same values it had before conversion" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site_area" name="make sure toEntity() function returns a SiteAreaEntity" time="0.002"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="6" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.area" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.area" name="create entity wiht valid inputs" time="0.014"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.area" name="will throw AssertionError if id is empty" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.area" name="will throw AssertionError if name is empty" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.area" name="create model with valid inputs" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.area" name="toEntity() should return AreaEntity with same values it had before conversion" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.area" name="make sure toEntity() function returns a AreaEntity" time="0.002"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="3" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_pbt" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_pbt" name="ARTIFACT-FAUNAL-PBT : Entity and Model PBT Tests generated ArtifactFaunalEntity has valid fields (testing 100 inputs)" time="0.032"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_pbt" name="ARTIFACT-FAUNAL-PBT : Entity and Model PBT Tests generated ArtifactFaunalModel has valid fields (testing 100 inputs)" time="0.012"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.artifact_pbt" name="ARTIFACT-FAUNAL-PBT : Entity and Model PBT Tests toEntity() returns a valid ArtifactFaunalEntity with the same values (testing 100 inputs)" time="0.014"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="3" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row_pbt" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row_pbt" name="TABLE-ROW-PBT: Entity and Model PBT Tests generated TableRowEntity has valid fields (testing 100 inputs)" time="0.048"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row_pbt" name="TABLE-ROW-PBT: Entity and Model PBT Tests generated TableRowModel has valid fields (testing 100 inputs)" time="0.015"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.table_row_pbt" name="TABLE-ROW-PBT: Entity and Model PBT Tests toEntity() returns a valid TableRowEntity with the same values (testing 100 inputs)" time="0.02"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="9" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site" name="create entity with valid inputs" time="0.014"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site" name="create entity with empty name" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site" name="will throw AssertionError if id is empty" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site" name="will throw AssertionError if borden is empty" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site" name="will throw AssertionError if borden is more than 8 characters" time="0.001"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site" name="create model with valid inputs" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site" name="create model with null name" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site" name="toEntity() should return SiteEntity with same values it had before conversion" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.site" name="make sure toEntity() function returns a SiteEntity" time="0.002"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="10" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.level" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.level" name="create entity with valid inputs" time="0.02"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.level" name="create entity with optional fields all valid" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.level" name="will throw AssertionError if id is empty" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.level" name="will throw AssertionError if unitId is empty" time="0.005"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.level" name="will throw AssertionError if name is empty" time="0.009"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.level" name="will throw AssertionError if upLimit > lowLimit" time="0.005"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.level" name="will throw AssertionError if levelChar is more than one character" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.level" name="create model with valid inputs" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.level" name="toEntity() should return LevelEntity with same values it had before conversion" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.level" name="make sure toEntity() function returns a LevelEntity" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="3" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.assemblage_pbt" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.assemblage_pbt" name="ASSEMBLAGE-PBT : Entity and Model PBT Tests generated AssemblageEntity has valid fields (testing 100 inputs)" time="0.031"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.assemblage_pbt" name="ASSEMBLAGE-PBT : Entity and Model PBT Tests generated AssemblageModel has valid fields (testing 100 inputs)" time="0.012"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.assemblage_pbt" name="ASSEMBLAGE-PBT : Entity and Model PBT Tests generated AssemblageModel has valid fields (testing 100 inputs)" time="0.01"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="7" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.assemblage" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.assemblage" name="Create entity with valid inputs" time="0.014"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.assemblage" name="Create entity with an empty name" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.assemblage" name="Will throw an AssertionError if id is empty" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.assemblage" name="Will throw an AssertionError if levelId is empty" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.assemblage" name="Create model with valid inputs" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.assemblage" name="toEntity() should return AssemblageEntity with same values it had before conversion" time="0.002"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.dashboard.model_entity_tests.assemblage" name="Ensure toEntity() funtion returns an AssemblageEntity" time="0.001"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="4" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.pages.login_page" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.pages.login_page" name="LoginPage LOGIN-PAGE-1-renders email/password fields and submit button" time="0.777"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.pages.login_page" name="LoginPage LOGIN-PAGE-2-shows validation errors when fields are empty" time="0.236"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.pages.login_page" name="LoginPage LOGIN-PAGE-3-shows validation error for invalid email" time="0.243"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.pages.login_page" name="LoginPage LOGIN-PAGE-4-shows validation error for short password" time="0.144"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="5" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_cubit" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_cubit" name="LoginCubit LOGIN-CUBIT-1-emits loading then success on Success result" time="0.046"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_cubit" name="LoginCubit LOGIN-CUBIT-2-emits loading then failure on Failure result" time="0.006"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_cubit" name="LoginCubit LOGIN-CUBIT-3-emits unknown-result failure when result is not Success/Failure" time="0.009"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_cubit" name="LoginCubit LOGIN-CUBIT-4-emits failure when usecase throws" time="0.005"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_cubit" name="LoginCubit LOGIN-CUBIT-5-reset emits LoginInitial" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="6" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_state" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_state" name="LoginState Equality LOGIN-STATE-1-LoginInitial equality" time="0.017"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_state" name="LoginState Equality LOGIN-STATE-2-LoginLoading equality" time="0.004"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_state" name="LoginState Equality LOGIN-STATE-3-LoginSuccess equality (same user)" time="0.005"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_state" name="LoginState Equality LOGIN-STATE-4-LoginSuccess inequality (different users)" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_state" name="LoginState Equality LOGIN-STATE-5-LoginFailure equality (same message)" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.presentation.bloc.login_state" name="LoginState Equality LOGIN-STATE-6-LoginFailure inequality (different message)" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="2" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.models.user_model" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.models.user_model" name="UserModel USER-MODEL-1-stores id and role" time="0.017"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.models.user_model" name="UserModel USER-MODEL-2-supports known role strings" time="0.002"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="4" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.data_sources.authentication_sign_in_api_impl" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.data_sources.authentication_sign_in_api_impl" name="AuthenticationSignInApiImpl DATA-SOURCE-1-returns UserModel when session exists and role query is valid" time="0.032"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.data_sources.authentication_sign_in_api_impl" name="AuthenticationSignInApiImpl DATA-SOURCE-2-returns null when session is null" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.data_sources.authentication_sign_in_api_impl" name="AuthenticationSignInApiImpl DATA-SOURCE-3-rethrows when Supabase throws" time="0.008"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.data_sources.authentication_sign_in_api_impl" name="AuthenticationSignInApiImpl DATA-SOURCE-4-asserts when password length is invalid" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="5" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.repositories.authentication_sign_in_repository_impl" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.repositories.authentication_sign_in_repository_impl" name="DATA-REPOSITORY-1-AuthenticationSignInRepositoryImpl returns Success and maps role correctly" time="0.023"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.repositories.authentication_sign_in_repository_impl" name="DATA-REPOSITORY-1-AuthenticationSignInRepositoryImpl DATA-REPOSITORY-2-returns Failure when API returns null" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.repositories.authentication_sign_in_repository_impl" name="DATA-REPOSITORY-1-AuthenticationSignInRepositoryImpl DATA-REPOSITORY-3-returns Failure when API throws" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.repositories.authentication_sign_in_repository_impl" name="DATA-REPOSITORY-1-AuthenticationSignInRepositoryImpl DATA-REPOSITORY-4-returns Failure when password length &lt; 6" time="0.003"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.data.repositories.authentication_sign_in_repository_impl" name="DATA-REPOSITORY-1-AuthenticationSignInRepositoryImpl DATA-REPOSITORY-5-returns Failure when password length > 72" time="0.002"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="2" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.domain.entities.authentication_sign_in_result_classes" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.domain.entities.authentication_sign_in_result_classes" name="AuthenticationSignInResultClasses DOMAIN-ENTITIES-1-Success stores userEntity" time="0.032"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.domain.entities.authentication_sign_in_result_classes" name="AuthenticationSignInResultClasses DOMAIN-ENTITIES-2-Failure stores errorMessage" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="2" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.domain.entities.user_entity" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.domain.entities.user_entity" name="UserEntity USER-ENTITY-1-stores id and role" time="0.019"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.domain.entities.user_entity" name="UserEntity USER-ENTITY-2-Role enum contains expected values" time="0.004"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="1" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.domain.usecases.authentication_usecases" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.domain.usecases.authentication_usecases" name="AuthenticationUsecases DOMAIN-USECASE-1-stores authenticationSignInUsecase" time="0.013"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="3" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.domain.usecases.authentication_sign_in_usecase" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.domain.usecases.authentication_sign_in_usecase" name="AuthenticationSignInUsecase delegates to repository and returns Result" time="0.034"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.domain.usecases.authentication_sign_in_usecase" name="AuthenticationSignInUsecase asserts when password length &lt; 6" time="0.007"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.domain.usecases.authentication_sign_in_usecase" name="AuthenticationSignInUsecase asserts when password length > 72" time="0.003"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" tests="2" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.authentication_injections" timestamp="2026-10-14T11:28:59">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.authentication_injections" name="initAuthenticationInjections registers all authentication dependencies" time="0.026"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.test.features.authentication.authentication_injections" name="initAuthenticationInjections factory vs singleton lifetimes behave as expected" time="0.003"/>
+  </testsuite>
+</testsuites><testsuites>
+  <testsuite errors="0" failures="0" tests="4" skipped="0" name=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.integration_test.end_to_end" timestamp="2026-10-14T11:39:25">
+    <properties>
+      <property name="platform" value="vm"/>
+    </properties>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.integration_test.end_to_end" name="end-to-end-integration test Attempt http ping to Supabase" time="0.054"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.integration_test.end_to_end" name="end-to-end-integration test Verify access system button exists" time="1.686"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.integration_test.end_to_end" name="end-to-end-integration test Verify login system functions" time="62.058"/>
+    <testcase classname=".home.runner.work.term_project_winter2026_team1.term_project_winter2026_team1.frontend.search_cms.integration_test.end_to_end" name="Retry connection to Supabase" time="5.023"/>
+    <system-out>supabase.supabase_flutter: INFO: ***** Supabase init completed ***** 
+Authentication Sign In API: INFO: Attempting to ping Supabase 
+PingSupabase: INFO: Sending ping to Supabase 
+PingSupabase: INFO: Finished response: 200 
+Authentication Sign In API: INFO: Ping result: true 
+Authentication Sign In API: INFO: Running access system button existence test 
+LoginPage: INFO: LoginInitial() 
+Authentication Sign In API: INFO: Running login system integration test 
+LoginPage: INFO: LoginInitial() 
+LoginPage: INFO: LoginLoading() 
+Authentication Sign In Api: WARNING: PowerSync sync timed out during login, falling back to Supabase role query: TimeoutException: PowerSync sync timed out during login 
+LoginPage: INFO: LoginSuccess(Instance of 'UserEntity') 
+PingSupabase: INFO: Sending ping to Supabase 
+PingSupabase: INFO: Finished response: 200 </system-out>
+  </testsuite>
+</testsuites></nightlyReport>
